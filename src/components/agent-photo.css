@@ -1,0 +1,14 @@
+.agent-photo-label {
+  background: rgb(12 18 22 / 64%);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 30%);
+}
+
+/* Anchor the fade to the title so long and short captions have equal contrast. */
+.agent-photo-caption::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -4rem 0 0;
+  pointer-events: none;
+  background: linear-gradient(to bottom, transparent, rgb(7 12 16 / 78%) 4rem, rgb(7 12 16 / 95%));
+}

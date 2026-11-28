@@ -6,7 +6,7 @@ This is a working demonstration of intent routing with a decision model. A perso
 
 Try it: [banking-intent-router.vercel.app](https://banking-intent-router.vercel.app)
 
-Fennick is not a real bank. Every agent is a stand-in that says what it would do. Nothing here moves money.
+San Sebastioan is a fictional bank. Every agent is a stand-in that says what it would do. Nothing here moves money.
 
 ## The idea
 
@@ -104,7 +104,7 @@ Tick "Race it against a general model" and press Enter to run both side by side.
 
 | Command | What it does | Calls a model |
 |---------|--------------|---------------|
-| `npm test` | 75 unit tests for the registry, gate, fallback, routing, scoring, and typing behaviour | No |
+| `npm test` | Unit tests for the registry, card photos, gate, fallback, routing, scoring, and typing behaviour | No |
 | `npm run eval -- --rescore` | Re-scores my saved results and reprints both tables above | No |
 | `npm run smoke` | One live router call, printed in full | 1 call |
 | `npm run eval` | All 300 queries, five runs each, scored against the bar | 1,500 calls |
@@ -165,6 +165,7 @@ How this was specified and planned, including the decisions that changed along t
 
 - [Design](docs/superpowers/specs/2026-11-28-banking-intent-router-design.md)
 - [Implementation plan](docs/superpowers/plans/2026-11-28-banking-intent-router.md)
+- [Card photography](docs/card-photography.md)
 
 ## Licence
 

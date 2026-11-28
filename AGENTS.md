@@ -58,7 +58,7 @@ Do not run the paid commands without asking the person you are working for. The 
 - Do not claim "milliseconds". Show the measured figure.
 - No em dashes and no double dashes in copy, docs, or commit messages.
 - Commit messages explain why, not what.
-- Fennick is fictional. Do not borrow a real bank's name or branding.
+- San Sebastioan is fictional. Do not borrow a real bank's name or branding.
 
 <!-- BEGIN:nextjs-agent-rules -->
 

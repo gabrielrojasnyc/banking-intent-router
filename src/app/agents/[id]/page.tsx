@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DOMAIN_META } from "@/agents/domainMeta";
 import { AGENTS, agentById } from "@/agents/registry";
+import { AgentPhoto } from "@/components/AgentPhoto";
 import { SiteHeader } from "@/components/SiteHeader";
 
 // Every agent page is prerendered from the registry, so nothing streams.
@@ -16,7 +17,7 @@ export default async function AgentPage(props: PageProps<"/agents/[id]">) {
   const agent = agentById(id);
   if (!agent) notFound();
 
-  const { label, color, icon: Icon } = DOMAIN_META[agent.domain];
+  const { label, color } = DOMAIN_META[agent.domain];
 
   return (
     <>
@@ -31,22 +32,18 @@ export default async function AgentPage(props: PageProps<"/agents/[id]">) {
 
         <div
           style={{ backgroundColor: color }}
-          className="relative mt-6 overflow-hidden rounded-[28px] p-8 text-white"
+          className="relative isolate mt-6 flex min-h-64 flex-col items-start justify-between overflow-hidden rounded-[28px] text-white"
         >
-          <Icon
-            aria-hidden
-            className="absolute -right-10 -top-8 size-56 opacity-10"
-            strokeWidth={1}
-          />
-          <span className="relative w-fit rounded-full bg-white/15 px-3 py-1 text-xs font-medium">
+          <AgentPhoto agent={agent} />
+          <span className="agent-photo-label relative mx-8 mt-8 rounded-full px-3 py-1 text-xs font-medium">
             {label}
           </span>
-          <h1 className="relative mt-16 text-4xl font-medium tracking-tight">
-            {agent.name}
-          </h1>
-          <p className="relative mt-3 max-w-md text-base/7 text-white/80">
-            {agent.description}
-          </p>
+          <div className="agent-photo-caption relative isolate mt-16 w-full px-8 pb-8">
+            <h1 className="text-4xl font-medium tracking-tight">{agent.name}</h1>
+            <p className="mt-3 max-w-md text-base/7 text-white/90">
+              {agent.description}
+            </p>
+          </div>
         </div>
 
         <dl className="mt-8 space-y-6">
