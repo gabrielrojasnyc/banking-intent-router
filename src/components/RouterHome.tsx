@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
-import { AGENTS } from "@/agents/registry";
+import { AGENTS, agentById } from "@/agents/registry";
 import { DOMAINS } from "@/agents/types";
 import { createCompareRunner, type CompareState } from "@/hooks/compareRunner";
 import { RESTING_STATE } from "@/hooks/liveRouter";
@@ -10,7 +10,7 @@ import { useLiveRoute } from "@/hooks/useLiveRoute";
 import type { CompareResponse } from "@/router/compare";
 import { normaliseQuery } from "@/router/query";
 import type { RouteResponse } from "@/router/route";
-import { agentCardId } from "./AgentCard";
+import { AgentCard, agentCardId } from "./AgentCard";
 import { AgentRow } from "./AgentRow";
 import { ComparePanel } from "./ComparePanel";
 import { DecisionPanel, FIRST_CANDIDATE_ID } from "./DecisionPanel";
@@ -76,6 +76,8 @@ export function RouterHome() {
 
   const outcome = currentResponse?.outcome;
   const matchedAgentId = outcome?.kind === "routed" ? outcome.agentId : null;
+
+  const matchedAgent = matchedAgentId ? agentById(matchedAgentId) : undefined;
 
   useEffect(() => {
     if (!matchedAgentId) return;
@@ -147,6 +149,13 @@ export function RouterHome() {
           </label>
 
           <DecisionPanel state={shownState} />
+
+          {matchedAgent && (
+            <div className="mt-5 flex justify-center text-left">
+              <AgentCard agent={matchedAgent} matched detached />
+            </div>
+          )}
+
           <ComparePanel state={compare} />
         </div>
       </section>

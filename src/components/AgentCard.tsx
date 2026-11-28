@@ -6,18 +6,19 @@ export function agentCardId(agentId: string): string {
   return `agent-card-${agentId}`;
 }
 
-export function AgentCard({
-  agent,
-  matched,
-}: {
+interface AgentCardProps {
   agent: Agent;
   matched: boolean;
-}) {
+  /** A copy shown outside its row. It carries no id, so the row's card stays the one that is scrolled to. */
+  detached?: boolean;
+}
+
+export function AgentCard({ agent, matched, detached = false }: AgentCardProps) {
   const { label, color, icon: Icon } = DOMAIN_META[agent.domain];
 
   return (
     <article
-      id={agentCardId(agent.id)}
+      id={detached ? undefined : agentCardId(agent.id)}
       style={{ backgroundColor: color }}
       className={`relative flex h-72 w-56 shrink-0 snap-start flex-col justify-between overflow-hidden rounded-[28px] p-5 text-white transition-shadow duration-200 ${
         matched ? "shadow-[0_0_0_4px_var(--paper),0_0_0_8px_var(--signal)]" : ""
