@@ -166,4 +166,8 @@ How this was specified and planned, including the decisions that changed along t
 - [Design](docs/superpowers/specs/2026-11-28-banking-intent-router-design.md)
 - [Implementation plan](docs/superpowers/plans/2026-11-28-banking-intent-router.md)
 
+## Licence
+
+[MIT](LICENSE). Use it, change it, ship it. The test queries and saved results in `eval/` are covered too.
+
 Built by Gabriel Rojas at Nagomi Studio.
