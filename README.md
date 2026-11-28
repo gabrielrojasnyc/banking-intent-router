@@ -36,6 +36,19 @@ What sits behind those numbers:
 - **The gate.** At the 0.6 gate, 92% of real requests route straight to an agent and 97.7% of those are right. Raising the gate to 0.9 routes 81% with no wrong routes in this set. The gate stays at 0.6.
 - **By category:** clear 99.2%, look-alike 98.9%, compound 96.7%, vague 97.5%, no-agent 100%.
 
+### Against a general model
+
+The same 50 queries, spread across all categories, went to Claude Haiku 5.5 with every agent offered as a tool and one tool call forced. Scoring here is strict top pick for both sides.
+
+| Measure | Jev | Claude Haiku 5.5 with 211 tools |
+|---------|-----|---------------------------------|
+| Top-pick accuracy | 96% | 94% |
+| Same answer across five runs | 98% | 100% |
+| p50 latency | 210 ms | 701 ms |
+| p95 latency | 358 ms | 1,322 ms |
+
+The general model was not less consistent. It gave the same pick on every repeat. The measured difference is speed, about 3.3 times faster at the median, with accuracy close enough that 50 queries cannot separate them. The Jev calls ran four at a time and the general model calls ran one at a time, so the latency gap is, if anything, understated.
+
 ## Running it
 
 ```bash

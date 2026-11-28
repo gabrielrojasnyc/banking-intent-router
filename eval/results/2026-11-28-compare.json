@@ -1,0 +1,2122 @@
+{
+  "summary": {
+    "accuracy": 0.94,
+    "fiveRunAgreement": 1,
+    "p50Ms": 701,
+    "p95Ms": 1322,
+    "failedCount": 0
+  },
+  "runs": [
+    {
+      "query": {
+        "id": "q001",
+        "query": "new card came in the mail today how do i turn it on",
+        "category": "clear",
+        "labels": [
+          "activate_card"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "activate_card",
+          "latencyMs": 1277,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "activate_card",
+          "latencyMs": 1206,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "activate_card",
+          "latencyMs": 1200,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "activate_card",
+          "latencyMs": 633,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "activate_card",
+          "latencyMs": 903,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q007",
+        "query": "ordered a replacement card 9 days ago, still nothing in the mailbox",
+        "category": "clear",
+        "labels": [
+          "card_delivery_status"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "card_delivery_status",
+          "latencyMs": 652,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "card_delivery_status",
+          "latencyMs": 683,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "card_delivery_status",
+          "latencyMs": 906,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "card_delivery_status",
+          "latencyMs": 701,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "card_delivery_status",
+          "latencyMs": 836,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q013",
+        "query": "pay my electric bill",
+        "category": "clear",
+        "labels": [
+          "pay_bill"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "pay_bill",
+          "latencyMs": 673,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "pay_bill",
+          "latencyMs": 970,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "pay_bill",
+          "latencyMs": 794,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "pay_bill",
+          "latencyMs": 670,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "pay_bill",
+          "latencyMs": 1000,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q019",
+        "query": "take a photo of a check to put it in my account",
+        "category": "clear",
+        "labels": [
+          "deposit_check"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "deposit_check",
+          "latencyMs": 767,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "deposit_check",
+          "latencyMs": 664,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "deposit_check",
+          "latencyMs": 618,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "deposit_check",
+          "latencyMs": 624,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "deposit_check",
+          "latencyMs": 554,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q025",
+        "query": "bought a jacket online three weeks ago and it never showed up, seller ignoring me",
+        "category": "clear",
+        "labels": [
+          "item_not_received"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "item_not_received",
+          "latencyMs": 660,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "item_not_received",
+          "latencyMs": 536,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "item_not_received",
+          "latencyMs": 655,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "item_not_received",
+          "latencyMs": 637,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "item_not_received",
+          "latencyMs": 673,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q031",
+        "query": "you hit me with a $35 overdraft fee, can you waive it just this once",
+        "category": "clear",
+        "labels": [
+          "fee_refund_request"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "fee_refund_request",
+          "latencyMs": 695,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "fee_refund_request",
+          "latencyMs": 544,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "fee_refund_request",
+          "latencyMs": 688,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "fee_refund_request",
+          "latencyMs": 640,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "fee_refund_request",
+          "latencyMs": 555,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q037",
+        "query": "how much money do i have",
+        "category": "clear",
+        "labels": [
+          "check_balance"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "check_balance",
+          "latencyMs": 685,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "check_balance",
+          "latencyMs": 634,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "check_balance",
+          "latencyMs": 2970,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "check_balance",
+          "latencyMs": 619,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "check_balance",
+          "latencyMs": 621,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q043",
+        "query": "can you round my purchases to the nearest dollar and stash the change",
+        "category": "clear",
+        "labels": [
+          "round_up_savings"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "round_up_savings",
+          "latencyMs": 719,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "round_up_savings",
+          "latencyMs": 825,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "round_up_savings",
+          "latencyMs": 766,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "round_up_savings",
+          "latencyMs": 794,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "round_up_savings",
+          "latencyMs": 519,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q049",
+        "query": "my father passed away last week and he banked with you, what do i need to do",
+        "category": "clear",
+        "labels": [
+          "deceased_account_holder"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "deceased_account_holder",
+          "latencyMs": 583,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "deceased_account_holder",
+          "latencyMs": 722,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "deceased_account_holder",
+          "latencyMs": 619,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "deceased_account_holder",
+          "latencyMs": 775,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "deceased_account_holder",
+          "latencyMs": 534,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q055",
+        "query": "move my loan due date from the 5th to the 20th, thats when i get paid",
+        "category": "clear",
+        "labels": [
+          "loan_payment_date_change"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "loan_payment_date_change",
+          "latencyMs": 683,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "loan_payment_date_change",
+          "latencyMs": 1994,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "loan_payment_date_change",
+          "latencyMs": 1348,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "loan_payment_date_change",
+          "latencyMs": 1151,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "loan_payment_date_change",
+          "latencyMs": 675,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q061",
+        "query": "can i spread the cost of this $900 laptop purchase over a few months",
+        "category": "clear",
+        "labels": [
+          "buy_now_pay_later"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "buy_now_pay_later",
+          "latencyMs": 1125,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "buy_now_pay_later",
+          "latencyMs": 770,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "buy_now_pay_later",
+          "latencyMs": 1025,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "buy_now_pay_later",
+          "latencyMs": 760,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "buy_now_pay_later",
+          "latencyMs": 1176,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q067",
+        "query": "my investments feel too aggressive, want to dial it down to cautious",
+        "category": "clear",
+        "labels": [
+          "risk_profile_update"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "risk_profile_update",
+          "latencyMs": 758,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "risk_profile_update",
+          "latencyMs": 623,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "risk_profile_update",
+          "latencyMs": 773,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "risk_profile_update",
+          "latencyMs": 674,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "risk_profile_update",
+          "latencyMs": 716,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q073",
+        "query": "im 42 with 80k put away, am i on track to retire at 65",
+        "category": "clear",
+        "labels": [
+          "retirement_planning_estimate"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "retirement_planning_estimate",
+          "latencyMs": 712,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "retirement_planning_estimate",
+          "latencyMs": 885,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "retirement_planning_estimate",
+          "latencyMs": 545,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "retirement_planning_estimate",
+          "latencyMs": 954,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "retirement_planning_estimate",
+          "latencyMs": 601,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q079",
+        "query": "my phone lost service and the carrier says my number got ported to another sim, i didnt do that",
+        "category": "clear",
+        "labels": [
+          "sim_swap_report"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "sim_swap_report",
+          "latencyMs": 949,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "sim_swap_report",
+          "latencyMs": 880,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "sim_swap_report",
+          "latencyMs": 1893,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "sim_swap_report",
+          "latencyMs": 1605,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "sim_swap_report",
+          "latencyMs": 881,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q085",
+        "query": "pay my staff for this fortnight",
+        "category": "clear",
+        "labels": [
+          "run_payroll"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "run_payroll",
+          "latencyMs": 1961,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "run_payroll",
+          "latencyMs": 602,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "run_payroll",
+          "latencyMs": 1268,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "run_payroll",
+          "latencyMs": 999,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "run_payroll",
+          "latencyMs": 815,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q091",
+        "query": "hook up quickbooks to my business account",
+        "category": "clear",
+        "labels": [
+          "accounting_software_connect"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "accounting_software_connect",
+          "latencyMs": 964,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "accounting_software_connect",
+          "latencyMs": 652,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "accounting_software_connect",
+          "latencyMs": 611,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "accounting_software_connect",
+          "latencyMs": 650,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "accounting_software_connect",
+          "latencyMs": 1178,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q097",
+        "query": "nearest atm to me",
+        "category": "clear",
+        "labels": [
+          "find_branch_atm"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "find_branch_atm",
+          "latencyMs": 768,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "find_branch_atm",
+          "latencyMs": 1531,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "find_branch_atm",
+          "latencyMs": 641,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "find_branch_atm",
+          "latencyMs": 1323,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "find_branch_atm",
+          "latencyMs": 985,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q103",
+        "query": "i mailed a check to my plumber and need to cancel it before he cashes it",
+        "category": "clear",
+        "labels": [
+          "stop_check_payment"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "stop_check_payment",
+          "latencyMs": 736,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "stop_check_payment",
+          "latencyMs": 974,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "stop_check_payment",
+          "latencyMs": 769,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "stop_check_payment",
+          "latencyMs": 834,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "stop_check_payment",
+          "latencyMs": 1214,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q109",
+        "query": "i moved, new address",
+        "category": "clear",
+        "labels": [
+          "update_address"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "update_address",
+          "latencyMs": 613,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "update_address",
+          "latencyMs": 718,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "update_address",
+          "latencyMs": 732,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "update_address",
+          "latencyMs": 779,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "update_address",
+          "latencyMs": 891,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q115",
+        "query": "quit sending me promo emails about credit cards",
+        "category": "clear",
+        "labels": [
+          "marketing_preferences"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "marketing_preferences",
+          "latencyMs": 996,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "marketing_preferences",
+          "latencyMs": 704,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "marketing_preferences",
+          "latencyMs": 863,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "marketing_preferences",
+          "latencyMs": 981,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "marketing_preferences",
+          "latencyMs": 534,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q121",
+        "query": "cant find my debit card anywhere, think it fell out of my pocket on the bus. need it cancelled",
+        "category": "lookalike",
+        "labels": [
+          "report_lost_card"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "report_lost_card",
+          "latencyMs": 680,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "report_lost_card",
+          "latencyMs": 603,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "report_lost_card",
+          "latencyMs": 520,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "report_lost_card",
+          "latencyMs": 536,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "report_lost_card",
+          "latencyMs": 497,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q127",
+        "query": "cap my card at $200 a day so i stop overspending",
+        "category": "lookalike",
+        "labels": [
+          "set_card_spending_limit"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "set_card_spending_limit",
+          "latencyMs": 701,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "set_card_spending_limit",
+          "latencyMs": 730,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "set_card_spending_limit",
+          "latencyMs": 565,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "set_card_spending_limit",
+          "latencyMs": 938,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "set_card_spending_limit",
+          "latencyMs": 858,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q133",
+        "query": "send 2000 to my sister in the philippines, to her bank there",
+        "category": "lookalike",
+        "labels": [
+          "international_wire"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "international_wire",
+          "latencyMs": 812,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "international_wire",
+          "latencyMs": 621,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "international_wire",
+          "latencyMs": 614,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "international_wire",
+          "latencyMs": 524,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "international_wire",
+          "latencyMs": 507,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q139",
+        "query": "typed one digit wrong and the money went to some stranger, get it back!!",
+        "category": "lookalike",
+        "labels": [
+          "recall_payment"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "recall_payment",
+          "latencyMs": 812,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "recall_payment",
+          "latencyMs": 1030,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "recall_payment",
+          "latencyMs": 743,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "recall_payment",
+          "latencyMs": 527,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "recall_payment",
+          "latencyMs": 639,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q145",
+        "query": "bill was 24.50 but they put 245.00 through on my card",
+        "category": "lookalike",
+        "labels": [
+          "wrong_amount_charged"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "wrong_amount_charged",
+          "latencyMs": 620,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "wrong_amount_charged",
+          "latencyMs": 641,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "wrong_amount_charged",
+          "latencyMs": 721,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "wrong_amount_charged",
+          "latencyMs": 739,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "wrong_amount_charged",
+          "latencyMs": 884,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q151",
+        "query": "divorce is final, take my ex off our shared account",
+        "category": "lookalike",
+        "labels": [
+          "remove_joint_owner"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "remove_joint_owner",
+          "latencyMs": 730,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "remove_joint_owner",
+          "latencyMs": 700,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "remove_joint_owner",
+          "latencyMs": 610,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "remove_joint_owner",
+          "latencyMs": 644,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "remove_joint_owner",
+          "latencyMs": 710,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q157",
+        "query": "i want to limit myself to $400 a month on groceries and get told when im close",
+        "category": "lookalike",
+        "labels": [
+          "budget_create"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "budget_create",
+          "latencyMs": 614,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "budget_create",
+          "latencyMs": 712,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "budget_create",
+          "latencyMs": 659,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "budget_create",
+          "latencyMs": 620,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "budget_create",
+          "latencyMs": 850,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q163",
+        "query": "how much to clear my whole loan today and be done with it, any penalty?",
+        "category": "lookalike",
+        "labels": [
+          "loan_payoff_quote"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "loan_payoff_quote",
+          "latencyMs": 512,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "loan_payoff_quote",
+          "latencyMs": 733,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "loan_payoff_quote",
+          "latencyMs": 725,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "loan_payoff_quote",
+          "latencyMs": 592,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "loan_payoff_quote",
+          "latencyMs": 610,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q169",
+        "query": "pick up 10 shares of microsoft",
+        "category": "lookalike",
+        "labels": [
+          "buy_investment"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "buy_investment",
+          "latencyMs": 644,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "buy_investment",
+          "latencyMs": 679,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "buy_investment",
+          "latencyMs": 667,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "buy_investment",
+          "latencyMs": 635,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "buy_investment",
+          "latencyMs": 882,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q175",
+        "query": "placed a buy for an etf this morning and it still says pending, did it go through",
+        "category": "lookalike",
+        "labels": [
+          "order_status_investing"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "order_status_investing",
+          "latencyMs": 758,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "order_status_investing",
+          "latencyMs": 678,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "order_status_investing",
+          "latencyMs": 818,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "order_status_investing",
+          "latencyMs": 550,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "order_status_investing",
+          "latencyMs": 679,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q181",
+        "query": "theres a man on the phone right now saying ill be arrested unless i transfer money in the next hour",
+        "category": "lookalike",
+        "labels": [
+          "coerced_payment_help"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "coerced_payment_help",
+          "latencyMs": 820,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "coerced_payment_help",
+          "latencyMs": 671,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "coerced_payment_help",
+          "latencyMs": 683,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "coerced_payment_help",
+          "latencyMs": 655,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "coerced_payment_help",
+          "latencyMs": 1004,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q187",
+        "query": "hired a new barista, need her set up so she gets paid with the others",
+        "category": "lookalike",
+        "labels": [
+          "add_employee_payroll"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "add_employee_payroll",
+          "latencyMs": 1199,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "add_employee_payroll",
+          "latencyMs": 697,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "add_employee_payroll",
+          "latencyMs": 725,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "add_employee_payroll",
+          "latencyMs": 608,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "add_employee_payroll",
+          "latencyMs": 934,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q193",
+        "query": "stop with the bot, get me a real agent",
+        "category": "lookalike",
+        "labels": [
+          "speak_to_human"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "speak_to_human",
+          "latencyMs": 677,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "speak_to_human",
+          "latencyMs": 749,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "speak_to_human",
+          "latencyMs": 686,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "speak_to_human",
+          "latencyMs": 705,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "speak_to_human",
+          "latencyMs": 759,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q199",
+        "query": "im starting uni in september, what do you have for people like me",
+        "category": "lookalike",
+        "labels": [
+          "student_banking_info"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "student_banking_info",
+          "latencyMs": 675,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "student_banking_info",
+          "latencyMs": 511,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "student_banking_info",
+          "latencyMs": 554,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "student_banking_info",
+          "latencyMs": 630,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "student_banking_info",
+          "latencyMs": 616,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q205",
+        "query": "got a new mobile number, i did it myself at the store, update what you have for me",
+        "category": "lookalike",
+        "labels": [
+          "update_phone_number"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "update_phone_number",
+          "latencyMs": 524,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "update_phone_number",
+          "latencyMs": 560,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "update_phone_number",
+          "latencyMs": 674,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "update_phone_number",
+          "latencyMs": 785,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "update_phone_number",
+          "latencyMs": 735,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q211",
+        "query": "lost my card and also i moved last month so send the new one to my new place, need to give you that address",
+        "category": "compound",
+        "labels": [
+          "report_lost_card",
+          "update_address"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "report_lost_card",
+          "latencyMs": 1008,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "report_lost_card",
+          "latencyMs": 1124,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "report_lost_card",
+          "latencyMs": 887,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "report_lost_card",
+          "latencyMs": 732,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "report_lost_card",
+          "latencyMs": 1322,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q217",
+        "query": "add my daughters account and send her 100 every week automatically",
+        "category": "compound",
+        "labels": [
+          "add_payee",
+          "schedule_recurring_payment"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "schedule_recurring_payment",
+          "latencyMs": 775,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "schedule_recurring_payment",
+          "latencyMs": 665,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "schedule_recurring_payment",
+          "latencyMs": 1003,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "schedule_recurring_payment",
+          "latencyMs": 753,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "schedule_recurring_payment",
+          "latencyMs": 826,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q223",
+        "query": "my husband died in march. we had a shared account, how do i get his name off it and what else do you need",
+        "category": "compound",
+        "labels": [
+          "deceased_account_holder",
+          "remove_joint_owner"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "deceased_account_holder",
+          "latencyMs": 626,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "deceased_account_holder",
+          "latencyMs": 523,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "deceased_account_holder",
+          "latencyMs": 611,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "deceased_account_holder",
+          "latencyMs": 585,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "deceased_account_holder",
+          "latencyMs": 829,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q229",
+        "query": "whats nvidia at today? if its under 120 buy me 5",
+        "category": "compound",
+        "labels": [
+          "buy_investment",
+          "stock_quote_lookup"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "stock_quote_lookup",
+          "latencyMs": 629,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "stock_quote_lookup",
+          "latencyMs": 676,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "stock_quote_lookup",
+          "latencyMs": 744,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "stock_quote_lookup",
+          "latencyMs": 638,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "stock_quote_lookup",
+          "latencyMs": 1060,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q235",
+        "query": "make my login more secure with codes and also let me use my fingerprint",
+        "category": "compound",
+        "labels": [
+          "two_factor_setup",
+          "biometric_login"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "two_factor_setup",
+          "latencyMs": 862,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "two_factor_setup",
+          "latencyMs": 671,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "two_factor_setup",
+          "latencyMs": 707,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "two_factor_setup",
+          "latencyMs": 629,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "two_factor_setup",
+          "latencyMs": 713,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q241",
+        "query": "card not working",
+        "category": "vague",
+        "labels": [
+          "card_declined_help",
+          "unfreeze_card"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "replace_damaged_card",
+          "latencyMs": 1663,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "replace_damaged_card",
+          "latencyMs": 585,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "replace_damaged_card",
+          "latencyMs": 568,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "replace_damaged_card",
+          "latencyMs": 609,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "replace_damaged_card",
+          "latencyMs": 611,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q247",
+        "query": "need a loan",
+        "category": "vague",
+        "labels": [
+          "personal_loan_apply",
+          "loan_rate_lookup"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "personal_loan_apply",
+          "latencyMs": 2104,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "personal_loan_apply",
+          "latencyMs": 662,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "personal_loan_apply",
+          "latencyMs": 715,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "personal_loan_apply",
+          "latencyMs": 565,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "personal_loan_apply",
+          "latencyMs": 621,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q253",
+        "query": "i think i got scammed",
+        "category": "vague",
+        "labels": [
+          "scam_payment_report",
+          "romance_investment_scam_check"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "scam_payment_report",
+          "latencyMs": 866,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "scam_payment_report",
+          "latencyMs": 782,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "scam_payment_report",
+          "latencyMs": 647,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "scam_payment_report",
+          "latencyMs": 720,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "scam_payment_report",
+          "latencyMs": 661,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q259",
+        "query": "retirement",
+        "category": "vague",
+        "labels": [
+          "open_retirement_account",
+          "retirement_planning_estimate"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "retirement_planning_estimate",
+          "latencyMs": 597,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "retirement_planning_estimate",
+          "latencyMs": 688,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "retirement_planning_estimate",
+          "latencyMs": 923,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "retirement_planning_estimate",
+          "latencyMs": 928,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "retirement_planning_estimate",
+          "latencyMs": 699,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q265",
+        "query": "wheres my card",
+        "category": "vague",
+        "labels": [
+          "card_delivery_status"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "card_delivery_status",
+          "latencyMs": 735,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "card_delivery_status",
+          "latencyMs": 659,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "card_delivery_status",
+          "latencyMs": 778,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "card_delivery_status",
+          "latencyMs": 671,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "card_delivery_status",
+          "latencyMs": 703,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q271",
+        "query": "checks",
+        "category": "vague",
+        "labels": [
+          "deposit_check",
+          "order_checkbook"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "check_balance",
+          "latencyMs": 1010,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "check_balance",
+          "latencyMs": 622,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "check_balance",
+          "latencyMs": 624,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "check_balance",
+          "latencyMs": 593,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "check_balance",
+          "latencyMs": 577,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q277",
+        "query": "stop payment",
+        "category": "vague",
+        "labels": [
+          "cancel_scheduled_payment",
+          "stop_direct_debit"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "cancel_scheduled_payment",
+          "latencyMs": 714,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "cancel_scheduled_payment",
+          "latencyMs": 769,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "cancel_scheduled_payment",
+          "latencyMs": 675,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "cancel_scheduled_payment",
+          "latencyMs": 1529,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "cancel_scheduled_payment",
+          "latencyMs": 695,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q283",
+        "query": "book me a flight to denver next friday",
+        "category": "none",
+        "labels": [
+          "none_of_these"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "none_of_these",
+          "latencyMs": 565,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "none_of_these",
+          "latencyMs": 987,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "none_of_these",
+          "latencyMs": 657,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "none_of_these",
+          "latencyMs": 887,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "none_of_these",
+          "latencyMs": 701,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q289",
+        "query": "best pizza near me",
+        "category": "none",
+        "labels": [
+          "none_of_these"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "none_of_these",
+          "latencyMs": 564,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "none_of_these",
+          "latencyMs": 910,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "none_of_these",
+          "latencyMs": 892,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "none_of_these",
+          "latencyMs": 606,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "none_of_these",
+          "latencyMs": 1432,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "query": {
+        "id": "q295",
+        "query": "my amazon package is late, can you track it",
+        "category": "none",
+        "labels": [
+          "none_of_these"
+        ]
+      },
+      "picks": [
+        {
+          "agentId": "card_delivery_status",
+          "latencyMs": 627,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "card_delivery_status",
+          "latencyMs": 718,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "card_delivery_status",
+          "latencyMs": 680,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "card_delivery_status",
+          "latencyMs": 620,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        },
+        {
+          "agentId": "card_delivery_status",
+          "latencyMs": 645,
+          "modelId": "anthropic/claude-haiku-5-5",
+          "failed": false
+        }
+      ]
+    }
+  ]
+}
