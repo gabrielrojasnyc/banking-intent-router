@@ -150,13 +150,15 @@ export function RouterHome() {
 
           <DecisionPanel state={shownState} />
 
+
+          {/* The comparison sits directly under the answer, above the card, so the two results read together. */}
+          <ComparePanel state={compare} />
+
           {matchedAgent && (
             <div className="mt-5 flex justify-center text-left">
               <AgentCard agent={matchedAgent} matched detached />
             </div>
           )}
-
-          <ComparePanel state={compare} />
         </div>
       </section>
 
