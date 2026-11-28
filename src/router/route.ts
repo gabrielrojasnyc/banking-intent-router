@@ -12,6 +12,12 @@ export interface RouteResponse {
   outcome: RouteOutcome;
 }
 
+function summarise(decision: Decision): RouteResponse['decision'] {
+  const { agentId, confidence, needsHuman, latencyMs, source, modelId } = decision;
+  const top = topProbabilities(decision, TOP_COUNT);
+  return { agentId, confidence, needsHuman, latencyMs, source, modelId, top };
+}
+
 function wasAborted(error: unknown, signal?: AbortSignal): boolean {
   return (
     signal?.aborted === true ||
@@ -39,11 +45,9 @@ export async function routeQuery(
     decision = keywordDecision(query);
   }
 
-  const { probabilities: _full, ...summary } = decision;
-
   return {
     query,
-    decision: { ...summary, top: topProbabilities(decision, TOP_COUNT) },
+    decision: summarise(decision),
     outcome: resolveOutcome(decision),
   };
 }

@@ -1,0 +1,210 @@
+report_lost_card	Report a Lost Card	cards
+freeze_card	Freeze a Card	cards
+unfreeze_card	Unfreeze a Card	cards
+replace_damaged_card	Replace a Damaged Card	cards
+activate_card	Activate a New Card	cards
+change_card_pin	Change Card PIN	cards
+reset_forgotten_pin	Reset a Forgotten PIN	cards
+card_declined_help	Card Declined	cards
+set_card_spending_limit	Card Spending Limit	cards
+card_travel_notice	Travel Notice	cards
+add_card_to_wallet	Add to Phone Wallet	cards
+virtual_card_create	Create a Virtual Card	cards
+order_additional_card	Add a Cardholder	cards
+card_delivery_status	Card Delivery Status	cards
+view_card_details	View Card Number	cards
+contactless_settings	Contactless Settings	cards
+online_purchase_controls	Online and Abroad Controls	cards
+card_rewards_balance	Rewards and Cashback	cards
+upgrade_card_tier	Upgrade My Card	cards
+close_credit_card	Close a Credit Card	cards
+card_cash_advance	Cash Advance	cards
+send_money_person	Send Money to a Person	payments
+transfer_between_own_accounts	Move Money Between My Accounts	payments
+international_wire	Send Money Abroad	payments
+domestic_wire	Domestic Wire	payments
+pay_bill	Pay a Bill	payments
+schedule_recurring_payment	Set Up a Recurring Payment	payments
+cancel_scheduled_payment	Cancel a Scheduled Payment	payments
+stop_direct_debit	Stop a Company Taking Payments	payments
+add_payee	Add a Payee	payments
+manage_payees	Edit or Remove a Payee	payments
+request_money	Request Money	payments
+split_bill	Split a Bill	payments
+payment_status	Where Is My Payment	payments
+recall_payment	Sent to the Wrong Person	payments
+raise_transfer_limit	Raise My Transfer Limit	payments
+deposit_check	Deposit a Check	payments
+direct_deposit_setup	Set Up Direct Deposit	payments
+currency_exchange	Exchange Currency	payments
+order_foreign_cash	Order Foreign Cash	payments
+tax_payment	Pay Taxes	payments
+cash_withdrawal_no_card	Cardless Cash	payments
+dispute_charge	Dispute a Charge	disputes
+duplicate_charge	Charged Twice	disputes
+item_not_received	Item Never Arrived	disputes
+item_not_as_described	Not What I Ordered	disputes
+refund_not_received	Missing Refund	disputes
+subscription_still_charging	Cancelled but Still Charged	disputes
+wrong_amount_charged	Charged the Wrong Amount	disputes
+atm_cash_not_dispensed	Cash Machine Kept My Money	disputes
+atm_deposit_missing	Deposit Not Showing	disputes
+dispute_status	Dispute Status	disputes
+dispute_add_evidence	Add Evidence to a Dispute	disputes
+dispute_withdraw	Withdraw a Dispute	disputes
+dispute_decision_appeal	Appeal a Dispute Decision	disputes
+fee_refund_request	Refund a Bank Fee	disputes
+interest_charge_query	Question an Interest Charge	disputes
+unrecognized_merchant_name	Unfamiliar Shop Name	disputes
+hotel_car_hold	Pending Hold Not Released	disputes
+free_trial_charge	Charged After a Free Trial	disputes
+cancelled_service_refund	Refund for a Cancelled Event	disputes
+file_complaint	Make a Complaint	disputes
+check_balance	Check My Balance	accounts
+transaction_history	Find a Transaction	accounts
+download_statement	Get a Statement	accounts
+open_checking_account	Open a Checking Account	accounts
+open_savings_account	Open a Savings Account	accounts
+close_account	Close an Account	accounts
+add_joint_owner	Add a Joint Owner	accounts
+remove_joint_owner	Remove a Joint Owner	accounts
+account_details_lookup	Account and Routing Number	accounts
+overdraft_setup	Overdraft	accounts
+savings_goal_create	Savings Goal	accounts
+round_up_savings	Round-Up Savings	accounts
+interest_rate_lookup	Savings Interest Rate	accounts
+certificate_of_deposit_open	Fixed-Term Deposit	accounts
+proof_of_funds_letter	Proof of Funds Letter	accounts
+tax_documents	Tax Forms	accounts
+account_frozen_help	My Account Is Locked	accounts
+rename_account	Rename an Account	accounts
+open_child_account	Open a Child's Account	accounts
+spending_insights	Spending Breakdown	accounts
+budget_create	Set a Budget	accounts
+switch_bank_to_us	Switch Banks	accounts
+deceased_account_holder	Bereavement	accounts
+personal_loan_apply	Apply for a Personal Loan	lending
+mortgage_apply	Apply for a Mortgage	lending
+mortgage_preapproval	Mortgage Pre-Approval	lending
+mortgage_refinance	Refinance My Mortgage	lending
+auto_loan_apply	Car Loan	lending
+student_loan_apply	Student Loan	lending
+home_equity_line	Borrow Against My Home	lending
+credit_card_apply	Apply for a Credit Card	lending
+credit_limit_increase	Raise My Credit Limit	lending
+loan_payment_make	Make a Loan Payment	lending
+loan_payoff_quote	Pay Off a Loan Early	lending
+loan_payment_date_change	Change My Payment Date	lending
+payment_hardship	I Cannot Make My Payments	lending
+loan_application_status	Application Status	lending
+loan_balance_lookup	Loan Balance	lending
+balance_transfer	Balance Transfer	lending
+debt_consolidation	Combine My Debts	lending
+credit_score_check	Credit Score	lending
+mortgage_escrow_query	Escrow Question	lending
+loan_rate_lookup	Loan Rates	lending
+buy_now_pay_later	Pay in Instalments	lending
+open_brokerage_account	Open an Investing Account	investing
+open_retirement_account	Open a Retirement Account	investing
+portfolio_summary	Portfolio Value	investing
+buy_investment	Buy Stocks or Funds	investing
+sell_investment	Sell Stocks or Funds	investing
+recurring_investment	Invest Automatically	investing
+investment_withdrawal	Withdraw From Investments	investing
+retirement_rollover	Roll Over an Old 401(k)	investing
+retirement_contribution	Add to My Retirement Account	investing
+retirement_withdrawal	Take Money From Retirement	investing
+robo_advisor_setup	Managed Portfolio	investing
+financial_advisor_booking	Talk to a Financial Advisor	investing
+risk_profile_update	Change My Risk Level	investing
+dividend_settings	Dividend Settings	investing
+investment_tax_forms	Investment Tax Forms	investing
+transfer_investments_in	Move Investments Here	investing
+college_savings_plan	Education Savings	investing
+stock_quote_lookup	Stock Price	investing
+order_status_investing	Trade Status	investing
+beneficiary_update	Update Beneficiaries	investing
+retirement_planning_estimate	Am I Saving Enough	investing
+card_fraud_report	Report Card Fraud	fraud
+account_takeover_report	Someone Got Into My Account	fraud
+scam_payment_report	I Paid a Scammer	fraud
+suspicious_message_report	Suspicious Message	fraud
+fraud_alert_response	Respond to a Fraud Alert	fraud
+identity_theft_report	Identity Theft	fraud
+fraud_claim_status	Fraud Claim Status	fraud
+check_fraud_report	Check Fraud	fraud
+elder_abuse_report	Concern About a Relative	fraud
+compromised_details_report	My Details Were Leaked	fraud
+lock_all_accounts	Lock Everything Now	fraud
+transaction_monitoring_alerts	Fraud Alert Settings	fraud
+trusted_device_review	Review My Devices	fraud
+coerced_payment_help	Being Pressured to Pay	fraud
+romance_investment_scam_check	Is This a Scam	fraud
+unauthorized_bank_transfer	Transfer I Did Not Make	fraud
+sim_swap_report	My Phone Number Was Hijacked	fraud
+credit_freeze_guidance	Freeze My Credit	fraud
+fake_merchant_report	Report a Fake Website	fraud
+money_mule_concern	Asked to Move Money for Someone	fraud
+open_business_account	Open a Business Account	business
+business_loan_apply	Business Loan	business
+business_line_of_credit	Business Line of Credit	business
+run_payroll	Run Payroll	business
+add_employee_payroll	Add an Employee to Payroll	business
+merchant_services_setup	Accept Card Payments	business
+create_invoice	Send an Invoice	business
+invoice_payment_status	Has My Customer Paid	business
+pay_supplier	Pay a Supplier	business
+bulk_payments	Batch Payments	business
+issue_employee_card	Employee Cards	business
+manage_user_permissions	Team Access	business
+business_tax_payment	Pay Business Taxes	business
+accounting_software_connect	Connect Accounting Software	business
+cash_flow_forecast	Cash Flow Forecast	business
+merchant_chargeback_response	Respond to a Chargeback	business
+merchant_payout_status	Where Are My Card Takings	business
+business_expense_report	Business Expenses	business
+equipment_financing	Finance Equipment	business
+business_details_update	Update Business Details	business
+cash_deposit_business	Deposit Business Cash	business
+find_branch_atm	Find a Branch or Cash Machine	support
+book_branch_appointment	Book a Branch Appointment	support
+speak_to_human	Talk to a Person	support
+branch_hours	Opening Hours	support
+fees_and_charges_info	Fees and Charges	support
+app_technical_problem	App Is Not Working	support
+notary_service	Notary and Certified Documents	support
+safe_deposit_box	Safe Deposit Box	support
+order_checkbook	Order Checks	support
+stop_check_payment	Stop a Check	support
+cashiers_check_order	Cashier's Check	support
+accessibility_support	Accessibility Support	support
+language_support	Help in Another Language	support
+product_comparison	Compare Accounts	support
+feedback_submit	Give Feedback	support
+service_outage_status	Is There an Outage	support
+power_of_attorney_setup	Power of Attorney	support
+student_banking_info	Student Banking	support
+moving_abroad_guidance	Moving Abroad	support
+insurance_products_info	Insurance	support
+financial_education	Explain a Banking Term	support
+reset_password	Reset My Password	settings
+change_password	Change My Password	settings
+recover_username	Forgot My Username	settings
+update_address	Change My Address	settings
+update_phone_number	Change My Phone Number	settings
+update_email	Change My Email	settings
+change_legal_name	Change My Name	settings
+notification_preferences	Notifications	settings
+paperless_statements	Go Paperless	settings
+two_factor_setup	Two-Step Verification	settings
+biometric_login	Face or Fingerprint Login	settings
+language_preference	App Language	settings
+marketing_preferences	Stop Marketing	settings
+privacy_data_request	My Data	settings
+linked_external_accounts	Link Another Bank	settings
+third_party_app_access	Connected Apps	settings
+default_account_setting	Default Account	settings
+dark_mode_appearance	Appearance	settings
+security_questions_update	Security Questions	settings
+close_online_profile	Delete Online Access	settings
+update_income_employment	Update Income or Job	settings
