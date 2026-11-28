@@ -8,7 +8,7 @@
 
 **Tech Stack:** Next.js (App Router), TypeScript, Tailwind, Geist font, AI SDK 7 (`experimental_decide`, model `typesafe-ai/jev` through Vercel AI Gateway), Vitest, npm, Vercel.
 
-**Spec:** [docs/superpowers/specs/2026-11-28-banking-intent-router-design.md](../specs/2026-11-28-banking-intent-router-design.md). Visual reference: [reference-style.webp](../specs/reference-style.webp).
+**Spec:** [docs/superpowers/specs/2026-11-28-banking-intent-router-design.md](../specs/2026-11-28-banking-intent-router-design.md).
 
 ## Global Constraints
 
@@ -303,7 +303,7 @@ This task proves the foundation the whole plan stands on. If it fails, stop and 
 
 ### Task 7: The page
 
-Load the `frontend-design:frontend-design` skill before starting. Follow [reference-style.webp](../specs/reference-style.webp) for layout and feel.
+Load the `frontend-design:frontend-design` skill before starting. Follow the layout described in the design: centred headline, one pill-shaped search bar, rows of rounded cards.
 
 **Files:**
 - Create: `src/hooks/useLiveRoute.ts`, `src/components/{SearchBar,DecisionPanel,AgentRow,AgentCard}.tsx`, `src/app/agents/[id]/page.tsx`

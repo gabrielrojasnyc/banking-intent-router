@@ -86,7 +86,7 @@ The gate values start as guesses and are set from the test set results.
    Disputes     [agent] [agent] [agent] [agent] ->
 ```
 
-The visual language follows the reference screenshot, saved as [reference-style.webp](reference-style.webp): centred headline, one pill-shaped search bar, rows of rounded cards below. Rows are agents grouped by domain. Routing happens as the person types, after a short pause, with earlier requests cancelled. The matching card highlights and its row scrolls into view, so the person sees the system find the agent among all the others.
+The visual language follows a reference screenshot supplied during design, which is not included in this repo: centred headline, one pill-shaped search bar, rows of rounded cards below. Rows are agents grouped by domain. Routing happens as the person types, after a short pause, with earlier requests cancelled. The matching card highlights and its row scrolls into view, so the person sees the system find the agent among all the others.
 
 Selecting an agent opens its stub: what it is, what it would ask next, what it would do.
 
