@@ -1,5 +1,6 @@
-import { jevDecide, MAX_QUERY_LENGTH, type DecideFn } from "./decide";
+import { jevDecide, type DecideFn } from "./decide";
 import { keywordDecision } from "./fallback";
+import { normaliseQuery } from "./query";
 import { resolveOutcome, topProbabilities } from "./gate";
 import type { Decision, RankedAgent, RouteOutcome } from "./types";
 
@@ -13,9 +14,16 @@ export interface RouteResponse {
 }
 
 function summarise(decision: Decision): RouteResponse['decision'] {
-  const { agentId, confidence, needsHuman, latencyMs, source, modelId } = decision;
+  const { agentId, confidence, needsHuman, latencyMs, source, modelId, failureReason } = decision;
   const top = topProbabilities(decision, TOP_COUNT);
-  return { agentId, confidence, needsHuman, latencyMs, source, modelId, top };
+  return { agentId, confidence, needsHuman, latencyMs, source, modelId, failureReason, top };
+}
+
+/** A short, stable name for why the model call failed: the error name, with the HTTP status when there is one. */
+function failureReason(error: unknown): string {
+  if (!(error instanceof Error)) return "UnknownError";
+  const status = (error as { statusCode?: unknown }).statusCode;
+  return typeof status === "number" ? `${error.name}:${status}` : error.name;
 }
 
 function wasAborted(error: unknown, signal?: AbortSignal): boolean {
@@ -31,7 +39,7 @@ export async function routeQuery(
   deps: { decide?: DecideFn } = {},
   signal?: AbortSignal,
 ): Promise<RouteResponse | null> {
-  const query = rawQuery.trim().slice(0, MAX_QUERY_LENGTH);
+  const query = normaliseQuery(rawQuery);
   if (query.length === 0) return null;
 
   const decide = deps.decide ?? jevDecide;
@@ -42,7 +50,7 @@ export async function routeQuery(
   } catch (error) {
     if (wasAborted(error, signal)) throw error;
     console.error("Router call failed, using keyword fallback:", error);
-    decision = keywordDecision(query);
+    decision = { ...keywordDecision(query), failureReason: failureReason(error) };
   }
 
   return {

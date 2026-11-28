@@ -36,10 +36,8 @@ describe('passes', () => {
     expect(passes(compound, response(['check_balance', 'freeze_card']))).toBe(false);
   });
 
-  test('vague passes when a label is in the top three', () => {
-    const vague = query('vague', ['card_declined_help']);
-    expect(passes(vague, response(['freeze_card', 'unfreeze_card', 'card_declined_help']))).toBe(true);
-    expect(passes(vague, response(['a', 'b', 'c', 'card_declined_help']))).toBe(false);
+  test('vague passes when the top pick is a label', () => {
+    expect(passes(query('vague', ['card_declined_help']), response(['card_declined_help']))).toBe(true);
   });
 
   test('none passes on the none pick', () => {
@@ -98,6 +96,47 @@ describe('summarise', () => {
 
   test('fallback responses are counted', () => {
     expect(summarise(runs).fallbackCount).toBe(0);
+  });
+});
+
+describe("spec scoring for vague queries", () => {
+  const vague = query("vague", ["card_declined_help"]);
+
+  test("a confident route to a non-label agent fails even when the label is in the top three", () => {
+    expect(passes(vague, response(["freeze_card", "card_declined_help"]))).toBe(false);
+  });
+
+  test("a did-you-mean list that contains the label passes", () => {
+    const unsure = response(["freeze_card", "card_declined_help"], {
+      outcome: { kind: "did_you_mean", candidates: ["freeze_card", "card_declined_help"], offerHuman: false },
+    });
+    expect(passes(vague, unsure)).toBe(true);
+  });
+
+  test("a confident no-agent outcome fails", () => {
+    const none = response([NONE_ID, "card_declined_help"], { outcome: { kind: "no_agent", offerHuman: true } });
+    expect(passes(vague, none)).toBe(false);
+  });
+});
+
+describe("summarise honesty", () => {
+  test("strict top pick is reported beside spec scoring", () => {
+    const unsure = response(["freeze_card", "card_declined_help"], {
+      outcome: { kind: "did_you_mean", candidates: ["freeze_card", "card_declined_help"], offerHuman: false },
+    });
+    const summary = summarise([{ query: query("vague", ["card_declined_help"]), responses: Array(5).fill(unsure) }]);
+    expect(summary.accuracyAll).toBe(1);
+    expect(summary.strictTopPick).toBe(0);
+  });
+
+  test("fallback responses are left out of latency and their reasons are counted", () => {
+    const failed = response(["freeze_card"]);
+    failed.decision = { ...failed.decision, source: "fallback", latencyMs: 0, failureReason: "TimeoutError" };
+    const summary = summarise([
+      { query: query("clear", ["freeze_card"]), responses: [failed, ...Array(4).fill(response(["freeze_card"]))] },
+    ]);
+    expect(summary.p50Ms).toBe(100);
+    expect(summary.failureReasons).toEqual({ TimeoutError: 1 });
   });
 });
 

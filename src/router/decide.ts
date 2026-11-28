@@ -2,7 +2,7 @@ import { experimental_decide } from "ai";
 import { choiceCriteria } from "@/agents/registry";
 import type { Decision } from "./types";
 
-export const MAX_QUERY_LENGTH = 280;
+export { MAX_QUERY_LENGTH } from "./query";
 export const JEV_MODEL = "typesafe-ai/jev";
 export const JEV_TIMEOUT_MS = 1500;
 

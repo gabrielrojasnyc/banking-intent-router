@@ -1,16 +1,22 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { AGENTS } from "@/agents/registry";
 import { DOMAINS } from "@/agents/types";
-import type { CompareResponse } from "@/app/api/compare/route";
+import { createCompareRunner, type CompareState } from "@/hooks/compareRunner";
+import { RESTING_STATE } from "@/hooks/liveRouter";
 import { useLiveRoute } from "@/hooks/useLiveRoute";
+import type { CompareResponse } from "@/router/compare";
+import { normaliseQuery } from "@/router/query";
+import type { RouteResponse } from "@/router/route";
 import { agentCardId } from "./AgentCard";
 import { AgentRow } from "./AgentRow";
-import { ComparePanel, type CompareState } from "./ComparePanel";
+import { ComparePanel } from "./ComparePanel";
 import { DecisionPanel, FIRST_CANDIDATE_ID } from "./DecisionPanel";
 import { SearchBar } from "./SearchBar";
+
+const HUMAN_AGENT_PATH = "/agents/speak_to_human";
 
 const AGENTS_BY_DOMAIN = DOMAINS.map((domain) => ({
   domain,
@@ -29,14 +35,45 @@ async function requestComparison(query: string): Promise<CompareResponse> {
   return (await response.json()) as CompareResponse;
 }
 
+function submitLabelFor(
+  compareOn: boolean,
+  response: RouteResponse | null,
+): string {
+  if (compareOn) return "Compare";
+  switch (response?.outcome.kind) {
+    case "routed":
+      return "Open agent";
+    case "did_you_mean":
+      return "Choose below";
+    case "no_agent":
+      return "Talk to a person";
+    default:
+      return "Find agent";
+  }
+}
+
 export function RouterHome() {
   const router = useRouter();
   const [query, setQuery] = useState("");
   const [compareOn, setCompareOn] = useState(false);
-  const [compare, setCompare] = useState<CompareState>({ status: "idle" });
-  const routeState = useLiveRoute(query);
+  const [compare, setCompare] = useState<CompareState<CompareResponse>>({
+    status: "idle",
+  });
+  const { state: routeState, flush } = useLiveRoute(query);
 
-  const outcome = routeState.response?.outcome;
+  const compareRunner = useMemo(
+    () =>
+      createCompareRunner({ request: requestComparison, onChange: setCompare }),
+    [],
+  );
+
+  // An answer only counts while it is the answer to what is in the box.
+  const isCurrent = routeState.response?.query === normaliseQuery(query);
+  const currentResponse = isCurrent ? routeState.response : null;
+  const shownState =
+    isCurrent || routeState.pending ? routeState : RESTING_STATE;
+
+  const outcome = currentResponse?.outcome;
   const matchedAgentId = outcome?.kind === "routed" ? outcome.agentId : null;
 
   useEffect(() => {
@@ -50,32 +87,33 @@ export function RouterHome() {
       });
   }, [matchedAgentId]);
 
-  const submitLabel = compareOn
-    ? "Compare"
-    : outcome?.kind === "did_you_mean"
-      ? "Choose below"
-      : "Open agent";
-
   function changeQuery(next: string): void {
     setQuery(next);
-    setCompare({ status: "idle" });
+    compareRunner.reset();
   }
 
-  async function runComparison(): Promise<void> {
-    if (query.trim().length === 0) return;
-    setCompare({ status: "running" });
-    try {
-      setCompare({ status: "done", result: await requestComparison(query) });
-    } catch {
-      setCompare({ status: "failed" });
+  function act(response: RouteResponse | null): void {
+    switch (response?.outcome.kind) {
+      case "routed":
+        router.push(`/agents/${response.outcome.agentId}`);
+        break;
+      case "no_agent":
+        router.push(HUMAN_AGENT_PATH);
+        break;
+      case "did_you_mean":
+        // Unsure: the choice is the person's, so hand them the first candidate to confirm.
+        document.getElementById(FIRST_CANDIDATE_ID)?.focus();
+        break;
     }
   }
 
-  function submit(): void {
-    if (compareOn) void runComparison();
-    else if (matchedAgentId) router.push(`/agents/${matchedAgentId}`);
-    // Unsure: the choice is the person's, so hand them the first candidate to confirm.
-    else document.getElementById(FIRST_CANDIDATE_ID)?.focus();
+  async function submit(): Promise<void> {
+    if (compareOn) {
+      compareRunner.run(query);
+      return;
+    }
+    // Enter may arrive before the answer does. Wait for the answer to this query.
+    act(currentResponse ?? (await flush()));
   }
 
   return (
@@ -95,8 +133,8 @@ export function RouterHome() {
           <SearchBar
             query={query}
             onQueryChange={changeQuery}
-            onSubmit={submit}
-            submitLabel={submitLabel}
+            onSubmit={() => void submit()}
+            submitLabel={submitLabelFor(compareOn, currentResponse)}
           />
 
           <label className="mx-auto mt-4 flex w-fit cursor-pointer items-center gap-2 text-sm text-ink-soft">
@@ -105,14 +143,14 @@ export function RouterHome() {
               checked={compareOn}
               onChange={(event) => {
                 setCompareOn(event.target.checked);
-                setCompare({ status: "idle" });
+                compareRunner.reset();
               }}
               className="size-4 accent-ink"
             />
             Race it against a general model picking from the same agents
           </label>
 
-          <DecisionPanel state={routeState} />
+          <DecisionPanel state={shownState} />
           <ComparePanel state={compare} />
         </div>
       </section>

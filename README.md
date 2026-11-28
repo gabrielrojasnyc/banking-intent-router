@@ -18,23 +18,26 @@ Fennick is not a real bank and every agent is a stand-in. Nothing here moves mon
 
 ## Measured results
 
-Measured on 2026-11-28 from a laptop through Vercel AI Gateway: 300 labelled queries, five runs each, 1,500 calls. Full data is in `eval/results/`.
+Measured on 2026-11-28 from a laptop through Vercel AI Gateway: 300 labelled queries, five runs each, 1,500 calls. Full data is in `eval/results/`, and `npm run eval -- --rescore` reproduces every figure in the two tables from it without calling a model.
 
 | Measure | Result | Bar | |
 |---------|--------|-----|---|
-| Top-pick accuracy, all queries | 98.7% | 90% or better | met |
-| Top-pick accuracy, look-alikes | 98.9% | 80% or better | met |
+| Routing accuracy, all queries | 97.3% | 90% or better | met |
+| Routing accuracy, look-alikes | 98.9% | 80% or better | met |
 | Same answer across five runs | 97.0% | 98% or better | missed |
-| p50 latency | 204 ms | 200 ms or less | missed |
+| p50 latency | 204 ms | 200 ms or less | missed by 4 ms |
 | p95 latency | 404 ms | 500 ms or less | met |
+
+**How accuracy is scored.** Clear, look-alike, and compound queries pass only when the top pick is a labelled agent. A vague query also passes when the router says it is unsure and a labelled agent is among the choices it shows. A query no agent covers passes on "none of these". Scored on the top pick alone for every category, accuracy is 95.3%, and the gap is entirely vague queries: 72.5% strict against 87.5% with the rule above.
 
 What sits behind those numbers:
 
-- **7 of 1,500 calls failed** and fell back to keywords. They came in two short bursts and could not be reproduced in a later burst of 80 calls. A fallback counts as a wrong answer and as a disagreement in the table above. Leaving the failed calls out, agreement is 98.0% and accuracy is 99.0%.
-- **Every disagreement was on a compound or vague query.** All 210 clear and look-alike queries gave the same pick on all five runs.
-- **Latency depends on load.** At four calls in flight the median was 204 ms. At eight it was about 300 ms. The slowest successful call took 1,457 ms.
-- **The gate.** At the 0.6 gate, 92% of real requests route straight to an agent and 97.7% of those are right. Raising the gate to 0.9 routes 81% with no wrong routes in this set. The gate stays at 0.6.
-- **By category:** clear 99.2%, look-alike 98.9%, compound 96.7%, vague 97.5%, no-agent 100%.
+- **7 of 1,500 calls failed** and fell back to keywords, in two short bursts. The cause was not recorded. The router gives up after 1.5 seconds and the slowest successful call took 1,457 ms, so timeouts during a slow spell are the likely cause, and rate limiting is not ruled out. The harness now records the reason for any future failure. A failed call counts as wrong and as a disagreement above, and is left out of the latency figures.
+- **Latency is capped by that cutoff.** No call slower than 1.5 seconds can appear in the latency figures, so the tail is understated.
+- **Disagreements.** Nine queries did not give the same pick on all five runs: five vague, two compound, and two look-alikes. Both look-alikes disagreed only because one of their five calls failed. Among successful calls, every clear and look-alike query gave the same pick every time, and agreement is 98.0%.
+- **The gate.** At the 0.6 gate, 256 of the 280 real requests route straight to an agent and 98.4% of those are right. Two more, the one-word requests "help" and "statement", were confidently told no agent fits. Raising the gate to 0.9 leaves no wrong confident outcome in this set and sends more requests to "which did you mean". The gate stays at 0.6.
+- **By category:** clear 99.2%, look-alike 98.9%, compound 96.7%, vague 87.5%, no-agent 100%.
+- **Not recorded:** a later burst of 80 calls at eight in flight had no failures and a median near 300 ms. That run was not saved, so treat it as an observation.
 
 ### Against a general model
 
@@ -45,7 +48,7 @@ The same 50 queries, spread across all categories, went to Claude Haiku 5.5 with
 | Top-pick accuracy | 96% | 94% |
 | Same answer across five runs | 98% | 100% |
 | p50 latency | 210 ms | 701 ms |
-| p95 latency | 358 ms | 1,322 ms |
+| p95 latency | 374 ms | 1,322 ms |
 
 The general model was not less consistent. It gave the same pick on every repeat. The measured difference is speed, about 3.3 times faster at the median, with accuracy close enough that 50 queries cannot separate them. The Jev calls ran four at a time and the general model calls ran one at a time, so the latency gap is, if anything, understated.
 
@@ -65,6 +68,7 @@ The Vercel team needs an AI Gateway credit balance, or every call is refused and
 | `npm run smoke` | One live router call, printed in full |
 | `npm run eval` | 300 labelled queries, five runs each, scored against the bar |
 | `npm run eval -- --compare` | 50 of those queries through a general model with every agent as a tool |
+| `npm run eval -- --rescore` | Re-scores the saved results with no model calls |
 
 ## The test set
 

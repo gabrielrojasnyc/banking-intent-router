@@ -108,4 +108,36 @@ describe("createLiveRouter", () => {
 
     expect(latest()).toEqual({ response: null, pending: false, failed: true });
   });
+
+  test("flush sends at once instead of waiting for the pause, and resolves with the answer", async () => {
+    const { pending, request } = deferredRequests();
+    const router = createLiveRouter({ request, onChange, pauseMs: 250 });
+
+    router.setQuery("freeze my card");
+    const flushed = router.flush();
+    expect(request).toHaveBeenCalledTimes(1);
+
+    pending[0].resolve(responseFor("freeze my card"));
+    expect((await flushed)?.query).toBe("freeze my card");
+  });
+
+  test("flush during a request in flight waits for it instead of sending again", async () => {
+    const { pending, request } = deferredRequests();
+    const router = createLiveRouter({ request, onChange, pauseMs: 250 });
+
+    router.setQuery("freeze my card");
+    vi.advanceTimersByTime(250);
+    const flushed = router.flush();
+    expect(request).toHaveBeenCalledTimes(1);
+
+    pending[0].resolve(responseFor("freeze my card"));
+    expect((await flushed)?.query).toBe("freeze my card");
+  });
+
+  test("flush with nothing typed resolves to null without a call", async () => {
+    const { request } = deferredRequests();
+    const router = createLiveRouter({ request, onChange, pauseMs: 250 });
+    expect(await router.flush()).toBeNull();
+    expect(request).not.toHaveBeenCalled();
+  });
 });

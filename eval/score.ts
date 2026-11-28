@@ -24,7 +24,10 @@ export interface EvalRun {
 }
 
 export interface Summary {
+  /** Scored by the design's rules: top pick, except vague and none, which have their own. */
   accuracyAll: number;
+  /** The top pick is a label, for every category. */
+  strictTopPick: number;
   accuracyLookalike: number;
   byCategory: Record<Category, number | null>;
   fiveRunAgreement: number;
@@ -32,9 +35,9 @@ export interface Summary {
   p95Ms: number;
   confusedPairs: Array<{ expected: string; got: string; count: number }>;
   fallbackCount: number;
+  failureReasons: Record<string, number>;
 }
 
-const VAGUE_TOP_COUNT = 3;
 
 export function passes(query: EvalQuery, response: RouteResponse): boolean {
   if (response.decision.source === "fallback") return false;
@@ -47,9 +50,12 @@ export function passes(query: EvalQuery, response: RouteResponse): boolean {
     case "compound":
       return query.labels.includes(pick);
     case "vague":
-      return response.decision.top
-        .slice(0, VAGUE_TOP_COUNT)
-        .some((ranked) => query.labels.includes(ranked.agentId));
+      // Right on its own, or unsure with the right agent among the choices shown.
+      return (
+        query.labels.includes(pick) ||
+        (response.outcome.kind === "did_you_mean" &&
+          response.outcome.candidates.some((candidate) => query.labels.includes(candidate)))
+      );
     case "none":
       return (
         query.labels.includes(pick) || response.outcome.kind === "did_you_mean"
@@ -107,12 +113,27 @@ export function summarise(runs: EvalRun[]): Summary {
   }
 
   const allResponses = runs.flatMap((run) => run.responses);
+  // A fallback's time is the keyword match, not the router, so it is left out.
   const latencies = allResponses
+    .filter((r) => r.decision.source === "jev")
     .map((r) => r.decision.latencyMs)
     .sort((a, b) => a - b);
 
+  const failureReasons: Record<string, number> = {};
+  for (const r of allResponses) {
+    if (r.decision.source !== "fallback") continue;
+    const reason = r.decision.failureReason ?? "unrecorded";
+    failureReasons[reason] = (failureReasons[reason] ?? 0) + 1;
+  }
+
+  const strictlyRight = runs.filter((run) => {
+    const first = run.responses[0].decision;
+    return first.source === "jev" && run.query.labels.includes(first.agentId);
+  });
+
   return {
     accuracyAll: accuracyOf() ?? 0,
+    strictTopPick: share(strictlyRight.length, runs.length),
     accuracyLookalike: byCategory.lookalike ?? 0,
     byCategory,
     fiveRunAgreement: share(agreeing.length, runs.length),
@@ -121,6 +142,7 @@ export function summarise(runs: EvalRun[]): Summary {
     confusedPairs: [...pairCounts.values()].sort((a, b) => b.count - a.count),
     fallbackCount: allResponses.filter((r) => r.decision.source === "fallback")
       .length,
+    failureReasons,
   };
 }
 

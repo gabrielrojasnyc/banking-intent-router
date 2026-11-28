@@ -1,4 +1,4 @@
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { labPick } from "@/router/labPick";
 import { routeQuery, type RouteResponse } from "@/router/route";
@@ -64,13 +64,13 @@ function printSummary(summary: Summary): void {
 
   console.table([
     {
-      measure: "Top-pick accuracy, all",
+      measure: "Routing accuracy, all",
       value: percent(summary.accuracyAll),
       bar: "90%",
       result: verdict(summary.accuracyAll >= BAR.accuracyAll),
     },
     {
-      measure: "Top-pick accuracy, look-alikes",
+      measure: "Routing accuracy, look-alikes",
       value: percent(summary.accuracyLookalike),
       bar: "80%",
       result: verdict(summary.accuracyLookalike >= BAR.accuracyLookalike),
@@ -105,6 +105,8 @@ function printSummary(summary: Summary): void {
     "Fallback responses (failed measurements):",
     summary.fallbackCount,
   );
+  console.log("Strict top pick, all queries:", percent(summary.strictTopPick));
+  console.log("Failure reasons:", summary.failureReasons);
   console.log("Most confused pairs:");
   console.table(summary.confusedPairs.slice(0, 10));
 }
@@ -140,7 +142,42 @@ async function runCompare(queries: EvalQuery[]): Promise<void> {
   console.log(`Full results: ${outFile}`);
 }
 
+/** Re-scores saved runs with the current rules, without calling any model. */
+function rescore(): void {
+  const resultsDir = path.join(import.meta.dirname, "results");
+  const files = readdirSync(resultsDir).filter((name) => name.endsWith(".json")).sort();
+  const mainFile = files.filter((name) => !name.includes("compare")).at(-1);
+  const compareFile = files.filter((name) => name.includes("compare")).at(-1);
+  if (!mainFile) throw new Error("No saved results to rescore.");
+
+  const mainPath = path.join(resultsDir, mainFile);
+  const saved = JSON.parse(readFileSync(mainPath, "utf8")) as { runs: EvalRun[] };
+  const summary = summarise(saved.runs);
+  writeFileSync(mainPath, JSON.stringify({ summary, runs: saved.runs }, null, 2));
+  console.log(`Rescored ${mainFile}`);
+  printSummary(summary);
+
+  if (!compareFile) return;
+  const compared = JSON.parse(readFileSync(path.join(resultsDir, compareFile), "utf8")) as { runs: LabRun[] };
+  const ids = new Set(compared.runs.map((run) => run.query.id));
+  const sameQueries = summarise(saved.runs.filter((run) => ids.has(run.query.id)));
+  const lab = summariseLab(compared.runs);
+
+  console.log(`Same ${ids.size} queries, strict top pick for both sides:`);
+  console.table([
+    { measure: "Top-pick accuracy", jev: percent(sameQueries.strictTopPick), general: percent(lab.accuracy) },
+    { measure: "Five-run agreement", jev: percent(sameQueries.fiveRunAgreement), general: percent(lab.fiveRunAgreement) },
+    { measure: "p50 latency", jev: `${sameQueries.p50Ms} ms`, general: `${lab.p50Ms} ms` },
+    { measure: "p95 latency", jev: `${sameQueries.p95Ms} ms`, general: `${lab.p95Ms} ms` },
+  ]);
+}
+
 async function main(): Promise<void> {
+  if (process.argv.includes("--rescore")) {
+    rescore();
+    return;
+  }
+
   const queries = loadQueries();
 
   if (process.argv.includes("--compare")) {

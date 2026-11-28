@@ -1,10 +1,4 @@
-import { labPick, type LabPick } from "@/router/labPick";
-import { routeQuery, type RouteResponse } from "@/router/route";
-
-export interface CompareResponse {
-  jev: RouteResponse;
-  lab: LabPick;
-}
+import { compareQuery } from "@/router/compare";
 
 export async function POST(request: Request): Promise<Response> {
   const body: unknown = await request.json().catch(() => null);
@@ -13,12 +7,8 @@ export async function POST(request: Request): Promise<Response> {
       ? (body as { query: string }).query
       : "";
 
-  // Both sides start together so neither latency includes the other's wait.
-  const [jev, lab] = await Promise.all([
-    routeQuery(query, {}, request.signal),
-    labPick(query.trim().slice(0, 280)),
-  ]);
-  if (jev === null) return new Response(null, { status: 204 });
+  const comparison = await compareQuery(query, {}, request.signal);
+  if (comparison === null) return new Response(null, { status: 204 });
 
-  return Response.json({ jev, lab } satisfies CompareResponse);
+  return Response.json(comparison);
 }

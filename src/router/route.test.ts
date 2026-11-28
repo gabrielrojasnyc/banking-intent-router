@@ -65,6 +65,13 @@ describe("routeQuery", () => {
     expect(response?.outcome.kind).toBe("did_you_mean");
   });
 
+  test("a fallback carries the reason the model call failed", async () => {
+    const timeout = new DOMException("took too long", "TimeoutError");
+    const decide = vi.fn<DecideFn>().mockRejectedValue(timeout);
+    const response = await routeQuery("freeze my card", { decide });
+    expect(response?.decision.failureReason).toBe("TimeoutError");
+  });
+
   test("an aborted call is not swallowed by the fallback", async () => {
     const aborted = new DOMException("aborted", "AbortError");
     const decide = vi.fn<DecideFn>().mockRejectedValue(aborted);

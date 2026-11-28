@@ -9,6 +9,8 @@ export interface Decision {
   latencyMs: number;
   source: 'jev' | 'fallback';
   modelId: string | null;
+  /** Why the model call failed, when this is a fallback. */
+  failureReason?: string;
 }
 
 export interface Thresholds {

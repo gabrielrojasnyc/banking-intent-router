@@ -24,6 +24,7 @@ export type GenerateFn = (options: {
   prompt: string;
   tools: Record<string, LabTool>;
   toolChoice: "required";
+  maxRetries: 0;
   abortSignal: AbortSignal;
 }) => Promise<{
   toolCalls: Array<{ toolName: string }>;
@@ -53,9 +54,11 @@ const sdkGenerate: GenerateFn = (options) =>
 export async function labPick(
   query: string,
   deps: { generate?: GenerateFn } = {},
+  signal?: AbortSignal,
 ): Promise<LabPick> {
   const generate = deps.generate ?? sdkGenerate;
   const model = process.env.COMPARE_MODEL || DEFAULT_COMPARE_MODEL;
+  const timeout = AbortSignal.timeout(LAB_TIMEOUT_MS);
   const startedAt = performance.now();
   const elapsed = () => Math.round(performance.now() - startedAt);
 
@@ -66,7 +69,8 @@ export async function labPick(
       prompt: query,
       tools: agentTools(),
       toolChoice: "required",
-      abortSignal: AbortSignal.timeout(LAB_TIMEOUT_MS),
+      maxRetries: 0,
+      abortSignal: signal ? AbortSignal.any([signal, timeout]) : timeout,
     });
 
     const called = result.toolCalls[0]?.toolName;

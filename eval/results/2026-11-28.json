@@ -1,12 +1,13 @@
 {
   "summary": {
-    "accuracyAll": 0.9866666666666667,
+    "accuracyAll": 0.9733333333333334,
+    "strictTopPick": 0.9533333333333334,
     "accuracyLookalike": 0.9888888888888889,
     "byCategory": {
       "clear": 0.9916666666666667,
       "lookalike": 0.9888888888888889,
       "compound": 0.9666666666666667,
-      "vague": 0.975,
+      "vague": 0.875,
       "none": 1
     },
     "fiveRunAgreement": 0.97,
@@ -29,12 +30,35 @@
         "count": 1
       },
       {
+        "expected": "speak_to_human",
+        "got": "none_of_these",
+        "count": 1
+      },
+      {
+        "expected": "download_statement",
+        "got": "none_of_these",
+        "count": 1
+      },
+      {
         "expected": "change_card_pin",
         "got": "change_card_pin",
         "count": 1
+      },
+      {
+        "expected": "cancel_scheduled_payment",
+        "got": "stop_check_payment",
+        "count": 1
+      },
+      {
+        "expected": "savings_goal_create",
+        "got": "open_savings_account",
+        "count": 1
       }
     ],
-    "fallbackCount": 7
+    "fallbackCount": 7,
+    "failureReasons": {
+      "unrecorded": 7
+    }
   },
   "runs": [
     {

@@ -1,12 +1,9 @@
-import type { CompareResponse } from "@/app/api/compare/route";
+import type { CompareState as RunnerState } from "@/hooks/compareRunner";
+import type { CompareResponse } from "@/router/compare";
 import { agentById } from "@/agents/registry";
 import { NONE_ID } from "@/agents/types";
 
-export type CompareState =
-  | { status: "idle" }
-  | { status: "running" }
-  | { status: "failed" }
-  | { status: "done"; result: CompareResponse };
+export type CompareState = RunnerState<CompareResponse>;
 
 function pickName(agentId: string | null): string {
   if (agentId === null) return "No pick";
@@ -53,6 +50,12 @@ export function ComparePanel({ state }: { state: CompareState }) {
 
       {state.status === "failed" && (
         <p className="text-sm">The comparison could not be run. Try again.</p>
+      )}
+
+      {state.status === "done" && (
+        <p className="mb-2 text-sm text-ink-soft">
+          Both were asked: &ldquo;{state.result.jev.query}&rdquo;
+        </p>
       )}
 
       {state.status === "done" && (

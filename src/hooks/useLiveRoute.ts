@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import type { RouteResponse } from "@/router/route";
 import {
   createLiveRouter,
@@ -24,10 +24,16 @@ const requestRoute: RequestRoute = async (query, signal) => {
   return (await response.json()) as RouteResponse;
 };
 
+interface LiveRoute {
+  state: LiveRouteState;
+  /** The answer for what is in the box now, without waiting out the typing pause. */
+  flush: () => Promise<RouteResponse | null>;
+}
+
 export function useLiveRoute(
   query: string,
   pauseMs: number = TYPING_PAUSE_MS,
-): LiveRouteState {
+): LiveRoute {
   const [state, setState] = useState<LiveRouteState>(RESTING_STATE);
   const routerRef = useRef<ReturnType<typeof createLiveRouter> | null>(null);
 
@@ -45,5 +51,10 @@ export function useLiveRoute(
     routerRef.current?.setQuery(query);
   }, [query]);
 
-  return state;
+  const flush = useCallback(
+    () => routerRef.current?.flush() ?? Promise.resolve(null),
+    [],
+  );
+
+  return { state, flush };
 }
