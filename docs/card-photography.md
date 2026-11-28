@@ -1,4 +1,4 @@
-# San Sebastioan card photography
+# San Sebastian card photography
 
 ![Three cards show an empty wallet, a card in ice, and a person finding a card in a pocket.](card-photography-preview.jpg)
 

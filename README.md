@@ -6,7 +6,7 @@ This is a working demonstration of intent routing with a decision model. A perso
 
 Try it: [banking-intent-router.vercel.app](https://banking-intent-router.vercel.app)
 
-San Sebastioan is a fictional bank. Every agent is a stand-in that says what it would do. Nothing here moves money.
+San Sebastian is a fictional bank. Every agent is a stand-in that says what it would do. Nothing here moves money.
 
 ## The idea
 

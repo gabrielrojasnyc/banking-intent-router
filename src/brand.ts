@@ -1,1 +1,1 @@
-export const BANK_NAME = "San Sebastioan";
+export const BANK_NAME = "San Sebastian";
