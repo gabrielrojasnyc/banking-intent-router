@@ -14,6 +14,7 @@ import { agentCardId } from "./AgentCard";
 import { AgentRow } from "./AgentRow";
 import { ComparePanel } from "./ComparePanel";
 import { DecisionPanel, FIRST_CANDIDATE_ID } from "./DecisionPanel";
+import { centreCardInRow } from "./rowScroll";
 import { SearchBar } from "./SearchBar";
 
 const HUMAN_AGENT_PATH = "/agents/speak_to_human";
@@ -78,13 +79,8 @@ export function RouterHome() {
 
   useEffect(() => {
     if (!matchedAgentId) return;
-    document
-      .getElementById(agentCardId(matchedAgentId))
-      ?.scrollIntoView({
-        behavior: "smooth",
-        block: "nearest",
-        inline: "center",
-      });
+    const card = document.getElementById(agentCardId(matchedAgentId));
+    if (card) centreCardInRow(card);
   }, [matchedAgentId]);
 
   function changeQuery(next: string): void {
