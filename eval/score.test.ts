@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'vitest';
 import { NONE_ID } from '@/agents/types';
 import type { RouteResponse } from '@/router/route';
-import { passes, summarise, type EvalQuery, type EvalRun } from './score';
+import { passes, summarise, summariseLab, type EvalQuery, type EvalRun } from './score';
 
 function response(top: string[], overrides: Partial<RouteResponse> = {}): RouteResponse {
   return {
@@ -98,5 +98,27 @@ describe('summarise', () => {
 
   test('fallback responses are counted', () => {
     expect(summarise(runs).fallbackCount).toBe(0);
+  });
+});
+
+describe('summariseLab', () => {
+  const pick = (agentId: string | null, latencyMs: number) => ({ agentId, latencyMs, modelId: 'lab', failed: false });
+
+  test('reports top-pick accuracy, agreement, and latency for the comparison model', () => {
+    const summary = summariseLab([
+      { query: query('clear', ['freeze_card']), picks: Array(5).fill(pick('freeze_card', 900)) },
+      {
+        query: { ...query('lookalike', ['report_lost_card']), id: 'q2' },
+        picks: [pick('freeze_card', 1100), ...Array(4).fill(pick('report_lost_card', 1100))],
+      },
+    ]);
+    expect(summary).toEqual({ accuracy: 0.5, fiveRunAgreement: 0.5, p50Ms: 900, p95Ms: 1100, failedCount: 0 });
+  });
+
+  test('a failed or missing pick counts as wrong and is tallied', () => {
+    const failed = { agentId: null, latencyMs: 50, modelId: 'lab', failed: true };
+    const summary = summariseLab([{ query: query('clear', ['freeze_card']), picks: Array(5).fill(failed) }]);
+    expect(summary.accuracy).toBe(0);
+    expect(summary.failedCount).toBe(5);
   });
 });

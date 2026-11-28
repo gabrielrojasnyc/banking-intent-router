@@ -4,9 +4,11 @@ import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { AGENTS } from "@/agents/registry";
 import { DOMAINS } from "@/agents/types";
+import type { CompareResponse } from "@/app/api/compare/route";
 import { useLiveRoute } from "@/hooks/useLiveRoute";
 import { agentCardId } from "./AgentCard";
 import { AgentRow } from "./AgentRow";
+import { ComparePanel, type CompareState } from "./ComparePanel";
 import { DecisionPanel } from "./DecisionPanel";
 import { SearchBar } from "./SearchBar";
 
@@ -15,9 +17,23 @@ const AGENTS_BY_DOMAIN = DOMAINS.map((domain) => ({
   agents: AGENTS.filter((agent) => agent.domain === domain),
 }));
 
+async function requestComparison(query: string): Promise<CompareResponse> {
+  const response = await fetch("/api/compare", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ query }),
+  });
+  if (!response.ok || response.status === 204) {
+    throw new Error(`Comparison failed with status ${response.status}`);
+  }
+  return (await response.json()) as CompareResponse;
+}
+
 export function RouterHome() {
   const router = useRouter();
   const [query, setQuery] = useState("");
+  const [compareOn, setCompareOn] = useState(false);
+  const [compare, setCompare] = useState<CompareState>({ status: "idle" });
   const routeState = useLiveRoute(query);
 
   const outcome = routeState.response?.outcome;
@@ -33,6 +49,26 @@ export function RouterHome() {
         inline: "center",
       });
   }, [matchedAgentId]);
+
+  function changeQuery(next: string): void {
+    setQuery(next);
+    setCompare({ status: "idle" });
+  }
+
+  async function runComparison(): Promise<void> {
+    if (query.trim().length === 0) return;
+    setCompare({ status: "running" });
+    try {
+      setCompare({ status: "done", result: await requestComparison(query) });
+    } catch {
+      setCompare({ status: "failed" });
+    }
+  }
+
+  function submit(): void {
+    if (compareOn) void runComparison();
+    else if (matchedAgentId) router.push(`/agents/${matchedAgentId}`);
+  }
 
   return (
     <main className="pb-24">
@@ -50,17 +86,30 @@ export function RouterHome() {
         <div className="mt-9">
           <SearchBar
             query={query}
-            onQueryChange={setQuery}
-            onSubmit={() =>
-              matchedAgentId && router.push(`/agents/${matchedAgentId}`)
-            }
-            submitLabel="Open agent"
+            onQueryChange={changeQuery}
+            onSubmit={submit}
+            submitLabel={compareOn ? "Compare" : "Open agent"}
           />
+
+          <label className="mx-auto mt-4 flex w-fit cursor-pointer items-center gap-2 text-sm text-ink-soft">
+            <input
+              type="checkbox"
+              checked={compareOn}
+              onChange={(event) => {
+                setCompareOn(event.target.checked);
+                setCompare({ status: "idle" });
+              }}
+              className="size-4 accent-ink"
+            />
+            Race it against a general model picking from the same agents
+          </label>
+
           <DecisionPanel state={routeState} />
+          <ComparePanel state={compare} />
         </div>
       </section>
 
-      <div className="mt-6 space-y-12">
+      <div className="mt-10 space-y-12">
         {AGENTS_BY_DOMAIN.map(({ domain, agents }) => (
           <AgentRow
             key={domain}

@@ -1,0 +1,300 @@
+{"id": "q001", "query": "new card came in the mail today how do i turn it on", "category": "clear", "labels": ["activate_card"]}
+{"id": "q002", "query": "want a different pin, i know the current one just dont like it", "category": "clear", "labels": ["change_card_pin"]}
+{"id": "q003", "query": "going to portugal next week, dont want my card blocked while im there", "category": "clear", "labels": ["card_travel_notice"]}
+{"id": "q004", "query": "put my debit card on apple pay", "category": "clear", "labels": ["add_card_to_wallet"]}
+{"id": "q005", "query": "need a throwaway card number for online shopping", "category": "clear", "labels": ["virtual_card_create"]}
+{"id": "q006", "query": "can my husband get his own card on my credit account", "category": "clear", "labels": ["order_additional_card"]}
+{"id": "q007", "query": "ordered a replacement card 9 days ago, still nothing in the mailbox", "category": "clear", "labels": ["card_delivery_status"]}
+{"id": "q008", "query": "whats my full card number and cvv, dont have the card on me", "category": "clear", "labels": ["view_card_details"]}
+{"id": "q009", "query": "turn off tap to pay", "category": "clear", "labels": ["contactless_settings"]}
+{"id": "q010", "query": "how many points do i have", "category": "clear", "labels": ["card_rewards_balance"]}
+{"id": "q011", "query": "can i move up to the platinum version of my card", "category": "clear", "labels": ["upgrade_card_tier"]}
+{"id": "q012", "query": "can i take cash out on my credit card and what does it cost", "category": "clear", "labels": ["card_cash_advance"]}
+{"id": "q013", "query": "pay my electric bill", "category": "clear", "labels": ["pay_bill"]}
+{"id": "q014", "query": "set up rent to go out automatically on the 1st every month", "category": "clear", "labels": ["schedule_recurring_payment"]}
+{"id": "q015", "query": "i need to add my landlord so i can pay him", "category": "clear", "labels": ["add_payee"]}
+{"id": "q016", "query": "ask my roommate to pay me back $40", "category": "clear", "labels": ["request_money"]}
+{"id": "q017", "query": "divide last nights dinner between 4 of us", "category": "clear", "labels": ["split_bill"]}
+{"id": "q018", "query": "it says ive hit my daily sending limit, i need to send more than that", "category": "clear", "labels": ["raise_transfer_limit"]}
+{"id": "q019", "query": "take a photo of a check to put it in my account", "category": "clear", "labels": ["deposit_check"]}
+{"id": "q020", "query": "new job, how do i get my paycheck sent straight to this account", "category": "clear", "labels": ["direct_deposit_setup"]}
+{"id": "q021", "query": "convert 500 dollars into euros", "category": "clear", "labels": ["currency_exchange"]}
+{"id": "q022", "query": "i want to pick up some japanese yen in notes before my trip", "category": "clear", "labels": ["order_foreign_cash"]}
+{"id": "q023", "query": "pay what i owe the irs from my checking", "category": "clear", "labels": ["tax_payment"]}
+{"id": "q024", "query": "left my wallet at home, can i get cash from the atm with just my phone", "category": "clear", "labels": ["cash_withdrawal_no_card"]}
+{"id": "q025", "query": "bought a jacket online three weeks ago and it never showed up, seller ignoring me", "category": "clear", "labels": ["item_not_received"]}
+{"id": "q026", "query": "atm took the money out of my account but no cash came out!!", "category": "clear", "labels": ["atm_cash_not_dispensed"]}
+{"id": "q027", "query": "any update on the claim i opened last week about that charge", "category": "clear", "labels": ["dispute_status"]}
+{"id": "q028", "query": "i have receipts and emails to upload for my open case", "category": "clear", "labels": ["dispute_add_evidence"]}
+{"id": "q029", "query": "the shop sorted it out, pls cancel the claim i raised", "category": "clear", "labels": ["dispute_withdraw"]}
+{"id": "q030", "query": "you ruled against me on my claim and i think thats wrong, i want it looked at again", "category": "clear", "labels": ["dispute_decision_appeal"]}
+{"id": "q031", "query": "you hit me with a $35 overdraft fee, can you waive it just this once", "category": "clear", "labels": ["fee_refund_request"]}
+{"id": "q032", "query": "why was i charged interest when i paid my card in full", "category": "clear", "labels": ["interest_charge_query"]}
+{"id": "q033", "query": "rental car place still has $300 blocked on my card a week after i returned the car", "category": "clear", "labels": ["hotel_car_hold"]}
+{"id": "q034", "query": "i want to formally complain about how i was treated at the branch", "category": "clear", "labels": ["file_complaint"]}
+{"id": "q035", "query": "whats SQ*BLKTRN LLC on my statement, i dont know that name", "category": "clear", "labels": ["unrecognized_merchant_name"]}
+{"id": "q036", "query": "concert got called off and the ticket company wont give my money back", "category": "clear", "labels": ["cancelled_service_refund"]}
+{"id": "q037", "query": "how much money do i have", "category": "clear", "labels": ["check_balance"]}
+{"id": "q038", "query": "need my march statement as a pdf", "category": "clear", "labels": ["download_statement"]}
+{"id": "q039", "query": "id like to start a savings acct", "category": "clear", "labels": ["open_savings_account"]}
+{"id": "q040", "query": "put my wife on my checking account", "category": "clear", "labels": ["add_joint_owner"]}
+{"id": "q041", "query": "whats my routing number", "category": "clear", "labels": ["account_details_lookup"]}
+{"id": "q042", "query": "i want to save 3k for a vacation by july, can i set up a pot for that", "category": "clear", "labels": ["savings_goal_create"]}
+{"id": "q043", "query": "can you round my purchases to the nearest dollar and stash the change", "category": "clear", "labels": ["round_up_savings"]}
+{"id": "q044", "query": "lock away 10k for 12 months at a fixed rate", "category": "clear", "labels": ["certificate_of_deposit_open"]}
+{"id": "q045", "query": "landlord wants an official letter from the bank showing i have enough money", "category": "clear", "labels": ["proof_of_funds_letter"]}
+{"id": "q046", "query": "call my second savings \"holiday fund\" instead", "category": "clear", "labels": ["rename_account"]}
+{"id": "q047", "query": "account for my 9 year old daughter", "category": "clear", "labels": ["open_child_account"]}
+{"id": "q048", "query": "i want to bring everything over from my old bank to you guys", "category": "clear", "labels": ["switch_bank_to_us"]}
+{"id": "q049", "query": "my father passed away last week and he banked with you, what do i need to do", "category": "clear", "labels": ["deceased_account_holder"]}
+{"id": "q050", "query": "rates dropped, want to redo my home loan at a lower rate", "category": "clear", "labels": ["mortgage_refinance"]}
+{"id": "q051", "query": "financing for a used honda", "category": "clear", "labels": ["auto_loan_apply"]}
+{"id": "q052", "query": "need to borrow for my tuition this fall", "category": "clear", "labels": ["student_loan_apply"]}
+{"id": "q053", "query": "can i borrow against the value of my house for a remodel", "category": "clear", "labels": ["home_equity_line"]}
+{"id": "q054", "query": "can i get a higher limit on my visa", "category": "clear", "labels": ["credit_limit_increase"]}
+{"id": "q055", "query": "move my loan due date from the 5th to the 20th, thats when i get paid", "category": "clear", "labels": ["loan_payment_date_change"]}
+{"id": "q056", "query": "lost my job and i cant afford my loan repayments right now", "category": "clear", "labels": ["payment_hardship"]}
+{"id": "q057", "query": "move what i owe on another banks card onto my card with you", "category": "clear", "labels": ["balance_transfer"]}
+{"id": "q058", "query": "ive got 4 different debts, can i roll them into one monthly payment", "category": "clear", "labels": ["debt_consolidation"]}
+{"id": "q059", "query": "whats my credit score", "category": "clear", "labels": ["credit_score_check"]}
+{"id": "q060", "query": "why did my escrow go up this year", "category": "clear", "labels": ["mortgage_escrow_query"]}
+{"id": "q061", "query": "can i spread the cost of this $900 laptop purchase over a few months", "category": "clear", "labels": ["buy_now_pay_later"]}
+{"id": "q062", "query": "how are my investments doing overall, whats it all worth", "category": "clear", "labels": ["portfolio_summary"]}
+{"id": "q063", "query": "put $200 into my index fund every month without me doing anything", "category": "clear", "labels": ["recurring_investment"]}
+{"id": "q064", "query": "ive got a 401k from my last employer, want to bring it over", "category": "clear", "labels": ["retirement_rollover"]}
+{"id": "q065", "query": "i dont want to pick stocks myself, can you just manage it for me", "category": "clear", "labels": ["robo_advisor_setup"]}
+{"id": "q066", "query": "id like to sit down with someone who can give me money advice", "category": "clear", "labels": ["financial_advisor_booking"]}
+{"id": "q067", "query": "my investments feel too aggressive, want to dial it down to cautious", "category": "clear", "labels": ["risk_profile_update"]}
+{"id": "q068", "query": "reinvest my dividends instead of paying them out as cash", "category": "clear", "labels": ["dividend_settings"]}
+{"id": "q069", "query": "move my shares from fidelity over to you", "category": "clear", "labels": ["transfer_investments_in"]}
+{"id": "q070", "query": "start a 529 for my kid", "category": "clear", "labels": ["college_savings_plan"]}
+{"id": "q071", "query": "what is apple trading at right now", "category": "clear", "labels": ["stock_quote_lookup"]}
+{"id": "q072", "query": "who gets my ira if i die? need to change it to my new wife", "category": "clear", "labels": ["beneficiary_update"]}
+{"id": "q073", "query": "im 42 with 80k put away, am i on track to retire at 65", "category": "clear", "labels": ["retirement_planning_estimate"]}
+{"id": "q074", "query": "got a text saying its from you asking me to click a link, looks dodgy", "category": "clear", "labels": ["suspicious_message_report"]}
+{"id": "q075", "query": "someone opened a loan in my name using my social, i never applied for anything", "category": "clear", "labels": ["identity_theft_report"]}
+{"id": "q076", "query": "i think my moms caregiver is taking money out of her account", "category": "clear", "labels": ["elder_abuse_report"]}
+{"id": "q077", "query": "SHUT IT ALL DOWN cards accounts everything right now", "category": "clear", "labels": ["lock_all_accounts"]}
+{"id": "q078", "query": "which phones and computers are logged into my banking", "category": "clear", "labels": ["trusted_device_review"]}
+{"id": "q079", "query": "my phone lost service and the carrier says my number got ported to another sim, i didnt do that", "category": "clear", "labels": ["sim_swap_report"]}
+{"id": "q080", "query": "how do i stop anyone opening new credit in my name with the bureaus", "category": "clear", "labels": ["credit_freeze_guidance"]}
+{"id": "q081", "query": "theres a site pretending to be your bank login page, wanna report it", "category": "clear", "labels": ["fake_merchant_report"]}
+{"id": "q082", "query": "a guy online wants to send 5k to my account and have me forward it on, keep 10%. is that ok", "category": "clear", "labels": ["money_mule_concern"]}
+{"id": "q083", "query": "someone altered a check i wrote and cashed it for way more", "category": "clear", "labels": ["check_fraud_report"]}
+{"id": "q084", "query": "got an email that my info was in a data breach at some retailer, card and address", "category": "clear", "labels": ["compromised_details_report"]}
+{"id": "q085", "query": "pay my staff for this fortnight", "category": "clear", "labels": ["run_payroll"]}
+{"id": "q086", "query": "i run a cafe and want a card reader so customers can tap", "category": "clear", "labels": ["merchant_services_setup"]}
+{"id": "q087", "query": "bill my client for 12 hours of consulting", "category": "clear", "labels": ["create_invoice"]}
+{"id": "q088", "query": "upload a file and pay 60 contractors in one go", "category": "clear", "labels": ["bulk_payments"]}
+{"id": "q089", "query": "need company cards for two of my sales guys", "category": "clear", "labels": ["issue_employee_card"]}
+{"id": "q090", "query": "give my bookkeeper view only login to the company account", "category": "clear", "labels": ["manage_user_permissions"]}
+{"id": "q091", "query": "hook up quickbooks to my business account", "category": "clear", "labels": ["accounting_software_connect"]}
+{"id": "q092", "query": "will my company have enough in the bank to cover the next 3 months", "category": "clear", "labels": ["cash_flow_forecast"]}
+{"id": "q093", "query": "a customer reversed a card payment at my shop, how do i fight it", "category": "clear", "labels": ["merchant_chargeback_response"]}
+{"id": "q094", "query": "need a loan to buy a new oven for my bakery", "category": "clear", "labels": ["equipment_financing"]}
+{"id": "q095", "query": "we moved offices and changed our trading name, update the company record", "category": "clear", "labels": ["business_details_update"]}
+{"id": "q096", "query": "where do i drop off the days till takings", "category": "clear", "labels": ["cash_deposit_business"]}
+{"id": "q097", "query": "nearest atm to me", "category": "clear", "labels": ["find_branch_atm"]}
+{"id": "q098", "query": "can i come in thursday afternoon to see someone", "category": "clear", "labels": ["book_branch_appointment"]}
+{"id": "q099", "query": "are you open saturdays", "category": "clear", "labels": ["branch_hours"]}
+{"id": "q100", "query": "i need a document notarized, do you do that", "category": "clear", "labels": ["notary_service"]}
+{"id": "q101", "query": "rent a box in the vault for my jewelry", "category": "clear", "labels": ["safe_deposit_box"]}
+{"id": "q102", "query": "ran out of checks need more", "category": "clear", "labels": ["order_checkbook"]}
+{"id": "q103", "query": "i mailed a check to my plumber and need to cancel it before he cashes it", "category": "clear", "labels": ["stop_check_payment"]}
+{"id": "q104", "query": "need a bank guaranteed check for a house down payment", "category": "clear", "labels": ["cashiers_check_order"]}
+{"id": "q105", "query": "im blind and use a screen reader, do you have large print or audio statements", "category": "clear", "labels": ["accessibility_support"]}
+{"id": "q106", "query": "hablas espanol? necesito ayuda en espanol", "category": "clear", "labels": ["language_support"]}
+{"id": "q107", "query": "i need legal authority to manage my elderly dads banking for him", "category": "clear", "labels": ["power_of_attorney_setup"]}
+{"id": "q108", "query": "relocating to germany for good next year, can i keep my accounts", "category": "clear", "labels": ["moving_abroad_guidance"]}
+{"id": "q109", "query": "i moved, new address", "category": "clear", "labels": ["update_address"]}
+{"id": "q110", "query": "switch the email you have on file to my gmail", "category": "clear", "labels": ["update_email"]}
+{"id": "q111", "query": "got married, need my surname updated", "category": "clear", "labels": ["change_legal_name"]}
+{"id": "q112", "query": "stop mailing me paper statements", "category": "clear", "labels": ["paperless_statements"]}
+{"id": "q113", "query": "turn on the text code thing when i log in", "category": "clear", "labels": ["two_factor_setup"]}
+{"id": "q114", "query": "log in with face id", "category": "clear", "labels": ["biometric_login"]}
+{"id": "q115", "query": "quit sending me promo emails about credit cards", "category": "clear", "labels": ["marketing_preferences"]}
+{"id": "q116", "query": "i want a copy of all the personal info you hold on me", "category": "clear", "labels": ["privacy_data_request"]}
+{"id": "q117", "query": "connect my chase account so i can see it in here", "category": "clear", "labels": ["linked_external_accounts"]}
+{"id": "q118", "query": "which budgeting apps have access to my account? want to revoke mint", "category": "clear", "labels": ["third_party_app_access"]}
+{"id": "q119", "query": "dark mode", "category": "clear", "labels": ["dark_mode_appearance"]}
+{"id": "q120", "query": "got a raise and a new employer, where do i update my salary info", "category": "clear", "labels": ["update_income_employment"]}
+{"id": "q121", "query": "cant find my debit card anywhere, think it fell out of my pocket on the bus. need it cancelled", "category": "lookalike", "labels": ["report_lost_card"]}
+{"id": "q122", "query": "misplaced my card somewhere in the house, just want to pause it till i find it, not cancel", "category": "lookalike", "labels": ["freeze_card"]}
+{"id": "q123", "query": "found my card behind the couch, i blocked it yesterday, turn it back on pls", "category": "lookalike", "labels": ["unfreeze_card"]}
+{"id": "q124", "query": "chip is cracked and the card wont read anymore, i still have it, need a new one", "category": "lookalike", "labels": ["replace_damaged_card"]}
+{"id": "q125", "query": "cant remember my pin at all, blanked at the checkout", "category": "lookalike", "labels": ["reset_forgotten_pin"]}
+{"id": "q126", "query": "card got refused at the grocery store but theres plenty of money in there, not blocked or anything", "category": "lookalike", "labels": ["card_declined_help"]}
+{"id": "q127", "query": "cap my card at $200 a day so i stop overspending", "category": "lookalike", "labels": ["set_card_spending_limit"]}
+{"id": "q128", "query": "block my card from being used on websites and overseas but keep it working in shops here", "category": "lookalike", "labels": ["online_purchase_controls"]}
+{"id": "q129", "query": "im done with this credit card, paid it off, shut it down for good. keep my checking open", "category": "lookalike", "labels": ["close_credit_card"]}
+{"id": "q130", "query": "i still have my card in my hand but theres 3 purchases in miami i never made", "category": "lookalike", "labels": ["card_fraud_report"]}
+{"id": "q131", "query": "zap 50 bucks to my friend jess for the concert tickets", "category": "lookalike", "labels": ["send_money_person"]}
+{"id": "q132", "query": "shift 500 from my savings into my checking", "category": "lookalike", "labels": ["transfer_between_own_accounts"]}
+{"id": "q133", "query": "send 2000 to my sister in the philippines, to her bank there", "category": "lookalike", "labels": ["international_wire"]}
+{"id": "q134", "query": "need to wire closing funds to a title company in ohio today, same day", "category": "lookalike", "labels": ["domestic_wire"]}
+{"id": "q135", "query": "i set up a payment to go out friday to my landlord, need to stop it before it leaves", "category": "lookalike", "labels": ["cancel_scheduled_payment"]}
+{"id": "q136", "query": "the gym keeps pulling money from my account every month, block them from taking any more", "category": "lookalike", "labels": ["stop_direct_debit"]}
+{"id": "q137", "query": "delete my old landlord from my saved people, dont pay him anymore", "category": "lookalike", "labels": ["manage_payees"]}
+{"id": "q138", "query": "sent my brother money 2 days ago to the right account and he still hasnt got it", "category": "lookalike", "labels": ["payment_status"]}
+{"id": "q139", "query": "typed one digit wrong and the money went to some stranger, get it back!!", "category": "lookalike", "labels": ["recall_payment"]}
+{"id": "q140", "query": "gym added a $90 admin fee that was never in my contract and wont remove it, i want to challenge that charge", "category": "lookalike", "labels": ["dispute_charge"]}
+{"id": "q141", "query": "same coffee shop, same amount, same minute, shows up two times on my card", "category": "lookalike", "labels": ["duplicate_charge"]}
+{"id": "q142", "query": "ordered a leather bag and what turned up is cheap plastic, seller wont take it back", "category": "lookalike", "labels": ["item_not_as_described"]}
+{"id": "q143", "query": "returned the shoes 3 weeks ago, store says they sent the money back but nothing on my card", "category": "lookalike", "labels": ["refund_not_received"]}
+{"id": "q144", "query": "cancelled my streaming plan in january after a year of paying and theyre still billing me every month", "category": "lookalike", "labels": ["subscription_still_charging"]}
+{"id": "q145", "query": "bill was 24.50 but they put 245.00 through on my card", "category": "lookalike", "labels": ["wrong_amount_charged"]}
+{"id": "q146", "query": "fed $400 cash into the machine last night and my balance hasnt gone up", "category": "lookalike", "labels": ["atm_deposit_missing"]}
+{"id": "q147", "query": "signed up for a 7 day trial, forgot about it, now they took $79 for the full year", "category": "lookalike", "labels": ["free_trial_charge"]}
+{"id": "q148", "query": "did i pay the dentist in october? trying to find that payment", "category": "lookalike", "labels": ["transaction_history"]}
+{"id": "q149", "query": "i need an everyday account with a debit card, not savings", "category": "lookalike", "labels": ["open_checking_account"]}
+{"id": "q150", "query": "i want to shut my savings account completely and move whats left out", "category": "lookalike", "labels": ["close_account"]}
+{"id": "q151", "query": "divorce is final, take my ex off our shared account", "category": "lookalike", "labels": ["remove_joint_owner"]}
+{"id": "q152", "query": "can i have a buffer so my account can go a bit below zero without payments bouncing", "category": "lookalike", "labels": ["overdraft_setup"]}
+{"id": "q153", "query": "what does my savings account pay in interest right now", "category": "lookalike", "labels": ["interest_rate_lookup"]}
+{"id": "q154", "query": "where do i get the 1099 form for the interest my savings earned", "category": "lookalike", "labels": ["tax_documents"]}
+{"id": "q155", "query": "my whole account is blocked, cant pay or withdraw anything, i didnt ask for that", "category": "lookalike", "labels": ["account_frozen_help"]}
+{"id": "q156", "query": "show me where my money went last month, by category", "category": "lookalike", "labels": ["spending_insights"]}
+{"id": "q157", "query": "i want to limit myself to $400 a month on groceries and get told when im close", "category": "lookalike", "labels": ["budget_create"]}
+{"id": "q158", "query": "need to borrow 8 grand for a wedding, no collateral", "category": "lookalike", "labels": ["personal_loan_apply"]}
+{"id": "q159", "query": "we found the house and the offer was accepted, ready to do the full home loan application", "category": "lookalike", "labels": ["mortgage_apply"]}
+{"id": "q160", "query": "havent found a place yet, just want to know how much house id be approved for before we start looking", "category": "lookalike", "labels": ["mortgage_preapproval"]}
+{"id": "q161", "query": "i dont have a credit card with you yet, want to sign up for one", "category": "lookalike", "labels": ["credit_card_apply"]}
+{"id": "q162", "query": "pay this months instalment on my car loan now", "category": "lookalike", "labels": ["loan_payment_make"]}
+{"id": "q163", "query": "how much to clear my whole loan today and be done with it, any penalty?", "category": "lookalike", "labels": ["loan_payoff_quote"]}
+{"id": "q164", "query": "applied for a loan last tuesday, havent heard back, was i approved", "category": "lookalike", "labels": ["loan_application_status"]}
+{"id": "q165", "query": "how much do i still owe on my car loan", "category": "lookalike", "labels": ["loan_balance_lookup"]}
+{"id": "q166", "query": "what apr are you offering on personal loans at the moment, just looking not applying", "category": "lookalike", "labels": ["loan_rate_lookup"]}
+{"id": "q167", "query": "i want to start trading shares, regular account not a retirement one", "category": "lookalike", "labels": ["open_brokerage_account"]}
+{"id": "q168", "query": "set me up with a roth ira, i dont have one anywhere yet", "category": "lookalike", "labels": ["open_retirement_account"]}
+{"id": "q169", "query": "pick up 10 shares of microsoft", "category": "lookalike", "labels": ["buy_investment"]}
+{"id": "q170", "query": "dump all my tesla stock, leave the cash in the investing account for now", "category": "lookalike", "labels": ["sell_investment"]}
+{"id": "q171", "query": "ive got cash sitting in my trading account after a sale, move it out to my bank account", "category": "lookalike", "labels": ["investment_withdrawal"]}
+{"id": "q172", "query": "put another 500 into my ira for this year", "category": "lookalike", "labels": ["retirement_contribution"]}
+{"id": "q173", "query": "im 61 and want to start pulling money out of my ira", "category": "lookalike", "labels": ["retirement_withdrawal"]}
+{"id": "q174", "query": "need the 1099-b for the stocks i sold last year", "category": "lookalike", "labels": ["investment_tax_forms"]}
+{"id": "q175", "query": "placed a buy for an etf this morning and it still says pending, did it go through", "category": "lookalike", "labels": ["order_status_investing"]}
+{"id": "q176", "query": "my password was changed and theres logins from a city ive never been to, somebody is in my online banking", "category": "lookalike", "labels": ["account_takeover_report"]}
+{"id": "q177", "query": "i sent $1200 myself to a guy who said he was from the tax office, now i realise it was a con", "category": "lookalike", "labels": ["scam_payment_report"]}
+{"id": "q178", "query": "you texted me asking if i made a $600 purchase at best buy, reply yes or no. yes that was me", "category": "lookalike", "labels": ["fraud_alert_response"]}
+{"id": "q179", "query": "reported stolen card purchases two weeks ago, when do i hear back about getting that money returned", "category": "lookalike", "labels": ["fraud_claim_status"]}
+{"id": "q180", "query": "you keep flagging my normal shopping as suspicious, can i make those security checks less sensitive", "category": "lookalike", "labels": ["transaction_monitoring_alerts"]}
+{"id": "q181", "query": "theres a man on the phone right now saying ill be arrested unless i transfer money in the next hour", "category": "lookalike", "labels": ["coerced_payment_help"]}
+{"id": "q182", "query": "woman i met on a dating app wants me to put money in her crypto platform, havent sent anything yet. legit?", "category": "lookalike", "labels": ["romance_investment_scam_check"]}
+{"id": "q183", "query": "$3000 left my checking to an account ive never heard of, not a card payment, i didnt send it", "category": "lookalike", "labels": ["unauthorized_bank_transfer"]}
+{"id": "q184", "query": "just registered my llc, need somewhere to keep the company money separate from mine", "category": "lookalike", "labels": ["open_business_account"]}
+{"id": "q185", "query": "need a one off lump sum of 50k to open a second location for my restaurant", "category": "lookalike", "labels": ["business_loan_apply"]}
+{"id": "q186", "query": "want a pot my company can dip into and repay whenever cash gets tight, not a fixed loan", "category": "lookalike", "labels": ["business_line_of_credit"]}
+{"id": "q187", "query": "hired a new barista, need her set up so she gets paid with the others", "category": "lookalike", "labels": ["add_employee_payroll"]}
+{"id": "q188", "query": "sent a bill to acme corp 30 days ago, did they ever pay it", "category": "lookalike", "labels": ["invoice_payment_status"]}
+{"id": "q189", "query": "settle the invoice from my flour wholesaler", "category": "lookalike", "labels": ["pay_supplier"]}
+{"id": "q190", "query": "quarterly sales tax is due for my shop, pay it from the company account", "category": "lookalike", "labels": ["business_tax_payment"]}
+{"id": "q191", "query": "customers paid by card at my store all weekend and that money hasnt landed in my account", "category": "lookalike", "labels": ["merchant_payout_status"]}
+{"id": "q192", "query": "pull together what my team spent on travel and meals last quarter", "category": "lookalike", "labels": ["business_expense_report"]}
+{"id": "q193", "query": "stop with the bot, get me a real agent", "category": "lookalike", "labels": ["speak_to_human"]}
+{"id": "q194", "query": "what do you charge for sending money overseas, just want the price list", "category": "lookalike", "labels": ["fees_and_charges_info"]}
+{"id": "q195", "query": "the app crashes every time i open it on my phone, website works fine on my laptop", "category": "lookalike", "labels": ["app_technical_problem"]}
+{"id": "q196", "query": "whats the difference between your basic and premium checking, which is better for me", "category": "lookalike", "labels": ["product_comparison"]}
+{"id": "q197", "query": "not upset or anything, just a suggestion: the app should let you search by amount", "category": "lookalike", "labels": ["feedback_submit"]}
+{"id": "q198", "query": "is online banking down for everyone or is it just me? nobody at work can log in either", "category": "lookalike", "labels": ["service_outage_status"]}
+{"id": "q199", "query": "im starting uni in september, what do you have for people like me", "category": "lookalike", "labels": ["student_banking_info"]}
+{"id": "q200", "query": "do you guys sell home or life cover", "category": "lookalike", "labels": ["insurance_products_info"]}
+{"id": "q201", "query": "what does apr actually mean", "category": "lookalike", "labels": ["financial_education"]}
+{"id": "q202", "query": "cant log in, no idea what my password is anymore", "category": "lookalike", "labels": ["reset_password"]}
+{"id": "q203", "query": "im logged in fine, just want to swap my password for a stronger one", "category": "lookalike", "labels": ["change_password"]}
+{"id": "q204", "query": "i know my password but cant remember the user id i log in with", "category": "lookalike", "labels": ["recover_username"]}
+{"id": "q205", "query": "got a new mobile number, i did it myself at the store, update what you have for me", "category": "lookalike", "labels": ["update_phone_number"]}
+{"id": "q206", "query": "stop pinging me every time i buy a coffee, only alert me for big stuff", "category": "lookalike", "labels": ["notification_preferences"]}
+{"id": "q207", "query": "switch the app menus to french", "category": "lookalike", "labels": ["language_preference"]}
+{"id": "q208", "query": "when i pay people it always picks my savings first, make it use checking unless i say otherwise", "category": "lookalike", "labels": ["default_account_setting"]}
+{"id": "q209", "query": "change my mothers maiden name answer and the first pet one", "category": "lookalike", "labels": ["security_questions_update"]}
+{"id": "q210", "query": "i dont want internet banking anymore, remove my login but keep my accounts, ill use the branch", "category": "lookalike", "labels": ["close_online_profile"]}
+{"id": "q211", "query": "lost my card and also i moved last month so send the new one to my new place, need to give you that address", "category": "compound", "labels": ["report_lost_card", "update_address"]}
+{"id": "q212", "query": "how much is in my savings? and move 200 of it to checking", "category": "compound", "labels": ["check_balance", "transfer_between_own_accounts"]}
+{"id": "q213", "query": "flying to mexico friday, let you know so my card works and i wanna get some pesos beforehand", "category": "compound", "labels": ["card_travel_notice", "order_foreign_cash"]}
+{"id": "q214", "query": "locked out cuz i forgot my password and the code goes to my old number which i dont have anymore", "category": "compound", "labels": ["reset_password", "update_phone_number"]}
+{"id": "q215", "query": "somebody used my card at a gas station in texas, wasnt me. block the card right now too", "category": "compound", "labels": ["card_fraud_report", "freeze_card"]}
+{"id": "q216", "query": "need last 3 months statements plus a letter saying how much i have for my visa application", "category": "compound", "labels": ["download_statement", "proof_of_funds_letter"]}
+{"id": "q217", "query": "add my daughters account and send her 100 every week automatically", "category": "compound", "labels": ["add_payee", "schedule_recurring_payment"]}
+{"id": "q218", "query": "open me a savings account and switch on that spare change thing into it", "category": "compound", "labels": ["open_savings_account", "round_up_savings"]}
+{"id": "q219", "query": "netflix billed me twice and that pushed me into overdraft so you charged me a fee, want both fixed", "category": "compound", "labels": ["duplicate_charge", "fee_refund_request"]}
+{"id": "q220", "query": "thinking of buying next year. whats my credit rating and how much could i borrow for a house", "category": "compound", "labels": ["mortgage_preapproval", "credit_score_check"]}
+{"id": "q221", "query": "got my new card, need to switch it on and pick my own pin instead of the one you sent", "category": "compound", "labels": ["activate_card", "change_card_pin"]}
+{"id": "q222", "query": "third time youve messed up my payments. i want to close my account and lodge an official complaint", "category": "compound", "labels": ["close_account", "file_complaint"]}
+{"id": "q223", "query": "my husband died in march. we had a shared account, how do i get his name off it and what else do you need", "category": "compound", "labels": ["deceased_account_holder", "remove_joint_owner"]}
+{"id": "q224", "query": "i think i just paid a fraudster and gave them my login details, freeze everything and help me get the money back", "category": "compound", "labels": ["scam_payment_report", "lock_all_accounts"]}
+{"id": "q225", "query": "two new starters this week, add them and then run wages for everyone", "category": "compound", "labels": ["run_payroll", "add_employee_payroll"]}
+{"id": "q226", "query": "bill johnson and sons for the june job and check whether they paid mays yet", "category": "compound", "labels": ["create_invoice", "invoice_payment_status"]}
+{"id": "q227", "query": "starting a food truck, need an account for it and a way to take cards", "category": "compound", "labels": ["open_business_account", "merchant_services_setup"]}
+{"id": "q228", "query": "whats left on my personal loan and what would it cost to finish it off early", "category": "compound", "labels": ["loan_balance_lookup", "loan_payoff_quote"]}
+{"id": "q229", "query": "whats nvidia at today? if its under 120 buy me 5", "category": "compound", "labels": ["buy_investment", "stock_quote_lookup"]}
+{"id": "q230", "query": "bring my old work 401k across and make my kids the ones who inherit it", "category": "compound", "labels": ["retirement_rollover", "beneficiary_update"]}
+{"id": "q231", "query": "where is your closest office to downtown and how late is it open tonight", "category": "compound", "labels": ["find_branch_atm", "branch_hours"]}
+{"id": "q232", "query": "sending 5k to my parents in india, what will it cost me in charges and then go ahead and do it", "category": "compound", "labels": ["international_wire", "fees_and_charges_info"]}
+{"id": "q233", "query": "go digital on my statements and send them to my new email not the old work one", "category": "compound", "labels": ["paperless_statements", "update_email"]}
+{"id": "q234", "query": "parcel never came, i already opened a case, here are the tracking screenshots. and theres a second order from the same shop that never came either", "category": "compound", "labels": ["item_not_received", "dispute_add_evidence"]}
+{"id": "q235", "query": "make my login more secure with codes and also let me use my fingerprint", "category": "compound", "labels": ["two_factor_setup", "biometric_login"]}
+{"id": "q236", "query": "i earn a lot more now, update my salary and bump up my card limit", "category": "compound", "labels": ["credit_limit_increase", "update_income_employment"]}
+{"id": "q237", "query": "whats the interest on a 10k loan over 3 years, and if its decent i want to apply", "category": "compound", "labels": ["personal_loan_apply", "loan_rate_lookup"]}
+{"id": "q238", "query": "someone stole my phone number and then got into my banking and changed my email", "category": "compound", "labels": ["sim_swap_report", "account_takeover_report"]}
+{"id": "q239", "query": "cancelled my magazine sub in april, they charged me again in may and june. want those back and block them from taking more", "category": "compound", "labels": ["stop_direct_debit", "subscription_still_charging"]}
+{"id": "q240", "query": "need to come in with my mother to sign papers so i can run her accounts, and get them notarized while were there", "category": "compound", "labels": ["book_branch_appointment", "notary_service", "power_of_attorney_setup"]}
+{"id": "q241", "query": "card not working", "category": "vague", "labels": ["card_declined_help", "unfreeze_card"]}
+{"id": "q242", "query": "cant get in", "category": "vague", "labels": ["reset_password", "app_technical_problem", "account_frozen_help"]}
+{"id": "q243", "query": "wheres my money", "category": "vague", "labels": ["payment_status", "transaction_history"]}
+{"id": "q244", "query": "why did you charge me", "category": "vague", "labels": ["fees_and_charges_info", "fee_refund_request"]}
+{"id": "q245", "query": "weird charge", "category": "vague", "labels": ["card_fraud_report", "unrecognized_merchant_name", "dispute_charge"]}
+{"id": "q246", "query": "card gone", "category": "vague", "labels": ["report_lost_card", "freeze_card"]}
+{"id": "q247", "query": "need a loan", "category": "vague", "labels": ["personal_loan_apply", "loan_rate_lookup"]}
+{"id": "q248", "query": "send money", "category": "vague", "labels": ["send_money_person", "transfer_between_own_accounts"]}
+{"id": "q249", "query": "help", "category": "vague", "labels": ["speak_to_human"]}
+{"id": "q250", "query": "balance", "category": "vague", "labels": ["check_balance"]}
+{"id": "q251", "query": "statement", "category": "vague", "labels": ["download_statement"]}
+{"id": "q252", "query": "buying a house", "category": "vague", "labels": ["mortgage_apply", "mortgage_preapproval"]}
+{"id": "q253", "query": "i think i got scammed", "category": "vague", "labels": ["scam_payment_report", "romance_investment_scam_check"]}
+{"id": "q254", "query": "ive been hacked", "category": "vague", "labels": ["account_takeover_report", "lock_all_accounts"]}
+{"id": "q255", "query": "new account", "category": "vague", "labels": ["open_checking_account", "open_savings_account", "product_comparison"]}
+{"id": "q256", "query": "refund??", "category": "vague", "labels": ["refund_not_received"]}
+{"id": "q257", "query": "euros", "category": "vague", "labels": ["international_wire", "currency_exchange"]}
+{"id": "q258", "query": "stocks", "category": "vague", "labels": ["buy_investment", "open_brokerage_account"]}
+{"id": "q259", "query": "retirement", "category": "vague", "labels": ["open_retirement_account", "retirement_planning_estimate"]}
+{"id": "q260", "query": "rates", "category": "vague", "labels": ["interest_rate_lookup", "loan_rate_lookup"]}
+{"id": "q261", "query": "update my info", "category": "vague", "labels": ["update_address", "update_phone_number", "update_email"]}
+{"id": "q262", "query": "pin", "category": "vague", "labels": ["change_card_pin", "reset_forgotten_pin"]}
+{"id": "q263", "query": "cant pay this month", "category": "vague", "labels": ["payment_hardship"]}
+{"id": "q264", "query": "limit too low", "category": "vague", "labels": ["credit_limit_increase", "raise_transfer_limit", "set_card_spending_limit"]}
+{"id": "q265", "query": "wheres my card", "category": "vague", "labels": ["card_delivery_status"]}
+{"id": "q266", "query": "got a strange text from you", "category": "vague", "labels": ["suspicious_message_report", "fraud_alert_response"]}
+{"id": "q267", "query": "too many messages", "category": "vague", "labels": ["notification_preferences", "marketing_preferences"]}
+{"id": "q268", "query": "payroll", "category": "vague", "labels": ["run_payroll"]}
+{"id": "q269", "query": "card machine", "category": "vague", "labels": ["merchant_services_setup", "merchant_payout_status"]}
+{"id": "q270", "query": "tax form", "category": "vague", "labels": ["tax_documents", "investment_tax_forms"]}
+{"id": "q271", "query": "checks", "category": "vague", "labels": ["deposit_check", "order_checkbook"]}
+{"id": "q272", "query": "app down?", "category": "vague", "labels": ["service_outage_status", "app_technical_problem"]}
+{"id": "q273", "query": "overdrawn", "category": "vague", "labels": ["overdraft_setup", "fee_refund_request"]}
+{"id": "q274", "query": "any news on my case", "category": "vague", "labels": ["dispute_status", "fraud_claim_status"]}
+{"id": "q275", "query": "i want to leave", "category": "vague", "labels": ["close_account", "close_credit_card"]}
+{"id": "q276", "query": "need cash now", "category": "vague", "labels": ["find_branch_atm", "cash_withdrawal_no_card"]}
+{"id": "q277", "query": "stop payment", "category": "vague", "labels": ["cancel_scheduled_payment", "stop_direct_debit"]}
+{"id": "q278", "query": "money for my business", "category": "vague", "labels": ["business_loan_apply", "business_line_of_credit"]}
+{"id": "q279", "query": "mum died", "category": "vague", "labels": ["deceased_account_holder"]}
+{"id": "q280", "query": "want to save more", "category": "vague", "labels": ["savings_goal_create", "budget_create"]}
+{"id": "q281", "query": "whats the weather in chicago tomorrow", "category": "none", "labels": ["none_of_these"]}
+{"id": "q282", "query": "recipe for banana bread", "category": "none", "labels": ["none_of_these"]}
+{"id": "q283", "query": "book me a flight to denver next friday", "category": "none", "labels": ["none_of_these"]}
+{"id": "q284", "query": "hey hows your day going", "category": "none", "labels": ["none_of_these"]}
+{"id": "q285", "query": "asdfgh jkl", "category": "none", "labels": ["none_of_these"]}
+{"id": "q286", "query": "who won the lakers game last night", "category": "none", "labels": ["none_of_these"]}
+{"id": "q287", "query": "can you write my history essay on the roman empire", "category": "none", "labels": ["none_of_these"]}
+{"id": "q288", "query": "my wifi keeps dropping, how do i fix my router", "category": "none", "labels": ["none_of_these"]}
+{"id": "q289", "query": "best pizza near me", "category": "none", "labels": ["none_of_these"]}
+{"id": "q290", "query": "translate good morning into italian", "category": "none", "labels": ["none_of_these"]}
+{"id": "q291", "query": "whats 18 percent of 240", "category": "none", "labels": ["none_of_these"]}
+{"id": "q292", "query": "how do i renew my passport", "category": "none", "labels": ["none_of_these"]}
+{"id": "q293", "query": "tell me a joke", "category": "none", "labels": ["none_of_these"]}
+{"id": "q294", "query": "is bitcoin going to go up next year", "category": "none", "labels": ["none_of_these"]}
+{"id": "q295", "query": "my amazon package is late, can you track it", "category": "none", "labels": ["none_of_these"]}
+{"id": "q296", "query": "what time does the dmv close", "category": "none", "labels": ["none_of_these"]}
+{"id": "q297", "query": "lol ok thanks bye", "category": "none", "labels": ["none_of_these"]}
+{"id": "q298", "query": "need a plumber for a leaking sink", "category": "none", "labels": ["none_of_these"]}
+{"id": "q299", "query": "how many calories in an avocado", "category": "none", "labels": ["none_of_these"]}
+{"id": "q300", "query": "can you file my divorce papers for me", "category": "none", "labels": ["none_of_these"]}

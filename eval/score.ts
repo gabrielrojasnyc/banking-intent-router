@@ -123,3 +123,35 @@ export function summarise(runs: EvalRun[]): Summary {
       .length,
   };
 }
+
+export interface LabRun {
+  query: EvalQuery;
+  picks: Array<{ agentId: string | null; latencyMs: number; failed: boolean }>;
+}
+
+export interface LabSummary {
+  accuracy: number;
+  fiveRunAgreement: number;
+  p50Ms: number;
+  p95Ms: number;
+  failedCount: number;
+}
+
+/** The comparison model has no gate or top list, so every category is scored on its top pick. */
+export function summariseLab(runs: LabRun[]): LabSummary {
+  const correct = runs.filter((run) => {
+    const first = run.picks[0].agentId;
+    return first !== null && run.query.labels.includes(first);
+  });
+  const agreeing = runs.filter((run) => new Set(run.picks.map((pick) => pick.agentId)).size === 1);
+  const allPicks = runs.flatMap((run) => run.picks);
+  const latencies = allPicks.map((pick) => pick.latencyMs).sort((a, b) => a - b);
+
+  return {
+    accuracy: share(correct.length, runs.length),
+    fiveRunAgreement: share(agreeing.length, runs.length),
+    p50Ms: percentile(latencies, 0.5),
+    p95Ms: percentile(latencies, 0.95),
+    failedCount: allPicks.filter((pick) => pick.failed).length,
+  };
+}

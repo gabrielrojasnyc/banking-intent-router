@@ -37,6 +37,11 @@ body {
   }
 }
 
+/* The pill around the search field shows focus, so the field itself does not. */
+.search-field:focus-visible {
+  outline: none;
+}
+
 .row-scroller {
   scrollbar-width: none;
 }

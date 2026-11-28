@@ -1,10 +1,15 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
+import { labPick } from "@/router/labPick";
 import { routeQuery, type RouteResponse } from "@/router/route";
-import { summarise, type EvalQuery, type EvalRun, type Summary } from "./score";
+import {
+  summarise,
+  summariseLab,
+  type LabRun, type EvalQuery, type EvalRun, type Summary } from "./score";
 
 const REPEATS = 5;
 const CONCURRENCY = 4;
+const COMPARE_SUBSET = 50;
 
 const BAR = {
   accuracyAll: 0.9,
@@ -104,8 +109,45 @@ function printSummary(summary: Summary): void {
   console.table(summary.confusedPairs.slice(0, 10));
 }
 
+async function runCompare(queries: EvalQuery[]): Promise<void> {
+  // Evenly spaced through the set, so the subset keeps the mix of categories.
+  const stride = Math.max(1, Math.floor(queries.length / COMPARE_SUBSET));
+  const subset = queries.filter((_, index) => index % stride === 0).slice(0, COMPARE_SUBSET);
+  console.log(`Comparison model: ${subset.length} queries, ${REPEATS} times each.`);
+
+  const runs: LabRun[] = [];
+  for (const query of subset) {
+    const picks = [];
+    for (let repeat = 0; repeat < REPEATS; repeat += 1) picks.push(await labPick(query.query));
+    runs.push({ query, picks });
+    process.stdout.write(`\r${runs.length}/${subset.length}`);
+  }
+  process.stdout.write("\n");
+
+  const summary = summariseLab(runs);
+  const resultsDir = path.join(import.meta.dirname, "results");
+  mkdirSync(resultsDir, { recursive: true });
+  const outFile = path.join(resultsDir, `${new Date().toISOString().slice(0, 10)}-compare.json`);
+  writeFileSync(outFile, JSON.stringify({ summary, runs }, null, 2));
+
+  console.table([
+    { measure: "Top-pick accuracy", value: percent(summary.accuracy) },
+    { measure: "Five-run agreement", value: percent(summary.fiveRunAgreement) },
+    { measure: "p50 latency", value: `${summary.p50Ms} ms` },
+    { measure: "p95 latency", value: `${summary.p95Ms} ms` },
+    { measure: "Failed calls", value: String(summary.failedCount) },
+  ]);
+  console.log(`Full results: ${outFile}`);
+}
+
 async function main(): Promise<void> {
   const queries = loadQueries();
+
+  if (process.argv.includes("--compare")) {
+    await runCompare(queries);
+    return;
+  }
+
   console.log(`Running ${queries.length} queries, ${REPEATS} times each.`);
 
   const runs = await runAll(queries);

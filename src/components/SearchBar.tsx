@@ -34,7 +34,7 @@ export function SearchBar({
         autoComplete="off"
         aria-label="Describe what you need"
         placeholder="I think someone used my card in Lisbon"
-        className="min-w-0 flex-1 bg-transparent py-2.5 text-base outline-none focus-visible:outline-none placeholder:text-ink-soft/70"
+        className="min-w-0 flex-1 bg-transparent py-2.5 search-field text-base placeholder:text-ink-soft/70"
       />
       <button
         type="submit"
