@@ -1,5 +1,5 @@
 {
-  "name": "search",
+  "name": "banking-intent-router",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -8,8 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",
-    "smoke": "tsx --env-file=.env.local scripts/smoke.mts",
-    "eval": "tsx --env-file=.env.local eval/run.ts"
+    "smoke": "tsx --env-file-if-exists=.env.local scripts/smoke.mts",
+    "eval": "tsx --env-file-if-exists=.env.local eval/run.ts"
   },
   "dependencies": {
     "ai": "^7.0.184",
