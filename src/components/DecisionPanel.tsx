@@ -5,6 +5,9 @@ import type { LiveRouteState } from "@/hooks/liveRouter";
 import type { RouteResponse } from "@/router/route";
 import type { RankedAgent } from "@/router/types";
 
+/** The first "did you mean" choice, so the search form can move focus to it. */
+export const FIRST_CANDIDATE_ID = "first-candidate";
+
 function agentName(agentId: string): string {
   if (agentId === NONE_ID) return "No agent fits";
   return agentById(agentId)?.name ?? agentId;
@@ -110,21 +113,28 @@ function Outcome({ response }: { response: RouteResponse }) {
       <>
         <div className="flex flex-wrap-reverse items-start justify-between gap-x-4 gap-y-2">
           <p className="text-lg font-medium tracking-tight">
-            Not sure yet. Did you mean one of these?
+            This could be more than one thing. Which did you mean?
           </p>
           <Readout response={response} />
         </div>
         <ul className="mt-3 flex flex-wrap gap-2">
-          {outcome.candidates.map((agentId) => (
-            <li key={agentId}>
-              <Link
-                href={`/agents/${agentId}`}
-                className="block rounded-full border border-line px-4 py-2 text-sm font-medium hover:bg-mist"
-              >
-                {agentName(agentId)}
-              </Link>
-            </li>
-          ))}
+          {outcome.candidates.map((agentId, index) => {
+            const ranked = decision.top.find((entry) => entry.agentId === agentId);
+            return (
+              <li key={agentId}>
+                <Link
+                  id={index === 0 ? FIRST_CANDIDATE_ID : undefined}
+                  href={`/agents/${agentId}`}
+                  className="flex items-center gap-2 rounded-full border border-line px-4 py-2 text-sm font-medium hover:bg-mist"
+                >
+                  {agentName(agentId)}
+                  {ranked && (
+                    <span className="font-normal text-ink-soft tabular-nums">{percent(ranked.probability)}</span>
+                  )}
+                </Link>
+              </li>
+            );
+          })}
         </ul>
         {outcome.candidates.length === 0 && (
           <p className="mt-2 text-sm text-ink-soft">

@@ -9,7 +9,7 @@ import { useLiveRoute } from "@/hooks/useLiveRoute";
 import { agentCardId } from "./AgentCard";
 import { AgentRow } from "./AgentRow";
 import { ComparePanel, type CompareState } from "./ComparePanel";
-import { DecisionPanel } from "./DecisionPanel";
+import { DecisionPanel, FIRST_CANDIDATE_ID } from "./DecisionPanel";
 import { SearchBar } from "./SearchBar";
 
 const AGENTS_BY_DOMAIN = DOMAINS.map((domain) => ({
@@ -50,6 +50,12 @@ export function RouterHome() {
       });
   }, [matchedAgentId]);
 
+  const submitLabel = compareOn
+    ? "Compare"
+    : outcome?.kind === "did_you_mean"
+      ? "Choose below"
+      : "Open agent";
+
   function changeQuery(next: string): void {
     setQuery(next);
     setCompare({ status: "idle" });
@@ -68,6 +74,8 @@ export function RouterHome() {
   function submit(): void {
     if (compareOn) void runComparison();
     else if (matchedAgentId) router.push(`/agents/${matchedAgentId}`);
+    // Unsure: the choice is the person's, so hand them the first candidate to confirm.
+    else document.getElementById(FIRST_CANDIDATE_ID)?.focus();
   }
 
   return (
@@ -88,7 +96,7 @@ export function RouterHome() {
             query={query}
             onQueryChange={changeQuery}
             onSubmit={submit}
-            submitLabel={compareOn ? "Compare" : "Open agent"}
+            submitLabel={submitLabel}
           />
 
           <label className="mx-auto mt-4 flex w-fit cursor-pointer items-center gap-2 text-sm text-ink-soft">
