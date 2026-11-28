@@ -74,7 +74,8 @@ function Outcome({ response }: { response: RouteResponse }) {
   const { outcome, decision } = response;
 
   if (outcome.kind === "routed") {
-    const [, ...runnersUp] = decision.top;
+    // Runners-up that round to 0% say nothing, so they are left out.
+    const runnersUp = decision.top.slice(1).filter((ranked) => ranked.probability >= 0.005);
     return (
       <>
         <div className="flex items-start justify-between gap-4">
@@ -94,7 +95,7 @@ function Outcome({ response }: { response: RouteResponse }) {
             <Readout response={response} />
           </div>
         </div>
-        <ProbabilityBars ranked={runnersUp} />
+        {runnersUp.length > 0 && <ProbabilityBars ranked={runnersUp} />}
         {outcome.offerHuman && (
           <p className="mt-4 text-sm">
             This sounds like something a person should hear. <TalkToPerson />

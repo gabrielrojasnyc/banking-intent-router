@@ -18,17 +18,23 @@ Fennick is not a real bank and every agent is a stand-in. Nothing here moves mon
 
 ## Measured results
 
-Not measured yet. The numbers go here once `npm run eval` has run against the live router. Until then, no accuracy or speed claim about this demo is backed by data.
+Measured on 2026-11-28 from a laptop through Vercel AI Gateway: 300 labelled queries, five runs each, 1,500 calls. Full data is in `eval/results/`.
 
-The bar the demo is held to:
+| Measure | Result | Bar | |
+|---------|--------|-----|---|
+| Top-pick accuracy, all queries | 98.7% | 90% or better | met |
+| Top-pick accuracy, look-alikes | 98.9% | 80% or better | met |
+| Same answer across five runs | 97.0% | 98% or better | missed |
+| p50 latency | 204 ms | 200 ms or less | missed |
+| p95 latency | 404 ms | 500 ms or less | met |
 
-| Measure | Bar |
-|---------|-----|
-| Top-pick accuracy, all queries | 90% or better |
-| Top-pick accuracy, look-alikes | 80% or better |
-| Same answer across five runs | 98% or better |
-| p50 latency | 200 ms or less |
-| p95 latency | 500 ms or less |
+What sits behind those numbers:
+
+- **7 of 1,500 calls failed** and fell back to keywords. They came in two short bursts and could not be reproduced in a later burst of 80 calls. A fallback counts as a wrong answer and as a disagreement in the table above. Leaving the failed calls out, agreement is 98.0% and accuracy is 99.0%.
+- **Every disagreement was on a compound or vague query.** All 210 clear and look-alike queries gave the same pick on all five runs.
+- **Latency depends on load.** At four calls in flight the median was 204 ms. At eight it was about 300 ms. The slowest successful call took 1,457 ms.
+- **The gate.** At the 0.6 gate, 92% of real requests route straight to an agent and 97.7% of those are right. Raising the gate to 0.9 routes 81% with no wrong routes in this set. The gate stays at 0.6.
+- **By category:** clear 99.2%, look-alike 98.9%, compound 96.7%, vague 97.5%, no-agent 100%.
 
 ## Running it
 
