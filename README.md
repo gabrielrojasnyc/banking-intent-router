@@ -2,11 +2,15 @@
 
 **97.3% routing accuracy across 210 agents. One call. A median of 204 ms.**
 
-This is a working demonstration of intent routing with a decision model. A person types what they need at a fictional bank, and a single call sends them to the right one of 210 agents while they are still typing.
+San Sebastian is a fictional bank. Type what you need into its search bar. A decision model selects from 210 banking agents in a single call. The page shows its answer while you type. Each agent demonstrates a banking task using sample replies. All payments and account changes are examples. [Open the live demo](https://banking-intent-router.vercel.app/)
 
-Try it: [banking-intent-router.vercel.app](https://banking-intent-router.vercel.app)
+## Explore the agent cards
 
-San Sebastian is a fictional bank. Every agent is a stand-in that says what it would do. Nothing here moves money.
+Browse the gallery by category, from Cards and Payments to Fraud and Support. Each card has its own portrait photo and a short description. The photo for **Report a Lost Card** shows an empty wallet. The photo for **Freeze a Card** shows a card in a block of ice. The bank uses an amber S on a dark tile in the header and browser tab. [Card photography guide](docs/card-photography.md)
+
+Select **Open agent** on **Replace a Damaged Card**. The first sample answer shows how a failed chip leads to a replacement with the same card number. Follow **Card Delivery Status** to see how to track it. The missing-card answer links to **Report a Lost Card**. **Browse cards** takes you back to the Cards row. Browsing and opening sample answers make no model calls. [Try the damaged-card walkthrough](https://banking-intent-router.vercel.app/agents/replace_damaged_card)
+
+Each caption rises once as its card enters view. The photo zooms slightly on hover or keyboard focus. Turn on reduced motion in your device settings to keep the cards still as you browse.
 
 ## The idea
 
@@ -48,15 +52,16 @@ The full breakdown, including what I got wrong the first time I scored it, is in
 
 ## Set it up
 
-You need Node 22 or later and a Vercel account with an AI Gateway credit balance. Every model call goes through the Gateway, and it refuses requests when the balance is zero.
-
-Clone the repo, then from its folder:
+Use Node 22 or later. From the project folder, install the dependencies and start the local site.
 
 ```bash
 npm install
+npm run dev
 ```
 
-Then give it a Gateway credential, one of two ways.
+You can browse the gallery and open every walkthrough with no Gateway credentials. [Open the local site](http://localhost:3000/)
+
+For live routing and model comparisons, use a Vercel account with an AI Gateway credit balance. Choose one of these ways to give the server a credential.
 
 **With the Vercel CLI.** Link the folder to a Vercel project and pull a short-lived token:
 
@@ -76,19 +81,13 @@ The token expires after a few hours. Run the pull again when calls start failing
 echo "AI_GATEWAY_API_KEY=your_key_here" > .env.local
 ```
 
-Then start it:
-
-```bash
-npm run dev
-```
-
-Open `http://localhost:3000`. If the page shows "Keyword match, router unavailable", the Gateway call is failing. Check the credential and the credit balance.
+Restart the local server after you change `.env.local`. If the page shows "Keyword match, router unavailable", check the credential and the Gateway credit balance.
 
 ## Test it out
 
-### By hand
+### Try live routing
 
-Type these and watch the panel under the search bar.
+Type a request and pause to see the result. A confident match shows its card below the answer and brings it into view in its gallery row. Press Enter to open the agent. If the router offers several services, choose the one you mean.
 
 | Type this | What should happen |
 |-----------|--------------------|
@@ -98,19 +97,24 @@ Type these and watch the panel under the search bar.
 | `freeze my card and dispute the charge` | Unsure: two requests in one |
 | `what's the weather` | Says no agent handles that |
 
-Tick "Race it against a general model" and press Enter to run both side by side. That makes a paid call to the general model each time.
+Tick "Race it against a general model" and press Enter to compare both models. The comparison appears between the answer and the matched card. Each comparison makes paid model calls.
 
 ### The checks
 
 | Command | What it does | Calls a model |
 |---------|--------------|---------------|
-| `npm test` | Unit tests for the registry, card photos, gate, fallback, routing, scoring, and typing behaviour | No |
+| `npm test` | Check routing, scoring, card photos and text, motion, walkthrough examples, and service links | No |
+| `npm run lint` | Check the source with ESLint | No |
+| `npx tsc --noEmit` | Check TypeScript types | No |
+| `npm run build` | Build the site and generate the agent pages | No |
 | `npm run eval -- --rescore` | Re-scores my saved results and reprints both tables above | No |
 | `npm run smoke` | One live router call, printed in full | 1 call |
 | `npm run eval` | All 300 queries, five runs each, scored against the bar | 1,500 calls |
 | `npm run eval -- --compare` | 50 queries, five runs each, through the general model | 250 calls with 211 tools each |
 
 Start with `npm test` and `npm run eval -- --rescore`. Both are free and need no credential.
+
+To preview a production build locally, run `npm run build`, then `npm start`.
 
 ## How a query is routed
 
@@ -128,7 +132,7 @@ The confidence gate is 0.6. The "needs a human" gate is 0.7.
 
 The banking domain is replaceable. The router knows nothing about banks.
 
-- **Swap the agents.** Each row in `src/agents/domains/` contains the ID, name, router description, two lines for the stub, card description, and sample answers. Each sample pairs a reply with a possible next step and can link to another agent by ID. Write the router description in the customer's words so the model can tell similar agents apart. Keep the total under 254. One choice holds 255 options.
+- **Edit an agent.** Use its row in `src/agents/domains/`. Write `description` in the customer's words so the model can tell similar agents apart. Write `cardDescription` for the person browsing the gallery. Each walkthrough reply has its own next step and can link to another service by ID. The gallery card and the detail page use the same local photo. The registry allows up to 254 choices, including `none_of_these`. [Agent authoring guide](AGENTS.md#update-an-agent)
 - **Write your own test set.** `eval/queries.jsonl` is one JSON object per line. Have the queries written from the agent names alone, without sight of the descriptions. If the same pass writes both, the accuracy number is circular.
 - **Measure before you tune.** Run `npm run eval`, read the confused pairs it prints, and fix descriptions that are vague. Do not edit queries to raise the number.
 
