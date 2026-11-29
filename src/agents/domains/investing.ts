@@ -8,6 +8,10 @@ export const investing = defineDomain("investing", [
     "Have you invested before?",
     "Opens a brokerage account.",
     "Set up a brokerage account to buy and sell stocks or funds.",
+    [
+      ["No. This would be my first investing account.", "The agent would explain what a brokerage account holds and guide you through the information needed to open one."],
+      ["Yes. I already hold shares at another broker.", "You could open a brokerage account and then check how to transfer the shares you already own.", "transfer_investments_in"],
+    ],
   ],
   [
     "open_retirement_account",
@@ -16,6 +20,10 @@ export const investing = defineDomain("investing", [
     "Traditional or Roth?",
     "Opens the retirement account.",
     "Choose a traditional or Roth IRA for your retirement savings.",
+    [
+      ["A traditional IRA.", "The agent would start the traditional IRA application and explain where to check the contribution rules for that account."],
+      ["A Roth IRA, if I'm eligible.", "You could review the eligibility questions for a Roth IRA before deciding whether to open the account."],
+    ],
   ],
   [
     "portfolio_summary",
@@ -24,6 +32,10 @@ export const investing = defineDomain("investing", [
     "Which investing account?",
     "Shows value, gains, and holdings.",
     "Review your holdings, their value, and your gains or losses.",
+    [
+      ["My brokerage account. Which holdings changed in value?", "The agent would show each holding's value and its gain or loss so you could see what contributed to the total."],
+      ["My IRA. I'd like the overall picture.", "You could review the total value of your retirement account and see how it is divided among your investments."],
+    ],
   ],
   [
     "buy_investment",
@@ -32,6 +44,10 @@ export const investing = defineDomain("investing", [
     "What, and how much?",
     "Prepares the order for you to confirm.",
     "Choose a stock or fund and review the order before you buy.",
+    [
+      ["Two shares of AAPL.", "The agent would prepare an order for two Apple shares and show the symbol and quantity for you to confirm."],
+      ["$100 of a broad-market fund.", "You could choose the fund and review how the dollar amount would appear on the order before buying."],
+    ],
   ],
   [
     "sell_investment",
@@ -40,6 +56,10 @@ export const investing = defineDomain("investing", [
     "Which holding, and how much?",
     "Prepares the sale for you to confirm.",
     "Choose how much of a holding to sell and review the order.",
+    [
+      ["Half the shares in my index fund.", "The agent would check which fund you mean and show the number of shares that half your holding represents."],
+      ["All my AAPL shares.", "You could review an order for your full Apple holding and confirm whether you want to sell the entire position."],
+    ],
   ],
   [
     "recurring_investment",
@@ -48,6 +68,10 @@ export const investing = defineDomain("investing", [
     "How much per month, and into what?",
     "Sets up a recurring investment.",
     "Choose where to invest a fixed amount each month.",
+    [
+      ["$50 a month in a bond fund.", "The agent would ask which bond fund you want and show the monthly schedule for the $50 investment."],
+      ["$100 a month in the index fund I already hold.", "You could pick the fund from your holdings and review the first purchase date before setting up monthly purchases."],
+    ],
   ],
   [
     "investment_withdrawal",
@@ -56,6 +80,10 @@ export const investing = defineDomain("investing", [
     "How much?",
     "Moves settled cash to your account.",
     "Transfer settled cash from your brokerage to your bank account.",
+    [
+      ["$100 of the settled cash.", "The agent would check that $100 is available to withdraw and show which bank account would receive it."],
+      ["All the cash from yesterday's sale, once it's available.", "You could check whether the sale has settled and see the amount available before requesting the transfer."],
+    ],
   ],
   [
     "retirement_rollover",
@@ -64,6 +92,10 @@ export const investing = defineDomain("investing", [
     "Who holds the old plan?",
     "Starts the rollover paperwork.",
     "Start a rollover from a former employer's retirement plan.",
+    [
+      ["The provider named on my old 401(k) statement.", "The agent would use the provider's details to prepare the rollover paperwork for your former workplace plan."],
+      ["I'm not sure. My former employer changed providers.", "You could start with the old plan name and check how to identify its current provider before requesting a rollover."],
+    ],
   ],
   [
     "retirement_contribution",
@@ -72,6 +104,10 @@ export const investing = defineDomain("investing", [
     "How much, and for which tax year?",
     "Makes the contribution.",
     "Choose a tax year and amount for your retirement contribution.",
+    [
+      ["$500 for this tax year.", "The agent would check the amount against the contribution information on file and show the tax year for you to confirm."],
+      ["$200 for last year, if there's still time.", "You could check whether a prior-year contribution is still available before assigning the $200 to that tax year."],
+    ],
   ],
   [
     "retirement_withdrawal",
@@ -80,6 +116,10 @@ export const investing = defineDomain("investing", [
     "How much, and how old are you?",
     "Explains tax and penalties, then processes it.",
     "Check for taxes and penalties on a retirement withdrawal.",
+    [
+      ["I'm 50 and want to withdraw $1,000.", "The agent would explain the possible tax and early withdrawal costs for that request before you decide whether to proceed."],
+      ["I'm 76 and need to know this year's required amount.", "The agent would check whether a required distribution applies to the account and explain how to review the amount."],
+    ],
   ],
   [
     "robo_advisor_setup",
@@ -88,6 +128,10 @@ export const investing = defineDomain("investing", [
     "What is the money for, and by when?",
     "Builds a managed portfolio.",
     "Set up a managed portfolio around your goal and timeline.",
+    [
+      ["A home deposit in about three years.", "The agent would ask how much change in your savings you could accept before you need the deposit in three years."],
+      ["Retirement in about twenty years.", "You could review how your retirement date and comfort with risk would shape the investments in a managed account."],
+    ],
   ],
   [
     "financial_advisor_booking",
@@ -96,6 +140,10 @@ export const investing = defineDomain("investing", [
     "What would you like to discuss?",
     "Books a meeting with an advisor.",
     "Book time with an advisor to discuss your financial plans.",
+    [
+      ["Saving for retirement while paying for college.", "The agent would look for an advisor appointment and include both goals in the meeting request."],
+      ["Understanding the investments I inherited.", "You could book a discussion about the inherited holdings and ask what information to bring."],
+    ],
   ],
   [
     "risk_profile_update",
@@ -104,6 +152,10 @@ export const investing = defineDomain("investing", [
     "More cautious or more growth?",
     "Updates your risk profile and rebalances.",
     "Choose how much risk to take with your managed investments.",
+    [
+      ["More cautious. I'll need the money sooner.", "The agent would review your shorter timeline and show how a more cautious mix would change the holdings."],
+      ["More growth. I'm comfortable with wider swings.", "You could review the proposed changes and their risks before deciding whether to rebalance the portfolio."],
+    ],
   ],
   [
     "dividend_settings",
@@ -112,6 +164,10 @@ export const investing = defineDomain("investing", [
     "Reinvest or pay out?",
     "Updates the dividend setting.",
     "Decide whether to reinvest dividends or take them as cash.",
+    [
+      ["Reinvest the dividends from my funds.", "The agent would show which holdings are eligible to buy more shares automatically with their dividends."],
+      ["Cash, please. I'd like to leave it in the account.", "You could check where dividend payments would appear as cash and review the setting before changing it."],
+    ],
   ],
   [
     "investment_tax_forms",
@@ -120,6 +176,10 @@ export const investing = defineDomain("investing", [
     "Which tax year?",
     "Provides your investment tax documents.",
     "Find tax forms for your investment gains and dividends.",
+    [
+      ["Last year. I need the dividend form.", "The agent would look for the prior year's forms showing dividends and let you select the one for your investing account."],
+      ["2023. That's when I sold some shares.", "You could find the forms for 2023 and check which one lists the sales from that year."],
+    ],
   ],
   [
     "transfer_investments_in",
@@ -128,6 +188,10 @@ export const investing = defineDomain("investing", [
     "Which broker are they with now?",
     "Starts the account transfer.",
     "Transfer your stocks or funds here from another brokerage.",
+    [
+      ["An online broker. I only want to move one fund.", "The agent would ask which fund to transfer and check whether your new account can hold it."],
+      ["My advisor's brokerage. I'd like to move the whole account.", "You could review which holdings can move and what the current broker needs before the agent starts a full transfer."],
+    ],
   ],
   [
     "college_savings_plan",
@@ -136,6 +200,10 @@ export const investing = defineDomain("investing", [
     "Who is the plan for?",
     "Opens an education savings plan.",
     "Start a plan to help pay for a child's future education.",
+    [
+      ["My toddler. I'd like to add a little each month.", "The agent would ask for the child's details and show how regular contributions could be set up for the education plan."],
+      ["My niece, who is considering trade school.", "You could review which education costs the plan covers before naming your niece as the beneficiary."],
+    ],
   ],
   [
     "stock_quote_lookup",
@@ -144,6 +212,10 @@ export const investing = defineDomain("investing", [
     "Which symbol or company?",
     "Shows the latest quote.",
     "Find the latest stock or fund price by name or symbol.",
+    [
+      ["AAPL, please.", "The agent would look up Apple by symbol and show the share price and time of the latest available quote."],
+      ["VTI. I'd like to check the price before buying a share.", "You could review the fund's latest quote and then decide whether to prepare an order for one share.", "buy_investment"],
+    ],
   ],
   [
     "order_status_investing",
@@ -152,6 +224,10 @@ export const investing = defineDomain("investing", [
     "Which order?",
     "Shows the order status and fill price.",
     "Check whether your trade went through and at what price.",
+    [
+      ["The stock order I placed this morning with a price limit.", "The agent would check whether the order is still open and show the price for any shares that traded."],
+      ["Yesterday's sale of my fund shares.", "You could see whether the sale went through and check the sale price if the order was filled."],
+    ],
   ],
   [
     "beneficiary_update",
@@ -160,6 +236,10 @@ export const investing = defineDomain("investing", [
     "Which account?",
     "Records your beneficiaries.",
     "Select who will inherit the investments in your account.",
+    [
+      ["My IRA. I need to replace the person I named.", "The agent would show who is on file for the IRA and ask for the new beneficiary's details."],
+      ["My brokerage account. I'd like to name a second person.", "You could review the current beneficiary and check how to divide the account between the people you name."],
+    ],
   ],
   [
     "retirement_planning_estimate",
@@ -168,5 +248,9 @@ export const investing = defineDomain("investing", [
     "When do you hope to retire?",
     "Projects your retirement income.",
     "See what income your savings could provide when you retire.",
+    [
+      ["In ten years, if possible.", "The agent would use that timeline and your saving pattern to estimate the income your savings could provide."],
+      ["At 65, or a few years later if I keep working.", "You could compare income estimates for the two retirement dates and see the assumptions behind each projection."],
+    ],
   ],
 ]);

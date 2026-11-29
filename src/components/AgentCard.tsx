@@ -1,7 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { DOMAIN_META } from "@/agents/domainMeta";
-import type { Agent } from "@/agents/types";
+import type { AgentCardInfo } from "@/agents/types";
 import { AgentPhoto } from "./AgentPhoto";
 
 export function agentCardId(agentId: string): string {
@@ -9,7 +9,7 @@ export function agentCardId(agentId: string): string {
 }
 
 interface AgentCardProps {
-  agent: Agent;
+  agent: AgentCardInfo;
   matched: boolean;
   /** A copy shown outside its row. It carries no id, so the row's card stays the one that is scrolled to. */
   detached?: boolean;

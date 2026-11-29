@@ -8,6 +8,10 @@ export const fraud = defineDomain("fraud", [
     "Which charges are not yours?",
     "Blocks the card, refunds the charges, and issues a new one.",
     "Flag purchases you did not make and request a new card.",
+    [
+      ["Two online purchases from last night.", "The agent would flag both purchases for review and explain how to freeze the card.", "freeze_card"],
+      ["A shop purchase after I lost my card.", "The agent would include the purchase in a fraud claim and help you report the missing card.", "report_lost_card"],
+    ],
   ],
   [
     "account_takeover_report",
@@ -16,6 +20,10 @@ export const fraud = defineDomain("fraud", [
     "What changed that you did not do?",
     "Locks the account and restores your access.",
     "Recover access after someone else signs in to your account.",
+    [
+      ["Someone changed my sign-in email.", "The agent would help secure your login and check how to restore your original contact details."],
+      ["Money left after a login I didn't recognize.", "The agent would flag the unknown login and help you report the transfer.", "unauthorized_bank_transfer"],
+    ],
   ],
   [
     "scam_payment_report",
@@ -24,6 +32,10 @@ export const fraud = defineDomain("fraud", [
     "When did you send it, and how?",
     "Tries to recover the money and reports the scam.",
     "Report money you sent to a scammer and ask about recovery.",
+    [
+      ["I sent a wire this morning.", "The agent would check whether the receiving bank could still return the wire.", "recall_payment"],
+      ["I paid a fake shop by card yesterday.", "The agent would help you report the shop and review what you could include in a purchase claim.", "fake_merchant_report"],
+    ],
   ],
   [
     "suspicious_message_report",
@@ -32,6 +44,10 @@ export const fraud = defineDomain("fraud", [
     "What did the message say?",
     "Checks whether it was us and reports it.",
     "Check whether a message or call came from the bank.",
+    [
+      ["A text sent me a link to unlock my card.", "The agent would check whether the bank sent the text. You could check your card in the bank app."],
+      ["A caller asked for a sign-in code, and I shared it.", "The agent would help secure your login and review any devices that gained access.", "trusted_device_review"],
+    ],
   ],
   [
     "fraud_alert_response",
@@ -40,6 +56,10 @@ export const fraud = defineDomain("fraud", [
     "Was the transaction yours?",
     "Clears or blocks the transaction.",
     "Confirm whether the transaction in a fraud alert was yours.",
+    [
+      ["Yes, I made that purchase.", "The agent would mark the purchase as yours and check whether you would need to try it again."],
+      ["No, I don't recognize that charge.", "The agent would help block the charge and start a fraud report for the card.", "card_fraud_report"],
+    ],
   ],
   [
     "identity_theft_report",
@@ -48,6 +68,10 @@ export const fraud = defineDomain("fraud", [
     "What did you find in your name?",
     "Opens an identity theft case.",
     "Report an account or loan someone opened in your name.",
+    [
+      ["A credit card I never applied for.", "The agent would open a case for the card and explain how a credit freeze could limit further applications.", "credit_freeze_guidance"],
+      ["A loan appeared on my credit report.", "The agent would help you document the loan entry and flag the disputed application for investigation."],
+    ],
   ],
   [
     "fraud_claim_status",
@@ -56,6 +80,10 @@ export const fraud = defineDomain("fraud", [
     "Which claim?",
     "Shows the claim status.",
     "Track a fraud claim you already filed, including any refund.",
+    [
+      ["The claim for two purchases at the same shop.", "The agent would show which purchases the claim covers and whether the reviewer needs more information."],
+      ["I'm waiting for a refund on my transfer claim.", "The agent would check for a refund decision and show where any credit would appear."],
+    ],
   ],
   [
     "check_fraud_report",
@@ -64,6 +92,10 @@ export const fraud = defineDomain("fraud", [
     "Which check?",
     "Investigates the check and protects the account.",
     "Report a fake, stolen or altered check for investigation.",
+    [
+      ["A check cleared for more than I wrote.", "The agent would compare the amount on the processed check with the amount you recorded."],
+      ["A check I mailed went missing.", "The agent would check whether it cleared. If it was still unpaid, you could review a stop request.", "stop_check_payment"],
+    ],
   ],
   [
     "elder_abuse_report",
@@ -72,6 +104,10 @@ export const fraud = defineDomain("fraud", [
     "What have you noticed?",
     "Raises a protection case with a specialist.",
     "Report suspected financial abuse of an older or vulnerable adult.",
+    [
+      ["My parent noticed repeated cash withdrawals.", "A specialist would help your parent document the withdrawals and discuss how to protect their account."],
+      ["Someone is pressuring my relative to send money.", "The agent would offer a private way for your relative to discuss the pressure with a specialist.", "coerced_payment_help"],
+    ],
   ],
   [
     "compromised_details_report",
@@ -80,6 +116,10 @@ export const fraud = defineDomain("fraud", [
     "Where were they exposed?",
     "Replaces the card and resets your credentials.",
     "Replace a card or reset a password exposed in a data leak.",
+    [
+      ["I used my card on a fake shopping site.", "The agent would help you protect the exposed card and check recent purchases for activity you don't recognize.", "freeze_card"],
+      ["I entered my bank password on a fake sign-in page.", "The agent would guide you through a password reset and a review of recent sign-ins.", "reset_password"],
+    ],
   ],
   [
     "lock_all_accounts",
@@ -88,6 +128,10 @@ export const fraud = defineDomain("fraud", [
     "Are you safe to talk?",
     "Freezes every card and account at once.",
     "Freeze all your accounts and cards together in an emergency.",
+    [
+      ["Yes, I can talk privately.", "The agent would check which cards and accounts the emergency lock would cover before you confirmed it."],
+      ["I can't safely speak out loud.", "You could continue in writing if it felt safe, or leave and return from a device you trust."],
+    ],
   ],
   [
     "transaction_monitoring_alerts",
@@ -96,6 +140,10 @@ export const fraud = defineDomain("fraud", [
     "Text, email, or app?",
     "Updates your fraud alerts.",
     "Choose how the bank alerts you to suspicious activity.",
+    [
+      ["Text me about suspicious activity.", "The agent would show where to select a verified mobile number for fraud alerts."],
+      ["I'd prefer alerts in the app.", "You could select app alerts and check that your phone allows notifications from the bank."],
+    ],
   ],
   [
     "trusted_device_review",
@@ -104,6 +152,10 @@ export const fraud = defineDomain("fraud", [
     "Do you see a device that is not yours?",
     "Signs out and removes devices.",
     "Check which devices have access and sign out unfamiliar ones.",
+    [
+      ["There's a computer I don't recognize.", "The agent would show how to end that session and report the unfamiliar sign-in.", "account_takeover_report"],
+      ["I recognize my old phone, but I sold it.", "You could remove the old phone from the list of devices trusted to access your account."],
+    ],
   ],
   [
     "coerced_payment_help",
@@ -112,6 +164,10 @@ export const fraud = defineDomain("fraud", [
     "Are you in immediate danger?",
     "Pauses the payment and gets you to a specialist.",
     "Pause a payment and get help if someone is pressuring you.",
+    [
+      ["Yes, the person is here with me.", "If it is safe, you could contact local emergency services before discussing the payment."],
+      ["No, they're pressuring me by text.", "The agent would discuss pausing the payment and offer a private conversation with a specialist."],
+    ],
   ],
   [
     "romance_investment_scam_check",
@@ -120,6 +176,10 @@ export const fraud = defineDomain("fraud", [
     "Who is asking, and how did you meet?",
     "Reviews the warning signs with you.",
     "Check for scam warning signs before you send money.",
+    [
+      ["Someone I met on a dating app needs emergency money.", "The agent would help you look for pressure to act quickly or keep the request secret."],
+      ["An investor in a group chat promised steady returns.", "The agent would review the promised returns and suggest ways to check who runs the investment."],
+    ],
   ],
   [
     "unauthorized_bank_transfer",
@@ -128,6 +188,10 @@ export const fraud = defineDomain("fraud", [
     "Which transfer?",
     "Blocks the account and investigates.",
     "Report a transfer or withdrawal you did not authorize.",
+    [
+      ["A transfer to a recipient I don't know.", "The agent would flag the outgoing transfer for investigation and review how to protect the account."],
+      ["Two transfers left after my login details changed.", "The agent would document both transfers and help you recover control of your login.", "account_takeover_report"],
+    ],
   ],
   [
     "sim_swap_report",
@@ -136,6 +200,10 @@ export const fraud = defineDomain("fraud", [
     "When did your phone lose service?",
     "Removes the number and secures your login.",
     "Secure your bank login if someone takes over your phone number.",
+    [
+      ["Service stopped a few minutes ago.", "The agent would help secure your sign-in and review options for verifying it without the affected number."],
+      ["Yesterday, just before an unfamiliar bank login.", "The agent would review that sign-in and help remove the phone number from account recovery.", "account_takeover_report"],
+    ],
   ],
   [
     "credit_freeze_guidance",
@@ -144,6 +212,10 @@ export const fraud = defineDomain("fraud", [
     "Has your identity been misused?",
     "Walks you through a credit freeze.",
     "Learn how to place a freeze on your credit report.",
+    [
+      ["Yes, I found a loan I never opened.", "The agent would explain how to freeze new credit and help you report the existing loan.", "identity_theft_report"],
+      ["No, I'd like to take precautions.", "You could review how to request a freeze from the credit bureaus and lift it for a future application."],
+    ],
   ],
   [
     "fake_merchant_report",
@@ -152,6 +224,10 @@ export const fraud = defineDomain("fraud", [
     "Which website?",
     "Reports the merchant and opens a claim.",
     "Report a fake online shop and open a claim for your purchase.",
+    [
+      ["A discount shop I found through a social media ad.", "The agent would show how to document the ad and match the purchase to the charge for a claim."],
+      ["A checkout page that copied a store I know.", "The agent would help report the copycat site and review how to protect any card details you used.", "compromised_details_report"],
+    ],
   ],
   [
     "money_mule_concern",
@@ -160,5 +236,9 @@ export const fraud = defineDomain("fraud", [
     "Who asked you?",
     "Explains the risk and reports it.",
     "Get help if someone asks to move money through your account.",
+    [
+      ["Someone offering me a job online.", "The agent would explain the risks of routing job payments through your account and how to report the offer."],
+      ["An acquaintance wants me to forward a deposit.", "The agent would help you report the unexpected deposit before you decide what to do with the money."],
+    ],
   ],
 ]);

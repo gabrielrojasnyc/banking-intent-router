@@ -8,6 +8,10 @@ export const support = defineDomain("support", [
     "Near where?",
     "Shows the closest locations.",
     "Look up branches and ATMs near an address.",
+    [
+      ["An ATM near Chicago Union Station.", "The agent would look up cash machines around the station so you could choose a place to withdraw cash."],
+      ["A branch near Boston Common.", "You could compare nearby branches and check the hours for the one you plan to visit.", "branch_hours"],
+    ],
   ],
   [
     "book_branch_appointment",
@@ -16,6 +20,10 @@ export const support = defineDomain("support", [
     "What is the visit for?",
     "Books an appointment.",
     "Choose a time to meet with someone at a branch.",
+    [
+      ["I'd like help opening a joint account.", "The agent would look for a meeting with account staff and explain what both applicants could bring."],
+      ["I need a document notarized.", "You could check which branch has a notary before choosing a time.", "notary_service"],
+    ],
   ],
   [
     "speak_to_human",
@@ -24,6 +32,10 @@ export const support = defineDomain("support", [
     "What is it about?",
     "Connects you to a member of staff.",
     "Reach a staff member who can help with your banking question.",
+    [
+      ["I'd like to discuss a fee on my statement.", "The agent would help you reach a staff member who could review why that fee appeared."],
+      ["I want to make a formal complaint.", "You could speak to the complaints team and describe the outcome you would like.", "file_complaint"],
+    ],
   ],
   [
     "branch_hours",
@@ -32,6 +44,10 @@ export const support = defineDomain("support", [
     "Which branch?",
     "Shows opening hours.",
     "Check when a branch or the bank's phone line is open.",
+    [
+      ["The downtown branch on Saturday.", "The agent would check the Saturday hours for that location before you make the trip."],
+      ["I meant the customer service phone line.", "You could see when a staff member would be available to take your call.", "speak_to_human"],
+    ],
   ],
   [
     "fees_and_charges_info",
@@ -40,6 +56,10 @@ export const support = defineDomain("support", [
     "Which fee are you asking about?",
     "Explains the fee schedule.",
     "Look up fees for your account or for using your card abroad.",
+    [
+      ["The monthly fee on my checking account.", "The agent would show the published fee for that account and any conditions for waiving it."],
+      ["Using my card to buy something abroad.", "You could check which foreign purchase fees would apply and where they appear on the fee schedule."],
+    ],
   ],
   [
     "app_technical_problem",
@@ -48,6 +68,10 @@ export const support = defineDomain("support", [
     "What happens when you try?",
     "Diagnoses the technical problem.",
     "Describe an app or website error and get help finding the cause.",
+    [
+      ["The app closes as soon as I open it.", "The agent would help narrow down the cause by checking the app version and when the problem started."],
+      ["Only the payments page shows an error.", "The agent would check for a payments outage before looking at what happens on that page.", "service_outage_status"],
+    ],
   ],
   [
     "notary_service",
@@ -56,6 +80,10 @@ export const support = defineDomain("support", [
     "What kind of document?",
     "Books a notary at a branch.",
     "Book a branch notary for a signature or a certified copy.",
+    [
+      ["An affidavit that needs my signature.", "The agent would check notary availability and explain when you would sign the document."],
+      ["A certified copy of a bank statement.", "You could check whether a branch can certify that copy and what original document to bring."],
+    ],
   ],
   [
     "safe_deposit_box",
@@ -64,6 +92,10 @@ export const support = defineDomain("support", [
     "Rent a new box, or visit yours?",
     "Arranges the box or the visit.",
     "Rent a safe deposit box or arrange a visit to yours.",
+    [
+      ["I'd like to rent a small box.", "The agent would check which branches offer that size and show the rental terms."],
+      ["I want to visit the box I already have.", "You could check access hours and arrange a visit to the branch that holds your box.", "book_branch_appointment"],
+    ],
   ],
   [
     "order_checkbook",
@@ -72,6 +104,10 @@ export const support = defineDomain("support", [
     "Which account?",
     "Orders checks to your address.",
     "Have a new book of checks sent to your mailing address.",
+    [
+      ["My personal checking account.", "The agent would show the check order for that account so you could review its mailing details."],
+      ["My business account, but our shop has moved.", "You could update the business mailing address before requesting delivery of the checks.", "business_details_update"],
+    ],
   ],
   [
     "stop_check_payment",
@@ -80,6 +116,10 @@ export const support = defineDomain("support", [
     "What is the check number and amount?",
     "Places a stop on the check.",
     "Stop payment on a paper check before anyone cashes it.",
+    [
+      ["Check 104 for $80. I mailed it yesterday.", "The agent would check whether the $80 check had cleared before preparing a stop request."],
+      ["It was $225, but I forget the check number.", "You could look up the number in your check register before filling out the stop request."],
+    ],
   ],
   [
     "cashiers_check_order",
@@ -88,6 +128,10 @@ export const support = defineDomain("support", [
     "Payable to whom, and for how much?",
     "Issues the check.",
     "Request a bank-issued check for a specific person or business.",
+    [
+      ["My landlord, $1,200 for a deposit.", "You could check the payee name against the lease and review the deposit amount before requesting the check."],
+      ["A car dealer. I don't have the final price yet.", "The agent would explain why you need the final amount and how to use the dealer's invoice to complete the request."],
+    ],
   ],
   [
     "accessibility_support",
@@ -96,6 +140,10 @@ export const support = defineDomain("support", [
     "What would help you most?",
     "Sets up your accessibility needs.",
     "Ask for large print, braille or a sign language interpreter.",
+    [
+      ["Large print for my statements.", "The agent would help you choose a large-print statement format and review how you would receive it."],
+      ["A sign language interpreter for a branch visit.", "You could request an interpreter when you choose a branch and appointment time.", "book_branch_appointment"],
+    ],
   ],
   [
     "language_support",
@@ -104,6 +152,10 @@ export const support = defineDomain("support", [
     "Which language?",
     "Connects an interpreter.",
     "Ask an interpreter to join your conversation with the bank.",
+    [
+      ["Spanish for this call.", "The agent would look for a Spanish interpreter to join the conversation."],
+      ["French, and I'd like my letters in French too.", "You could request a French interpreter and set a preference for future bank letters.", "language_preference"],
+    ],
   ],
   [
     "product_comparison",
@@ -112,6 +164,10 @@ export const support = defineDomain("support", [
     "What will you mainly use it for?",
     "Compares products side by side.",
     "Compare accounts or cards based on how you plan to use them.",
+    [
+      ["Everyday spending and cash withdrawals.", "You could compare account fees, card access and ATM charges for everyday banking.", "fees_and_charges_info"],
+      ["Saving money for a few years.", "The agent would compare interest rates and when you could withdraw the savings.", "interest_rate_lookup"],
+    ],
   ],
   [
     "feedback_submit",
@@ -120,6 +176,10 @@ export const support = defineDomain("support", [
     "What is your feedback?",
     "Sends your feedback to the right team.",
     "Send a suggestion or tell a bank team what went well.",
+    [
+      ["Please make transfers easier to find in the app.", "The agent would pass the suggestion to the app team with the name of the screen you found hard to use."],
+      ["The teller explained my first deposit clearly.", "You could send the branch a note about what the teller did well."],
+    ],
   ],
   [
     "service_outage_status",
@@ -128,6 +188,10 @@ export const support = defineDomain("support", [
     "What is not working?",
     "Shows current service status.",
     "Check for a bank outage affecting payments or the app.",
+    [
+      ["Several of us can't sign in to the app.", "The agent would check for a published sign-in outage and show any available updates."],
+      ["My card payment failed, but I can use the app.", "The agent would check the card payment service. If it was running, you could review the declined purchase.", "card_declined_help"],
+    ],
   ],
   [
     "power_of_attorney_setup",
@@ -136,6 +200,10 @@ export const support = defineDomain("support", [
     "Who will act for you?",
     "Registers the authority.",
     "Register a power of attorney so someone can bank for you.",
+    [
+      ["My adult child would act for me.", "The agent would explain how to register the document and record which banking tasks it covers."],
+      ["My sister and brother were both appointed.", "The agent would check whether the document lets them act separately or requires them to act together."],
+    ],
   ],
   [
     "student_banking_info",
@@ -144,6 +212,10 @@ export const support = defineDomain("support", [
     "Where do you study?",
     "Shows student accounts and perks.",
     "See which accounts and benefits are available to students.",
+    [
+      ["At a local community college.", "You could check enrollment requirements and compare the fees on available student accounts."],
+      ["At a university overseas for one semester.", "The agent would help you check student eligibility and the cost of using the account abroad.", "fees_and_charges_info"],
+    ],
   ],
   [
     "moving_abroad_guidance",
@@ -152,6 +224,10 @@ export const support = defineDomain("support", [
     "Where to, and when?",
     "Explains your options as a non-resident.",
     "Check your account options before you move to another country.",
+    [
+      ["To Spain next spring.", "You could check which accounts you could keep as a non-resident and when to update your address.", "update_address"],
+      ["To Canada next month, with my salary still paid here.", "The agent would review your options for receiving that salary after your residency changes."],
+    ],
   ],
   [
     "insurance_products_info",
@@ -160,6 +236,10 @@ export const support = defineDomain("support", [
     "Which kind of insurance?",
     "Shows cover options or starts a claim.",
     "Review travel, home or life insurance, or start a claim.",
+    [
+      ["Travel insurance for an upcoming trip.", "You could compare cover for the trip dates and check which events each option would include."],
+      ["Home insurance. I need to report a water leak.", "The agent would help you check the policy and explain how to document the damage for a claim."],
+    ],
   ],
   [
     "financial_education",
@@ -168,5 +248,9 @@ export const support = defineDomain("support", [
     "Which term?",
     "Explains it in plain language.",
     "Get a plain explanation of terms like APR or compound interest.",
+    [
+      ["Compound interest.", "If your savings earned compound interest, the next calculation would include earlier interest as well as your deposit."],
+      ["Overdraft.", "If a $30 payment went through with $20 in the account, the balance would fall to minus $10.", "overdraft_setup"],
+    ],
   ],
 ]);

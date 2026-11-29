@@ -8,6 +8,10 @@ export const lending = defineDomain("lending", [
     "How much, and over how long?",
     "Checks eligibility and starts an application.",
     "Check if you qualify and apply for a personal loan.",
+    [
+      ["$4,000 over two years for repairs.", "The agent would check eligibility for the repair loan and show the details to review before starting an application."],
+      ["$6,000, but I haven't picked a term.", "You could compare payment schedules for that amount before choosing a term for the application."],
+    ],
   ],
   [
     "mortgage_apply",
@@ -16,6 +20,10 @@ export const lending = defineDomain("lending", [
     "What is the price and your deposit?",
     "Starts a mortgage application.",
     "Start a mortgage application with the home price and down payment.",
+    [
+      ["The price is $300,000 and I plan to put $60,000 down.", "The agent would use the price and down payment to work out the requested loan amount and start the application."],
+      ["I have the asking price, but my down payment may change.", "You could start with the asking price and see where to add the deposit amount once you have it."],
+    ],
   ],
   [
     "mortgage_preapproval",
@@ -24,6 +32,10 @@ export const lending = defineDomain("lending", [
     "What is your income and deposit?",
     "Gives a pre-approval amount.",
     "Estimate how much you could borrow before you look for a home.",
+    [
+      ["One salary, with ten percent down.", "The agent would ask for your income figure and target home price to estimate how much you could borrow."],
+      ["Two incomes. We're still working out our deposit.", "You could review which income details to include in a joint request and what deposit estimate the agent needs."],
+    ],
   ],
   [
     "mortgage_refinance",
@@ -32,6 +44,10 @@ export const lending = defineDomain("lending", [
     "What is your current rate and balance?",
     "Compares refinance options.",
     "Compare refinancing options for the mortgage you have now.",
+    [
+      ["Both are on my statement. I'd like a shorter term.", "The agent would use those figures to compare your remaining payments with the payments on a shorter loan."],
+      ["I know the balance, but I need to find the rate.", "You could check where the rate appears on your mortgage statement before comparing refinancing options."],
+    ],
   ],
   [
     "auto_loan_apply",
@@ -40,6 +56,10 @@ export const lending = defineDomain("lending", [
     "New or used, and at what price?",
     "Quotes a car loan and starts the application.",
     "Get a loan quote for a new or used car before you apply.",
+    [
+      ["A used car listed for $12,000.", "The agent would ask how much you plan to put down before preparing a quote for the used car."],
+      ["A new car around $28,000, and I have a trade-in.", "You could include the trade-in value to see how much financing to request before starting an application."],
+    ],
   ],
   [
     "student_loan_apply",
@@ -48,6 +68,10 @@ export const lending = defineDomain("lending", [
     "Which school and course?",
     "Starts a student loan application.",
     "Apply for a loan to cover tuition and other school costs.",
+    [
+      ["Nursing at my local community college.", "The agent would ask which term you are applying for and how much of the nursing tuition you need to cover."],
+      ["An evening certificate course at a trade school.", "You could check whether the school and certificate course qualify before adding course fees to a loan request."],
+    ],
   ],
   [
     "home_equity_line",
@@ -56,6 +80,10 @@ export const lending = defineDomain("lending", [
     "What is the home worth and what do you owe?",
     "Estimates how much you can borrow.",
     "Estimate how much you could borrow against your home equity.",
+    [
+      ["I have a home value estimate and my mortgage statement.", "The agent would compare the estimated value with the balance you owe to work out an initial borrowing estimate."],
+      ["The house is paid off, but I don't know its value.", "The agent would explain how to estimate the home's value before checking how much you might be able to borrow."],
+    ],
   ],
   [
     "credit_card_apply",
@@ -64,6 +92,10 @@ export const lending = defineDomain("lending", [
     "Rewards, low rate, or building credit?",
     "Recommends a card and starts the application.",
     "Choose a card for rewards, a low rate, or building credit.",
+    [
+      ["Rewards for everyday purchases.", "You could compare the reward terms and fees on available cards before choosing one to apply for."],
+      ["Building credit. This would be my first card.", "The agent would show cards available to first-time applicants and explain what you would need to apply."],
+    ],
   ],
   [
     "credit_limit_increase",
@@ -72,6 +104,10 @@ export const lending = defineDomain("lending", [
     "What limit would you like?",
     "Reviews your account and decides instantly.",
     "Request a higher credit limit on a card you already have.",
+    [
+      ["A $3,000 limit for an upcoming purchase.", "The agent would review whether your existing card qualifies for the requested total limit."],
+      ["I'm not sure. What is my limit now?", "You could check your current credit limit first and use it to decide how much of an increase to request."],
+    ],
   ],
   [
     "loan_payment_make",
@@ -80,6 +116,10 @@ export const lending = defineDomain("lending", [
     "Which loan, and how much?",
     "Makes the payment from your account.",
     "Choose an amount to pay toward a loan, mortgage, or card.",
+    [
+      ["My mortgage, for the full amount due this month.", "The agent would show the payment due and ask which account should cover it before you confirm."],
+      ["An extra $100 on my car loan.", "You could check how much of the extra $100 would go toward the loan balance before authorizing the payment."],
+    ],
   ],
   [
     "loan_payoff_quote",
@@ -88,6 +128,10 @@ export const lending = defineDomain("lending", [
     "Which loan?",
     "Gives a payoff figure valid for ten days.",
     "Request a ten-day quote to pay off your loan in full.",
+    [
+      ["My car loan. I'm selling the car this week.", "The agent would prepare a payoff figure for the car loan and show when the ten-day quote expires."],
+      ["My personal loan. I may pay it off next month.", "You could review what the payoff figure covers and when to request a fresh quote closer to your payment date."],
+    ],
   ],
   [
     "loan_payment_date_change",
@@ -96,6 +140,10 @@ export const lending = defineDomain("lending", [
     "Which day works better?",
     "Moves your due date.",
     "Choose a new day of the month for a loan or card payment.",
+    [
+      ["The fifteenth, just after payday.", "The agent would check whether the fifteenth is available and show the first payment that would use the new date."],
+      ["The last day of each month.", "You could check which dates are available and how the payment schedule would handle shorter months."],
+    ],
   ],
   [
     "payment_hardship",
@@ -104,6 +152,10 @@ export const lending = defineDomain("lending", [
     "What has changed for you?",
     "Arranges a payment plan or pause.",
     "Ask about a payment plan or a pause if money is tight.",
+    [
+      ["My hours were cut, but I'm still working.", "The agent would ask what you can manage on your reduced income and review possible payment plans."],
+      ["I lost my job and can't make the next payment.", "You could ask about a temporary pause and review how it would affect later payments before agreeing to anything."],
+    ],
   ],
   [
     "loan_application_status",
@@ -112,6 +164,10 @@ export const lending = defineDomain("lending", [
     "Which application?",
     "Shows the status and anything still needed.",
     "Track your application and see what you still need to send.",
+    [
+      ["The home loan I applied for last week.", "The agent would look up the mortgage application, show its current stage and list anything still needed."],
+      ["My card application. I just sent more documents.", "You could check whether the documents appear on the application and whether the bank needs anything else."],
+    ],
   ],
   [
     "loan_balance_lookup",
@@ -120,6 +176,10 @@ export const lending = defineDomain("lending", [
     "Which loan?",
     "Shows the balance and remaining term.",
     "See how much you owe and how long you have left to pay.",
+    [
+      ["My car loan. How many payments are left?", "The agent would show the car loan balance and how much time remains on its payment schedule."],
+      ["My mortgage. I'm thinking about paying it off.", "You could see the outstanding balance and remaining term, then request a payoff quote for a specific date.", "loan_payoff_quote"],
+    ],
   ],
   [
     "balance_transfer",
@@ -128,6 +188,10 @@ export const lending = defineDomain("lending", [
     "How much, and from which card?",
     "Sets up the balance transfer.",
     "Move a credit card balance here from another bank.",
+    [
+      ["$800 from my store credit card.", "The agent would check the amount against your available transfer limit and show the terms for moving the store card debt."],
+      ["The full balance on my other bank's rewards card.", "You could confirm the balance and review any transfer fee before the agent prepares the request."],
+    ],
   ],
   [
     "debt_consolidation",
@@ -136,6 +200,10 @@ export const lending = defineDomain("lending", [
     "Which debts do you have?",
     "Builds a consolidation loan offer.",
     "See how to combine several debts into one monthly payment.",
+    [
+      ["Two cards with different payment dates.", "The agent would ask for both balances and compare the separate payments with a possible single loan payment."],
+      ["A personal loan and a store card.", "You could compare the cost of paying both debts as they stand with the total cost of a consolidation loan."],
+    ],
   ],
   [
     "credit_score_check",
@@ -144,6 +212,10 @@ export const lending = defineDomain("lending", [
     "Want tips to improve it?",
     "Shows your score and what moved it.",
     "See your credit score and the factors that affected it.",
+    [
+      ["Yes. I'd like to understand what affects it.", "The agent would explain the factors listed with your score and what changes can affect each one."],
+      ["No tips. I just want to see what changed.", "You could review the latest score and the reasons given for any change since the previous update."],
+    ],
   ],
   [
     "mortgage_escrow_query",
@@ -152,6 +224,10 @@ export const lending = defineDomain("lending", [
     "Which mortgage?",
     "Explains the escrow breakdown.",
     "See how taxes and insurance affect your mortgage payment.",
+    [
+      ["My home mortgage. My property taxes went up.", "The agent would show the tax portion of your escrow breakdown and how it contributes to your monthly payment."],
+      ["The mortgage on my rental property. The insurance changed.", "You could review the insurance amount in that property's escrow account and compare it with the prior breakdown."],
+    ],
   ],
   [
     "loan_rate_lookup",
@@ -160,6 +236,10 @@ export const lending = defineDomain("lending", [
     "Which kind of loan?",
     "Shows today's rates.",
     "Look up the current rate for a loan or mortgage.",
+    [
+      ["A loan for a used car.", "The agent would show the available used-car loan rates and which terms the figures cover."],
+      ["A fixed-rate mortgage.", "You could see the listed rates for fixed-rate mortgages and compare them across the available loan terms."],
+    ],
   ],
   [
     "buy_now_pay_later",
@@ -168,5 +248,9 @@ export const lending = defineDomain("lending", [
     "Which purchase?",
     "Converts the purchase to a payment plan.",
     "Split a purchase you already made into monthly payments.",
+    [
+      ["The laptop I bought this week.", "The agent would check whether the laptop purchase qualifies and show the installment schedule for you to review."],
+      ["The appliance purchase on last month's statement.", "You could check whether the older purchase is still eligible and review the total you would pay on a plan."],
+    ],
   ],
 ]);

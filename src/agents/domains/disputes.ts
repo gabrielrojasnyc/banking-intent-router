@@ -8,6 +8,10 @@ export const disputes = defineDomain("disputes", [
     "Which charge, and what went wrong?",
     "Opens a dispute and credits you while it is reviewed.",
     "Dispute a purchase when the seller cannot resolve the problem.",
+    [
+      ["The repair shop billed me for work it didn't do.", "The agent would ask which work you agreed to and how the shop responded, then use those details to open a dispute."],
+      ["It's a card charge for a purchase I never made.", "You could report the purchase as possible card fraud. The fraud agent would review the charge with you.", "card_fraud_report"],
+    ],
   ],
   [
     "duplicate_charge",
@@ -16,6 +20,10 @@ export const disputes = defineDomain("disputes", [
     "Which purchase was doubled?",
     "Reverses the duplicate charge.",
     "Report an extra charge for a purchase you made only once.",
+    [
+      ["Two $26 charges for one haircut. Both have posted.", "The agent would compare both charges with your receipt and request a reversal if one was a duplicate."],
+      ["The hotel bill posted, but a separate deposit is still pending.", "You could check the pending hotel hold and ask the hotel to release it after checkout.", "hotel_car_hold"],
+    ],
   ],
   [
     "item_not_received",
@@ -24,6 +32,10 @@ export const disputes = defineDomain("disputes", [
     "What did you order, and when?",
     "Claims the money back from the seller.",
     "Request a refund for an order that never arrived.",
+    [
+      ["I ordered a book three weeks ago. It never came.", "The agent would ask for the order confirmation and expected delivery date to support a refund claim."],
+      ["I ordered boots last week. A pair of sandals arrived.", "You could file a claim for receiving the wrong item and use a photo of the sandals to show what arrived.", "item_not_as_described"],
+    ],
   ],
   [
     "item_not_as_described",
@@ -32,6 +44,10 @@ export const disputes = defineDomain("disputes", [
     "What was wrong with it?",
     "Opens a claim for a refund.",
     "Report an item that arrived broken or differed from its listing.",
+    [
+      ["The blender arrived with a cracked glass jar.", "The agent would ask for a photo of the cracked jar and use it to help open a refund claim."],
+      ["The listing said wool, but the coat's label says polyester.", "You could provide the listing and a photo of the label so the agent could document the difference in your claim."],
+    ],
   ],
   [
     "refund_not_received",
@@ -40,6 +56,10 @@ export const disputes = defineDomain("disputes", [
     "Which shop, and when did they refund?",
     "Traces the refund and chases the seller.",
     "Trace a refund the seller says it sent but you never received.",
+    [
+      ["The shoe shop emailed a refund receipt last Friday.", "The agent would use the date and reference on the receipt to trace the missing refund."],
+      ["The concert promoter cancelled last week. They haven't offered a refund.", "You could start a claim for the cancelled concert using the notice from the promoter.", "cancelled_service_refund"],
+    ],
   ],
   [
     "subscription_still_charging",
@@ -48,6 +68,10 @@ export const disputes = defineDomain("disputes", [
     "Which subscription, and when did you cancel?",
     "Disputes the charges and blocks future ones.",
     "Dispute new charges after you cancel a subscription.",
+    [
+      ["My gym. I cancelled in April and was billed again in May.", "The agent would compare the May charge with your cancellation date, help dispute it, and block further gym charges."],
+      ["My magazine. I haven't cancelled, but I want its bank debits stopped.", "You could ask to block future direct debits from the magazine on your bank account.", "stop_direct_debit"],
+    ],
   ],
   [
     "wrong_amount_charged",
@@ -56,6 +80,10 @@ export const disputes = defineDomain("disputes", [
     "What should the amount have been?",
     "Disputes the difference.",
     "Dispute a charge that differs from the price on your receipt.",
+    [
+      ["The receipt says $30, but the charge is $50.", "The agent would compare the receipt and statement and help dispute the $20 difference."],
+      ["It should be $30. I see two separate $30 charges.", "You could report a possible duplicate and have the two charges checked against the single purchase.", "duplicate_charge"],
+    ],
   ],
   [
     "atm_cash_not_dispensed",
@@ -64,6 +92,10 @@ export const disputes = defineDomain("disputes", [
     "Which machine, and when?",
     "Investigates and returns the missing cash.",
     "Report an ATM withdrawal that gave you too little or no cash.",
+    [
+      ["The station ATM at noon today. No cash came out.", "The agent would compare the debit on your account with that ATM's record to investigate the missing withdrawal."],
+      ["The library ATM yesterday. I asked for $80 and got $40.", "The agent would record the $40 you received and check the machine's record for the missing $40."],
+    ],
   ],
   [
     "atm_deposit_missing",
@@ -72,6 +104,10 @@ export const disputes = defineDomain("disputes", [
     "Where and when did you deposit?",
     "Traces the deposit and credits it.",
     "Trace an ATM deposit that never reached your account.",
+    [
+      ["The Main Street ATM on Monday morning. I deposited cash.", "The agent would trace the cash deposit using the machine, time, and amount you remember."],
+      ["The branch ATM on Friday. I have the receipt for my check.", "The agent would use the deposit details on your receipt to trace the check at that ATM."],
+    ],
   ],
   [
     "dispute_status",
@@ -80,6 +116,10 @@ export const disputes = defineDomain("disputes", [
     "Which dispute?",
     "Shows the current stage and next step.",
     "Check the stage of your dispute and see what happens next.",
+    [
+      ["The dispute over my sofa delivery. I'm waiting on the seller.", "The agent would check the case stage and show whether a response from the seller is still due."],
+      ["The duplicate fare case. A message asks me for a receipt.", "The agent would check the request. You could attach the fare receipt to that open case.", "dispute_add_evidence"],
+    ],
   ],
   [
     "dispute_add_evidence",
@@ -88,6 +128,10 @@ export const disputes = defineDomain("disputes", [
     "Which dispute is this for?",
     "Attaches your documents to the case.",
     "Attach receipts, emails, or photos to an open dispute.",
+    [
+      ["My broken monitor claim. I took photos of the cracked screen.", "The agent would help you attach the photos to the monitor claim so the reviewer could see the damage."],
+      ["My gym dispute. I found the cancellation email.", "The agent would add that email to the gym case so the reviewer could compare its date with the charge."],
+    ],
   ],
   [
     "dispute_withdraw",
@@ -96,6 +140,10 @@ export const disputes = defineDomain("disputes", [
     "Which dispute?",
     "Closes the case and reverses any temporary credit.",
     "Close your dispute once the seller resolves the problem.",
+    [
+      ["The lamp dispute. I can see the shop's refund in my account.", "The agent would confirm which case to close and explain how closing it would affect any temporary credit."],
+      ["The hotel dispute. They promised a refund, but I don't see it.", "You could trace the promised hotel refund before deciding whether to close the dispute.", "refund_not_received"],
+    ],
   ],
   [
     "dispute_decision_appeal",
@@ -104,6 +152,10 @@ export const disputes = defineDomain("disputes", [
     "Which decision, and why is it wrong?",
     "Reopens the case for a second review.",
     "Ask for a second review and explain why you disagree.",
+    [
+      ["My delivery claim was denied. The photo shows a different door.", "The agent would include the delivery photo and your explanation of the address mismatch in a request for a second review."],
+      ["The shop won my billing dispute, but I found the original receipt.", "The agent would help you explain the mismatch and attach the original receipt for the second review.", "dispute_add_evidence"],
+    ],
   ],
   [
     "fee_refund_request",
@@ -112,6 +164,10 @@ export const disputes = defineDomain("disputes", [
     "Which fee?",
     "Reviews the fee and refunds it where allowed.",
     "Ask the bank to review an overdraft or late fee for a refund.",
+    [
+      ["Yesterday's overdraft fee. I had deposited cash that morning.", "The agent would compare the timing of the deposit and the fee to see whether the fee could be refunded."],
+      ["I mean the interest charge on my credit card statement.", "You could review how the statement interest was calculated and ask the agent to check for an error.", "interest_charge_query"],
+    ],
   ],
   [
     "interest_charge_query",
@@ -120,6 +176,10 @@ export const disputes = defineDomain("disputes", [
     "On which account and statement?",
     "Explains the calculation and corrects errors.",
     "Check how the bank calculated interest on your statement.",
+    [
+      ["My credit card's May statement. I paid midway through the month.", "The agent would use the payment date and statement balance to show how the May interest was calculated."],
+      ["My June statement calls it a late payment fee.", "You could ask for a fee review and explain why you think the late fee should be refunded.", "fee_refund_request"],
+    ],
   ],
   [
     "unrecognized_merchant_name",
@@ -128,6 +188,10 @@ export const disputes = defineDomain("disputes", [
     "Which charge?",
     "Looks up the real merchant behind the name.",
     "Identify the business behind an unfamiliar statement charge.",
+    [
+      ["There's a $14 charge from an unfamiliar name after dinner.", "The agent would look up the business behind the statement name so you could compare it with your dinner receipt."],
+      ["I checked the $90 shop charge. I never made that purchase.", "You could report the charge as possible fraud and have the fraud team review the transaction.", "card_fraud_report"],
+    ],
   ],
   [
     "hotel_car_hold",
@@ -136,6 +200,10 @@ export const disputes = defineDomain("disputes", [
     "Which hold, and from when?",
     "Chases the release of the hold.",
     "Follow up on a card hold after a hotel stay or car rental.",
+    [
+      ["A hotel deposit from Friday. I checked out Sunday.", "The agent would compare the pending hold with your checkout details and follow up with the hotel about its release."],
+      ["A car rental hold from Monday. I returned the car yesterday.", "The agent would use the car return details to ask the rental company about releasing its hold."],
+    ],
   ],
   [
     "free_trial_charge",
@@ -144,6 +212,10 @@ export const disputes = defineDomain("disputes", [
     "Which service?",
     "Disputes the charge and stops renewals.",
     "Dispute an unexpected trial charge and stop the next renewal.",
+    [
+      ["The language app. It billed me when the trial ended.", "The agent would ask when the trial ended, help dispute the unexpected charge, and stop further renewals."],
+      ["The music service. I cancelled before the trial ended.", "You could use the cancellation confirmation to dispute the later charge and block future ones.", "subscription_still_charging"],
+    ],
   ],
   [
     "cancelled_service_refund",
@@ -152,6 +224,10 @@ export const disputes = defineDomain("disputes", [
     "What was cancelled?",
     "Claims the refund from the company.",
     "Claim a refund when a company cancels your flight or event.",
+    [
+      ["The airline cancelled my flight yesterday.", "The agent would use the booking details and the airline's cancellation notice to request a refund from the airline."],
+      ["The theatre cancelled the play and says it already refunded me.", "You could use the theatre's refund date or receipt to trace the missing payment.", "refund_not_received"],
+    ],
   ],
   [
     "file_complaint",
@@ -160,5 +236,9 @@ export const disputes = defineDomain("disputes", [
     "What happened?",
     "Logs a formal complaint with a reference number.",
     "File a formal complaint and get a reference number to track it.",
+    [
+      ["I was charged a fee after two calls to correct the same error.", "The agent would record the fee and both calls in a formal complaint and give you a reference to track it."],
+      ["My dispute was denied, and the decision missed my receipt.", "You could ask for a second review and explain what the original decision missed about your receipt.", "dispute_decision_appeal"],
+    ],
   ],
 ]);

@@ -1,17 +1,11 @@
 import Link from "next/link";
-import { agentById } from "@/agents/registry";
-import { NONE_ID } from "@/agents/types";
+import type { AgentNameLookup } from "@/agents/types";
 import type { LiveRouteState } from "@/hooks/liveRouter";
 import type { RouteResponse } from "@/router/route";
 import type { RankedAgent } from "@/router/types";
 
 /** The first "did you mean" choice, so the search form can move focus to it. */
 export const FIRST_CANDIDATE_ID = "first-candidate";
-
-function agentName(agentId: string): string {
-  if (agentId === NONE_ID) return "No agent fits";
-  return agentById(agentId)?.name ?? agentId;
-}
 
 function percent(probability: number): string {
   return `${Math.round(probability * 100)}%`;
@@ -46,7 +40,7 @@ function Readout({ response }: { response: RouteResponse }) {
   );
 }
 
-function ProbabilityBars({ ranked }: { ranked: RankedAgent[] }) {
+function ProbabilityBars({ ranked, agentName }: { ranked: RankedAgent[]; agentName: AgentNameLookup }) {
   return (
     <ul className="mt-4 space-y-1.5">
       {ranked.map(({ agentId, probability }) => (
@@ -73,7 +67,7 @@ function ProbabilityBars({ ranked }: { ranked: RankedAgent[] }) {
   );
 }
 
-function Outcome({ response }: { response: RouteResponse }) {
+function Outcome({ response, agentName }: { response: RouteResponse; agentName: AgentNameLookup }) {
   const { outcome, decision } = response;
 
   if (outcome.kind === "routed") {
@@ -98,7 +92,7 @@ function Outcome({ response }: { response: RouteResponse }) {
             <Readout response={response} />
           </div>
         </div>
-        {runnersUp.length > 0 && <ProbabilityBars ranked={runnersUp} />}
+        {runnersUp.length > 0 && <ProbabilityBars ranked={runnersUp} agentName={agentName} />}
         {outcome.offerHuman && (
           <p className="mt-4 text-sm">
             This sounds like something a person should hear. <TalkToPerson />
@@ -166,7 +160,7 @@ function Outcome({ response }: { response: RouteResponse }) {
   );
 }
 
-export function DecisionPanel({ state }: { state: LiveRouteState }) {
+export function DecisionPanel({ state, agentName }: { state: LiveRouteState; agentName: AgentNameLookup }) {
   const { response, pending, failed } = state;
   const isResting = !response && !pending && !failed;
 
@@ -185,7 +179,7 @@ export function DecisionPanel({ state }: { state: LiveRouteState }) {
               typing.
             </p>
           )}
-          {response && <Outcome response={response} />}
+          {response && <Outcome response={response} agentName={agentName} />}
           {!response && !failed && (
             <p className="text-sm text-ink-soft">Finding the right agent</p>
           )}

@@ -2,8 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
-import { AGENTS, agentById } from "@/agents/registry";
-import { DOMAINS } from "@/agents/types";
+import { NONE_ID, type AgentCardInfo, type Domain } from "@/agents/types";
 import { createCompareRunner, type CompareState } from "@/hooks/compareRunner";
 import { RESTING_STATE } from "@/hooks/liveRouter";
 import { useLiveRoute } from "@/hooks/useLiveRoute";
@@ -19,11 +18,6 @@ import { centreCardInRow } from "./rowScroll";
 import { SearchBar } from "./SearchBar";
 
 const HUMAN_AGENT_PATH = "/agents/speak_to_human";
-
-const AGENTS_BY_DOMAIN = DOMAINS.map((domain) => ({
-  domain,
-  agents: AGENTS.filter((agent) => agent.domain === domain),
-}));
 
 async function requestComparison(query: string): Promise<CompareResponse> {
   const response = await fetch("/api/compare", {
@@ -54,8 +48,19 @@ function submitLabelFor(
   }
 }
 
-export function RouterHome() {
+export function RouterHome({ groups }: { groups: { domain: Domain; agents: AgentCardInfo[] }[] }) {
   const router = useRouter();
+  const cardsById = useMemo(
+    () => new Map(groups.flatMap(group => group.agents).map(agent => [agent.id, agent])),
+    [groups],
+  );
+
+  function agentName(id: string | null): string {
+    if (id === null) return "No pick";
+    if (id === NONE_ID) return "No agent fits";
+    return cardsById.get(id)?.name ?? id;
+  }
+
   const [query, setQuery] = useState("");
   const [compareOn, setCompareOn] = useState(false);
   const [compare, setCompare] = useState<CompareState<CompareResponse>>({
@@ -78,7 +83,7 @@ export function RouterHome() {
   const outcome = currentResponse?.outcome;
   const matchedAgentId = outcome?.kind === "routed" ? outcome.agentId : null;
 
-  const matchedAgent = matchedAgentId ? agentById(matchedAgentId) : undefined;
+  const matchedAgent = matchedAgentId ? cardsById.get(matchedAgentId) : undefined;
 
   useEffect(() => {
     if (!matchedAgentId) return;
@@ -124,7 +129,7 @@ export function RouterHome() {
           by describing it.
         </h1>
         <p className="mx-auto mt-6 max-w-md text-base/7 text-ink-soft">
-          Say what you need in your own words. One of {AGENTS.length} agents
+          Say what you need in your own words. One of {cardsById.size} agents
           picks it up while you type.
         </p>
 
@@ -149,11 +154,10 @@ export function RouterHome() {
             Race it against a general model picking from the same agents
           </label>
 
-          <DecisionPanel state={shownState} />
-
+          <DecisionPanel state={shownState} agentName={agentName} />
 
           {/* The comparison sits directly under the answer, above the card, so the two results read together. */}
-          <ComparePanel state={compare} />
+          <ComparePanel state={compare} agentName={agentName} />
 
           {matchedAgent && (
             <div className="mt-5 flex justify-center text-left">
@@ -164,7 +168,7 @@ export function RouterHome() {
       </section>
 
       <div ref={observeCardEntrances} className="mt-10 space-y-12">
-        {AGENTS_BY_DOMAIN.map(({ domain, agents }) => (
+        {groups.map(({ domain, agents }) => (
           <AgentRow
             key={domain}
             domain={domain}

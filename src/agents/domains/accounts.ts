@@ -8,6 +8,10 @@ export const accounts = defineDomain("accounts", [
     "Which account?",
     "Shows the current and available balance.",
     "See your current balance and how much is available to use.",
+    [
+      ["My checking account. I have a purchase pending.", "The agent would show your current and available balances so you could see how much is available while that purchase is pending."],
+      ["My savings account. I want to move some money.", "The agent would show how much is available in savings. You could then choose an amount to move between your accounts.", "transfer_between_own_accounts"],
+    ],
   ],
   [
     "transaction_history",
@@ -16,6 +20,10 @@ export const accounts = defineDomain("accounts", [
     "What are you looking for?",
     "Searches your transactions.",
     "Find a purchase or payment in your account history.",
+    [
+      ["A grocery charge from last Friday.", "The agent would search purchases from that day and show the merchant and amount for each match."],
+      ["The last time I paid my rent.", "You could give the agent the payee's name to find your latest rent payment and check the date it left your account."],
+    ],
   ],
   [
     "download_statement",
@@ -24,6 +32,10 @@ export const accounts = defineDomain("accounts", [
     "Which account and period?",
     "Generates the statement.",
     "Choose an account and date range for your PDF statement.",
+    [
+      ["My checking account for last month.", "The agent would find the most recent full month and prepare its checking statement as a PDF."],
+      ["My savings account from January through March.", "The agent would confirm the year and prepare a PDF of your savings activity for those three months."],
+    ],
   ],
   [
     "open_checking_account",
@@ -32,6 +44,10 @@ export const accounts = defineDomain("accounts", [
     "For you alone, or joint?",
     "Opens the account and issues a card.",
     "Choose a joint or individual account for spending and bills.",
+    [
+      ["Just me. I'll use it for my paycheck.", "The agent would start an individual checking application. Once the account was open, you could get a direct deposit form for payroll.", "direct_deposit_setup"],
+      ["Joint, for our household bills.", "The agent would ask who will share the account and gather details from both applicants before opening it."],
+    ],
   ],
   [
     "open_savings_account",
@@ -40,6 +56,10 @@ export const accounts = defineDomain("accounts", [
     "Easy access or fixed term?",
     "Opens the savings account.",
     "Choose easy access or a fixed term for your savings.",
+    [
+      ["Easy access. I might need the money soon.", "The agent would show when you could withdraw money and ask which easy-access account you want to open."],
+      ["A fixed term. I can leave it for a year.", "You could review the terms for a one-year deposit, including what would happen if you needed the money sooner.", "certificate_of_deposit_open"],
+    ],
   ],
   [
     "close_account",
@@ -48,6 +68,10 @@ export const accounts = defineDomain("accounts", [
     "Where should the remaining balance go?",
     "Moves the balance and closes the account.",
     "Choose where to send the money left in an account you close.",
+    [
+      ["Into my other account here.", "The agent would ask you to choose the account that should receive the balance and confirm which account should close."],
+      ["To my account at another bank.", "You could review the destination for the final transfer before asking the agent to close the account."],
+    ],
   ],
   [
     "add_joint_owner",
@@ -56,6 +80,10 @@ export const accounts = defineDomain("accounts", [
     "Who are you adding?",
     "Starts joint ownership with their consent.",
     "Invite someone to share ownership of your account.",
+    [
+      ["I'd like to add my partner.", "The agent would invite your partner to confirm their details and agree to share ownership of the account."],
+      ["My sister. I only need help paying bills.", "The agent would explain what a joint owner can do. You could also ask how to give your sister authority to help with banking.", "power_of_attorney_setup"],
+    ],
   ],
   [
     "remove_joint_owner",
@@ -64,6 +92,10 @@ export const accounts = defineDomain("accounts", [
     "Who is being removed?",
     "Removes the owner once both agree.",
     "Remove a joint owner with the consent of both account holders.",
+    [
+      ["I'd like to come off the account myself.", "The agent would ask you and the person staying on the account to confirm the change."],
+      ["My former partner. We haven't discussed it yet.", "The agent would explain how to get your former partner's agreement before changing ownership."],
+    ],
   ],
   [
     "account_details_lookup",
@@ -72,6 +104,10 @@ export const accounts = defineDomain("accounts", [
     "Which account?",
     "Shows the details for receiving money.",
     "Find the account details someone needs to send you money.",
+    [
+      ["My checking account, for payroll.", "The agent would show the account and routing numbers your employer needs for direct deposit."],
+      ["My savings account, for a transfer from abroad.", "The agent would show which details to give the sender for an international transfer into your savings account."],
+    ],
   ],
   [
     "overdraft_setup",
@@ -80,6 +116,10 @@ export const accounts = defineDomain("accounts", [
     "What overdraft limit do you want?",
     "Applies or adjusts the overdraft.",
     "Set up an overdraft, change its limit, or turn it off.",
+    [
+      ["Could I set the limit at $200?", "The agent would review your request for a $200 overdraft and show the terms if that limit is available."],
+      ["Zero. I'd like to turn it off.", "The agent would check whether you owe anything on the overdraft and explain how to turn it off."],
+    ],
   ],
   [
     "savings_goal_create",
@@ -88,6 +128,10 @@ export const accounts = defineDomain("accounts", [
     "What for, and how much?",
     "Creates a goal with automatic saving.",
     "Pick a savings target and set aside money automatically.",
+    [
+      ["$600 for new tires.", "The agent would ask when you need the tires and help you choose a regular deposit toward the $600 goal."],
+      ["$2,000 for a rental deposit, saving each payday.", "You could set a target for the deposit and choose how much to set aside each time you get paid."],
+    ],
   ],
   [
     "round_up_savings",
@@ -96,6 +140,10 @@ export const accounts = defineDomain("accounts", [
     "Round up to the nearest what?",
     "Switches round-ups on.",
     "Round up each purchase and put the change into savings.",
+    [
+      ["The nearest dollar.", "A $3.60 purchase would add 40 cents to savings. You could check which account would receive the change."],
+      ["The nearest five dollars.", "The agent would show how a $7 purchase would set aside $3 so you could review the larger round-up before turning it on."],
+    ],
   ],
   [
     "interest_rate_lookup",
@@ -104,6 +152,10 @@ export const accounts = defineDomain("accounts", [
     "Which savings account?",
     "Shows your rate and better options.",
     "Check the rate your savings earn and compare other options.",
+    [
+      ["My easy-access savings account.", "The agent would show what your account currently earns and the rates for other accounts that allow withdrawals."],
+      ["My fixed-term savings. The term ends soon.", "You could check the rate on your current deposit and compare your options for when its term ends."],
+    ],
   ],
   [
     "certificate_of_deposit_open",
@@ -112,6 +164,10 @@ export const accounts = defineDomain("accounts", [
     "How much, and for how long?",
     "Opens the fixed-term deposit.",
     "Choose an amount and a term for a certificate of deposit.",
+    [
+      ["$1,000 for six months.", "The agent would show the terms for a six-month deposit and when the $1,000 would become available again."],
+      ["$2,500 for a year, if I can get it out early.", "You could review the early withdrawal terms before deciding whether to commit the money for a full year."],
+    ],
   ],
   [
     "proof_of_funds_letter",
@@ -120,6 +176,10 @@ export const accounts = defineDomain("accounts", [
     "Who is the letter for?",
     "Issues a signed balance letter.",
     "Request a signed letter that confirms your account balance.",
+    [
+      ["A landlord reviewing my rental application.", "The agent would confirm which balance to include and prepare a signed letter addressed to the landlord."],
+      ["A consulate for my visa application.", "You could check the account and the date the consulate needs before the agent prepares a signed balance letter."],
+    ],
   ],
   [
     "tax_documents",
@@ -128,6 +188,10 @@ export const accounts = defineDomain("accounts", [
     "Which tax year?",
     "Provides your tax documents.",
     "Get the tax form for interest you earned on your account.",
+    [
+      ["The most recent tax year.", "The agent would find the latest available annual form showing the interest you earned on your bank account."],
+      ["Two years ago. I downloaded the wrong year.", "You could select the earlier year and check the date on the interest form before downloading it."],
+    ],
   ],
   [
     "account_frozen_help",
@@ -136,6 +200,10 @@ export const accounts = defineDomain("accounts", [
     "What message do you see?",
     "Explains the restriction and what lifts it.",
     "Find out why your account is locked and how to regain access.",
+    [
+      ["It says I need to verify my identity.", "The agent would check which identity information is missing and explain how to submit it for review."],
+      ["The message just says my account is under review.", "The agent would check what it can share about the restriction and whether the bank is waiting for anything from you."],
+    ],
   ],
   [
     "rename_account",
@@ -144,6 +212,10 @@ export const accounts = defineDomain("accounts", [
     "What name?",
     "Updates the nickname.",
     "Give each account a nickname you can recognize at a glance.",
+    [
+      ["Rent and bills.", "The agent would preview Rent and bills next to the account you select so you could check the change."],
+      ["Trip savings, for the account I use for travel.", "You could select your travel savings account and preview the name that would appear in your account list."],
+    ],
   ],
   [
     "open_child_account",
@@ -152,6 +224,10 @@ export const accounts = defineDomain("accounts", [
     "How old is your child?",
     "Opens a youth account linked to yours.",
     "Set up an account for your child and link it to yours.",
+    [
+      ["My child is nine.", "The agent would show the accounts available for a nine-year-old and explain how a parent could set one up."],
+      ["My daughter is sixteen and wants her first account.", "You could review the accounts available to a teenager and how the new account would link to yours."],
+    ],
   ],
   [
     "spending_insights",
@@ -160,6 +236,10 @@ export const accounts = defineDomain("accounts", [
     "Which month?",
     "Breaks down spending by category.",
     "See how much you spent in each category for a month you choose.",
+    [
+      ["Last month. I'd like to see what I spent eating out.", "The agent would show last month's total for restaurants alongside your other spending categories."],
+      ["This month so far. Groceries seem high.", "You could check the grocery total for the month, then look up the purchases that make up that amount.", "transaction_history"],
+    ],
   ],
   [
     "budget_create",
@@ -168,6 +248,10 @@ export const accounts = defineDomain("accounts", [
     "Which category, and what amount?",
     "Creates the budget with alerts.",
     "Set a monthly budget for a category and get spending alerts.",
+    [
+      ["$300 a month for groceries.", "The agent would set up a grocery budget and show when you would get an alert as spending nears $300."],
+      ["$60 for subscriptions. Tell me when I'm halfway there.", "The agent would check whether it can send an alert at $30 and show how subscriptions would count toward the monthly total."],
+    ],
   ],
   [
     "switch_bank_to_us",
@@ -176,6 +260,10 @@ export const accounts = defineDomain("accounts", [
     "Which bank are you leaving?",
     "Runs the switch for you.",
     "Move your salary and regular payments from your old bank.",
+    [
+      ["My local credit union. My pay goes there.", "The agent would ask which account receives your pay and walk you through moving your direct deposit."],
+      ["The online bank I use for household bills.", "You could review the regular payments coming from that account and check which ones would move in the switch."],
+    ],
   ],
   [
     "deceased_account_holder",
@@ -184,5 +272,9 @@ export const accounts = defineDomain("accounts", [
     "What was your relationship to them?",
     "Connects you to the bereavement team.",
     "Get help with the accounts of someone who has died.",
+    [
+      ["She was my mother. I'm helping my family.", "The bereavement team would explain how to notify the bank of your mother's death and what information the family might need."],
+      ["I'm the executor of a friend's estate.", "The team would explain how to document your role and what it needs before discussing the estate's accounts."],
+    ],
   ],
 ]);

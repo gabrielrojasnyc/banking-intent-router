@@ -8,6 +8,10 @@ export const payments = defineDomain("payments", [
     "Who to, and how much?",
     "Sends the payment from your chosen account.",
     "Send money to someone at a bank in your country.",
+    [
+      ["$32 to my sister for lunch. She banks here in town.", "The agent would confirm which account to use and help you send your sister the $32."],
+      ["$200 to my cousin at a bank in Japan.", "You could use an international wire and see the exchange rate and fee before sending the money.", "international_wire"],
+    ],
   ],
   [
     "transfer_between_own_accounts",
@@ -16,6 +20,10 @@ export const payments = defineDomain("payments", [
     "From which account to which?",
     "Moves the money instantly.",
     "Transfer money between two accounts in your name.",
+    [
+      ["From checking to my holiday savings account.", "The agent would ask how much you want to set aside and show the two accounts before the transfer."],
+      ["From savings to checking to cover tomorrow's bill.", "The agent would ask how much the bill needs and help you move that amount into checking."],
+    ],
   ],
   [
     "international_wire",
@@ -24,6 +32,10 @@ export const payments = defineDomain("payments", [
     "Which country and currency?",
     "Quotes the rate and fee, then sends the wire.",
     "Check the exchange rate and fee before sending money abroad.",
+    [
+      ["France. The recipient needs euros.", "The agent would ask how many euros the recipient needs and quote the exchange rate and wire fee."],
+      ["Canada. I have 500 US dollars to send in Canadian dollars.", "The agent would quote the fee and show how many Canadian dollars your US dollars could buy."],
+    ],
   ],
   [
     "domestic_wire",
@@ -32,6 +44,10 @@ export const payments = defineDomain("payments", [
     "Who is receiving it, and how much?",
     "Sends a same-day wire after extra verification.",
     "Send a same-day wire for a large payment within the country.",
+    [
+      ["$12,000 to the title company for my home purchase.", "The agent would confirm the company's wire details and run the extra verification for the $12,000 transfer."],
+      ["$4,000 to a supplier at a bank in Germany.", "You could ask for an international wire quote for the supplier's currency.", "international_wire"],
+    ],
   ],
   [
     "pay_bill",
@@ -40,6 +56,10 @@ export const payments = defineDomain("payments", [
     "Which company, and how much?",
     "Pays the biller and gives a confirmation number.",
     "Make a one-time bill payment and get a confirmation number.",
+    [
+      ["$72 to my electricity company for this month's bill.", "The agent would confirm the biller and amount. You could keep the confirmation number for your records."],
+      ["$45 to the internet company. I want it paid every month.", "You could set up a monthly $45 payment and choose the date of the first one.", "schedule_recurring_payment"],
+    ],
   ],
   [
     "schedule_recurring_payment",
@@ -48,6 +68,10 @@ export const payments = defineDomain("payments", [
     "Who, how much, and how often?",
     "Creates the repeating payment.",
     "Choose who to pay and how often the payment should repeat.",
+    [
+      ["$900 to my landlord on the first of each month.", "The agent would confirm the first payment date and set up a monthly $900 rent payment."],
+      ["$40 to my tutor every Friday.", "The agent would ask which Friday to start and set up a weekly payment to the tutor."],
+    ],
   ],
   [
     "cancel_scheduled_payment",
@@ -56,6 +80,10 @@ export const payments = defineDomain("payments", [
     "Which upcoming payment?",
     "Cancels it before it is sent.",
     "Cancel a payment you scheduled before the money goes out.",
+    [
+      ["The $120 utility payment due next Tuesday.", "The agent would check that it is still scheduled and could cancel it before the money goes out."],
+      ["Yesterday's rent payment. It already went to my old landlord.", "You could request a recall. The receiving bank would be asked to return the rent payment.", "recall_payment"],
+    ],
   ],
   [
     "stop_direct_debit",
@@ -64,6 +92,10 @@ export const payments = defineDomain("payments", [
     "Which company?",
     "Blocks future debits from that company.",
     "Block a company from taking future payments from your account.",
+    [
+      ["The insurer that collects my old policy premium.", "The agent would match the insurer to your account activity and block its future debits."],
+      ["My gym. It charged me again after I cancelled.", "You could dispute the charge made after cancellation and ask to block further gym payments.", "subscription_still_charging"],
+    ],
   ],
   [
     "add_payee",
@@ -72,6 +104,10 @@ export const payments = defineDomain("payments", [
     "What are their account details?",
     "Saves and verifies the payee.",
     "Save and verify account details for someone you plan to pay.",
+    [
+      ["My landlord gave me their bank details on the lease.", "You could use the lease to enter your landlord's bank details. The agent would check the details and save the payee."],
+      ["My plumber is already saved, but their bank details changed.", "You could select the saved plumber and update their bank details.", "manage_payees"],
+    ],
   ],
   [
     "manage_payees",
@@ -80,6 +116,10 @@ export const payments = defineDomain("payments", [
     "Which saved payee?",
     "Updates or removes the payee.",
     "Update a saved recipient's details or remove them from your list.",
+    [
+      ["My gardener. They gave me new bank details.", "The agent would find the saved gardener and help you update the details for future payments."],
+      ["My old landlord. Please remove them.", "The agent would confirm which landlord you mean and remove that entry from your saved payees."],
+    ],
   ],
   [
     "request_money",
@@ -88,6 +128,10 @@ export const payments = defineDomain("payments", [
     "Who from, and how much?",
     "Sends them a payment request.",
     "Send a payment request to someone who owes you money.",
+    [
+      ["$18 from Sam for the taxi we shared.", "The agent would address an $18 payment request to Sam so you could check it before sending."],
+      ["My three housemates, $12 each for groceries.", "You could select the grocery purchase and split it among your housemates to request each share.", "split_bill"],
+    ],
   ],
   [
     "split_bill",
@@ -96,6 +140,10 @@ export const payments = defineDomain("payments", [
     "Which purchase, and with whom?",
     "Divides the cost and requests each share.",
     "Split a shared cost and ask each person to pay their share.",
+    [
+      ["Our $80 dinner, equally between me and three friends.", "The agent would work out $20 per person and prepare a $20 request for each friend."],
+      ["The groceries. My roommate owes me a fixed $27.", "You could send your roommate a request for the agreed $27.", "request_money"],
+    ],
   ],
   [
     "payment_status",
@@ -104,6 +152,10 @@ export const payments = defineDomain("payments", [
     "Which payment?",
     "Traces the payment and shows where it is.",
     "Track a payment you sent and see whether it has arrived.",
+    [
+      ["Yesterday's rent transfer. My landlord is still waiting.", "The agent would trace that transfer and show the latest status for the payment to your landlord."],
+      ["This morning's $65 payment. I think I chose the wrong person.", "The agent would check where the $65 went. If it reached the wrong recipient, you could ask for a recall.", "recall_payment"],
+    ],
   ],
   [
     "recall_payment",
@@ -112,6 +164,10 @@ export const payments = defineDomain("payments", [
     "Which payment was the mistake?",
     "Asks the receiving bank to return the money.",
     "Ask the receiving bank to return a payment you sent by mistake.",
+    [
+      ["I sent $80 to the wrong saved payee yesterday.", "The agent would identify the $80 transfer and ask the receiving bank to return it."],
+      ["The $300 payment for Friday. It hasn't gone out.", "You could cancel the scheduled payment while it is still waiting to be sent.", "cancel_scheduled_payment"],
+    ],
   ],
   [
     "raise_transfer_limit",
@@ -120,6 +176,10 @@ export const payments = defineDomain("payments", [
     "How much do you need to send?",
     "Raises the limit after a security check.",
     "Request a higher limit when you need to send a larger amount.",
+    [
+      ["I need to send $8,000 to a contractor.", "The agent would check your current transfer limit and verify your identity before raising it for the payment."],
+      ["$1,200 for furniture. I'm paying by debit card.", "You could check the daily purchase limit on your debit card and request a change there.", "set_card_spending_limit"],
+    ],
   ],
   [
     "deposit_check",
@@ -128,6 +188,10 @@ export const payments = defineDomain("payments", [
     "Which account should it go into?",
     "Reads the check and deposits it.",
     "Use a photo of your paper check to deposit it.",
+    [
+      ["Checking. I have the paper check here.", "The agent would guide you through photographing the check for a deposit into your checking account."],
+      ["Savings. I put the check in an ATM, but it isn't showing.", "You could trace the existing ATM deposit using the location and date on your receipt.", "atm_deposit_missing"],
+    ],
   ],
   [
     "direct_deposit_setup",
@@ -136,6 +200,10 @@ export const payments = defineDomain("payments", [
     "Who is your employer?",
     "Produces a direct deposit form with your details.",
     "Get a direct deposit form to give to your employer.",
+    [
+      ["The school where I teach. I'm starting there next week.", "The agent would prepare a direct deposit form with the account details you could give the school payroll team."],
+      ["The bakery. I want my pay sent to a different account.", "The agent would ask which account should receive your pay and prepare an updated form for the bakery."],
+    ],
   ],
   [
     "currency_exchange",
@@ -144,6 +212,10 @@ export const payments = defineDomain("payments", [
     "Which currencies, and how much?",
     "Quotes the rate and converts the money.",
     "Check the rate before converting money into another currency.",
+    [
+      ["I'd like to convert 200 US dollars into euros.", "The agent would quote the euro amount for your $200 so you could review the rate before converting."],
+      ["I need 300 Canadian dollars in banknotes for a trip.", "You could order Canadian banknotes and choose pickup or delivery.", "order_foreign_cash"],
+    ],
   ],
   [
     "order_foreign_cash",
@@ -152,6 +224,10 @@ export const payments = defineDomain("payments", [
     "Which currency, and how much?",
     "Orders cash for pickup or delivery.",
     "Order foreign banknotes for pickup or delivery before a trip.",
+    [
+      ["200 euros in notes. I'd like to pick them up.", "The agent would show the pickup options for your order of 200 euros in banknotes."],
+      ["500 Canadian dollars in cash, delivered to me.", "The agent would check the delivery details for the Canadian banknotes before placing the order."],
+    ],
   ],
   [
     "tax_payment",
@@ -160,6 +236,10 @@ export const payments = defineDomain("payments", [
     "Which tax authority and period?",
     "Sends the tax payment with the right reference.",
     "Pay a tax bill with the reference for the correct tax period.",
+    [
+      ["My city tax office, for this year's property tax.", "The agent would match the city and tax period to the reference on your bill before arranging the payment."],
+      ["The state tax office for last year's income tax.", "The agent would ask for the reference for that tax year so the payment could be marked for the right period."],
+    ],
   ],
   [
     "cash_withdrawal_no_card",
@@ -168,5 +248,9 @@ export const payments = defineDomain("payments", [
     "How much cash?",
     "Issues a one-time withdrawal code.",
     "Get a one-time code on your phone to withdraw cash at an ATM.",
+    [
+      ["$60 from checking. I have my phone with me.", "The agent would prepare a one-time code you could use at an ATM to withdraw $60."],
+      ["$100. I want to borrow it from my credit card.", "You could check the cash advance fee on your credit card before deciding whether to borrow the $100.", "card_cash_advance"],
+    ],
   ],
 ]);

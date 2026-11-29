@@ -1,15 +1,8 @@
 import type { CompareState as RunnerState } from "@/hooks/compareRunner";
 import type { CompareResponse } from "@/router/compare";
-import { agentById } from "@/agents/registry";
-import { NONE_ID } from "@/agents/types";
+import type { AgentNameLookup } from "@/agents/types";
 
 export type CompareState = RunnerState<CompareResponse>;
-
-function pickName(agentId: string | null): string {
-  if (agentId === null) return "No pick";
-  if (agentId === NONE_ID) return "No agent fits";
-  return agentById(agentId)?.name ?? agentId;
-}
 
 function Side({
   title,
@@ -37,7 +30,7 @@ function Side({
   );
 }
 
-export function ComparePanel({ state }: { state: CompareState }) {
+export function ComparePanel({ state, agentName }: { state: CompareState; agentName: AgentNameLookup }) {
   if (state.status === "idle") return null;
 
   return (
@@ -63,7 +56,7 @@ export function ComparePanel({ state }: { state: CompareState }) {
           <Side
             title="Decision model"
             detail={state.result.jev.decision.modelId ?? "keyword match"}
-            pick={pickName(state.result.jev.decision.agentId)}
+            pick={agentName(state.result.jev.decision.agentId)}
             latencyMs={
               state.result.jev.decision.source === "jev"
                 ? state.result.jev.decision.latencyMs
@@ -78,7 +71,7 @@ export function ComparePanel({ state }: { state: CompareState }) {
           <Side
             title="General model with tools"
             detail={state.result.lab.modelId}
-            pick={pickName(state.result.lab.agentId)}
+            pick={agentName(state.result.lab.agentId)}
             latencyMs={
               state.result.lab.failed ? null : state.result.lab.latencyMs
             }

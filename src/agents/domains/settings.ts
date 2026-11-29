@@ -8,6 +8,10 @@ export const settings = defineDomain("settings", [
     "What is your username or email?",
     "Verifies you and resets the password.",
     "Reset a forgotten password using your username or email.",
+    [
+      ["I can use the email on my account.", "The agent would show how to verify your identity with the registered email before resetting the password."],
+      ["I remember my username but lost access to my email.", "You could ask staff about another way to verify your identity and recover access.", "speak_to_human"],
+    ],
   ],
   [
     "change_password",
@@ -16,6 +20,10 @@ export const settings = defineDomain("settings", [
     "Ready to verify the current one?",
     "Updates your password.",
     "Enter your current password to choose a new one.",
+    [
+      ["Yes, I know my current password.", "The agent would show the secure verification step before you choose a new password."],
+      ["No, I forgot it.", "You could use password recovery to verify your identity and choose a replacement.", "reset_password"],
+    ],
   ],
   [
     "recover_username",
@@ -24,6 +32,10 @@ export const settings = defineDomain("settings", [
     "What email is on your account?",
     "Sends your username.",
     "Use your account email to look up a forgotten username.",
+    [
+      ["I still use the email on file.", "The agent would explain how to recover your username through the registered email."],
+      ["I can no longer open that inbox.", "You could contact staff about another identity check before trying to retrieve the username.", "speak_to_human"],
+    ],
   ],
   [
     "update_address",
@@ -32,6 +44,10 @@ export const settings = defineDomain("settings", [
     "What is the new address?",
     "Updates your address everywhere.",
     "Update your home address or where the bank sends your mail.",
+    [
+      ["A new address for both home and mail.", "The agent would help you review both address records and apply the move to each."],
+      ["I'm only changing where my statements go.", "You could update the mailing address used for printed statements."],
+    ],
   ],
   [
     "update_phone_number",
@@ -40,6 +56,10 @@ export const settings = defineDomain("settings", [
     "What is the new number?",
     "Verifies and saves the number.",
     "Verify a new mobile number and save it to your profile.",
+    [
+      ["A new mobile number I can verify.", "The agent would explain how to verify the replacement number before setting it as your bank contact."],
+      ["I have a new number and lost my old phone.", "You could review other ways to verify the change and remove the old phone from trusted devices.", "trusted_device_review"],
+    ],
   ],
   [
     "update_email",
@@ -48,6 +68,10 @@ export const settings = defineDomain("settings", [
     "What is the new email?",
     "Verifies and saves the email.",
     "Verify a new email address for messages from the bank.",
+    [
+      ["A new personal email that I already use.", "The agent would show how to verify the new inbox before switching bank messages to it."],
+      ["I need a new email because someone took over my old inbox.", "The agent would help you check account access before changing the email used for bank messages.", "trusted_device_review"],
+    ],
   ],
   [
     "change_legal_name",
@@ -56,6 +80,10 @@ export const settings = defineDomain("settings", [
     "What is your new legal name?",
     "Updates your name with proof.",
     "Update the name on your account with proof of the change.",
+    [
+      ["I took a new surname when I got married.", "The agent would explain which documents could confirm the surname change on your account."],
+      ["My legal name is the same. There's a typo on file.", "You could request a spelling correction and check what proof the bank would accept."],
+    ],
   ],
   [
     "notification_preferences",
@@ -64,6 +92,10 @@ export const settings = defineDomain("settings", [
     "Which alerts?",
     "Updates your notifications.",
     "Choose which alerts you get for balances and purchases.",
+    [
+      ["Tell me when my balance is low.", "You could choose a balance threshold and how to receive an alert when the balance falls below it."],
+      ["Let me know about large purchases.", "The agent would help you choose the purchase amount that should trigger a spending alert."],
+    ],
   ],
   [
     "paperless_statements",
@@ -72,6 +104,10 @@ export const settings = defineDomain("settings", [
     "Paperless or paper?",
     "Updates your delivery preference.",
     "Choose online statements or switch back to paper by mail.",
+    [
+      ["I'd like my statements online.", "The agent would explain how to switch to online delivery and where to find each statement.", "download_statement"],
+      ["I'd like paper statements again.", "You could review the mailing address before switching future statements back to paper.", "update_address"],
+    ],
   ],
   [
     "two_factor_setup",
@@ -80,6 +116,10 @@ export const settings = defineDomain("settings", [
     "Text message or authenticator app?",
     "Configures two-step verification.",
     "Set up sign-in codes by text or with an authenticator app.",
+    [
+      ["Text messages to my mobile.", "The agent would show how to verify the phone and use text codes when you sign in."],
+      ["An authenticator app.", "You could pair the authenticator with your account and check that it generates a working sign-in code."],
+    ],
   ],
   [
     "biometric_login",
@@ -88,6 +128,10 @@ export const settings = defineDomain("settings", [
     "On which device?",
     "Enables biometric login.",
     "Sign in to the app with your fingerprint or face.",
+    [
+      ["My new phone supports face unlock.", "The agent would show where to enable face sign-in in the bank app on that phone."],
+      ["My old tablet has no fingerprint reader or face unlock.", "You could keep using a password on the tablet and review options for a second sign-in step.", "two_factor_setup"],
+    ],
   ],
   [
     "language_preference",
@@ -96,6 +140,10 @@ export const settings = defineDomain("settings", [
     "Which language?",
     "Switches your language.",
     "Choose the language for the app and your bank letters.",
+    [
+      ["Spanish for the app and my letters.", "The agent would show where to choose Spanish and which bank communications support it."],
+      ["French for a conversation with a staff member.", "You could request a French interpreter for that conversation.", "language_support"],
+    ],
   ],
   [
     "marketing_preferences",
@@ -104,6 +152,10 @@ export const settings = defineDomain("settings", [
     "Which channels?",
     "Updates your marketing consent.",
     "Opt out of promotional emails or sales calls from the bank.",
+    [
+      ["Emails about special offers.", "You could turn off promotional emails in the bank's marketing preferences."],
+      ["Sales calls and promotional texts.", "The agent would show how to withdraw consent for both phone calls and text offers."],
+    ],
   ],
   [
     "privacy_data_request",
@@ -112,6 +164,10 @@ export const settings = defineDomain("settings", [
     "A copy, or deletion?",
     "Opens a data request.",
     "Request a copy of your personal data or ask the bank to delete it.",
+    [
+      ["I'd like a copy of my data.", "The agent would outline the identity check and delivery options for a copy of the bank's records."],
+      ["I'd like old profile details deleted.", "You could review which records the bank can remove before submitting a deletion request."],
+    ],
   ],
   [
     "linked_external_accounts",
@@ -120,6 +176,10 @@ export const settings = defineDomain("settings", [
     "Which bank?",
     "Links or unlinks the account.",
     "Connect an account you hold elsewhere or remove its link.",
+    [
+      ["My credit union. I'd like to connect it.", "The agent would show how to authorize the link through the credit union and choose the account."],
+      ["A savings bank I no longer use.", "You could review the accounts linked to that bank and select the connection to remove."],
+    ],
   ],
   [
     "third_party_app_access",
@@ -128,6 +188,10 @@ export const settings = defineDomain("settings", [
     "Which app?",
     "Shows and revokes access.",
     "See which apps can read your account and remove their access.",
+    [
+      ["A budget app I still use.", "You could see which accounts and transaction details the budget app has permission to read."],
+      ["An old spending tracker I deleted.", "The agent would show how to revoke any access the tracker still has to your account."],
+    ],
   ],
   [
     "default_account_setting",
@@ -136,6 +200,10 @@ export const settings = defineDomain("settings", [
     "Which account?",
     "Sets your default.",
     "Set the account to use first for payments and transfers.",
+    [
+      ["My checking account for everyday payments.", "The agent would show which payments and transfers would use checking before you saved the default."],
+      ["I'm unsure which account is the current default.", "You could check the current selection and compare the available accounts before choosing one."],
+    ],
   ],
   [
     "dark_mode_appearance",
@@ -144,6 +212,10 @@ export const settings = defineDomain("settings", [
     "Dark, light, or automatic?",
     "Changes the appearance.",
     "Choose a light, dark or automatic theme for the app.",
+    [
+      ["I'd like dark mode all the time.", "The agent would show how to select a dark theme that stays on throughout the day."],
+      ["Automatic, to match my phone.", "You could have the app follow the phone when it switches between light and dark themes."],
+    ],
   ],
   [
     "security_questions_update",
@@ -152,6 +224,10 @@ export const settings = defineDomain("settings", [
     "Which question?",
     "Updates your security questions.",
     "Change the questions and answers used to verify your identity.",
+    [
+      ["The question about my first school.", "You could choose a replacement question and update its answer in the secure settings."],
+      ["I forgot the answer to my current question.", "The agent would explain how to verify your identity another way before replacing that question."],
+    ],
   ],
   [
     "close_online_profile",
@@ -160,6 +236,10 @@ export const settings = defineDomain("settings", [
     "Are you sure?",
     "Closes your online profile.",
     "Remove online and app access while keeping your accounts open.",
+    [
+      ["Yes, keep my accounts and remove online access.", "The agent would review what you could still do in a branch and ask for confirmation before closing digital access."],
+      ["No, I only want to sign out an old device.", "You could remove the old device from the trusted list and keep using your online profile.", "trusted_device_review"],
+    ],
   ],
   [
     "update_income_employment",
@@ -168,5 +248,9 @@ export const settings = defineDomain("settings", [
     "What has changed?",
     "Updates your financial profile.",
     "Update your job details or income on your banking profile.",
+    [
+      ["I changed employers, but my pay stayed the same.", "The agent would help update the employer listed on your profile and let you review the income on file."],
+      ["I'm at the same job and my salary changed.", "You could update your income and check that the new amount uses the correct pay period."],
+    ],
   ],
 ]);

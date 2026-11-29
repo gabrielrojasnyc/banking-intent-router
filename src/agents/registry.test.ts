@@ -34,6 +34,28 @@ describe('agent registry', () => {
     expect(choiceCriteria()[NONE_ID]).toBeDefined();
   });
 
+  test('each agent has distinct sample answers and outcomes with valid service links', () => {
+    for (const agent of AGENTS) {
+      expect(agent.examples, agent.id).toBeDefined();
+      expect(agent.examples.length, agent.id).toBeGreaterThanOrEqual(2);
+      const replies = new Set<string>();
+      const outcomes = new Set<string>();
+      for (const [reply, nextStep, nextAgentId] of agent.examples) {
+        expect(reply.trim(), agent.id).toBeTruthy();
+        expect(nextStep.trim(), agent.id).toBeTruthy();
+        expect(nextStep, agent.id).not.toBe(agent.stub.wouldDo);
+        replies.add(reply);
+        outcomes.add(nextStep);
+        if (nextAgentId) {
+          expect(nextAgentId, agent.id).not.toBe(agent.id);
+          expect(agentById(nextAgentId), nextAgentId).toBeDefined();
+        }
+      }
+      expect(replies.size, agent.id).toBe(agent.examples.length);
+      expect(outcomes.size, agent.id).toBe(agent.examples.length);
+    }
+  });
+
   test('the none option is not a routable agent', () => {
     expect(agentById(NONE_ID)).toBeUndefined();
   });

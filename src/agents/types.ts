@@ -13,6 +13,8 @@ export const DOMAINS = [
 
 export type Domain = (typeof DOMAINS)[number];
 
+export type AgentExample = readonly [reply: string, nextStep: string, nextAgentId?: string];
+
 export interface Agent {
   id: string;
   name: string;
@@ -22,7 +24,11 @@ export interface Agent {
   cardDescription: string;
   domain: Domain;
   stub: { asksNext: string; wouldDo: string };
+  examples: readonly [AgentExample, AgentExample, ...AgentExample[]];
 }
+
+export type AgentCardInfo = Pick<Agent, 'id' | 'name' | 'domain' | 'cardDescription'>;
+export type AgentNameLookup = (id: string | null) => string;
 
 export const NONE_ID = 'none_of_these';
 
@@ -36,15 +42,17 @@ export type AgentRow = readonly [
   asksNext: string,
   wouldDo: string,
   cardDescription: string,
+  examples: Agent['examples'],
 ];
 
 export function defineDomain(domain: Domain, rows: readonly AgentRow[]): Agent[] {
-  return rows.map(([id, name, description, asksNext, wouldDo, cardDescription]) => ({
+  return rows.map(([id, name, description, asksNext, wouldDo, cardDescription, examples]) => ({
     id,
     name,
     description,
     cardDescription,
     domain,
     stub: { asksNext, wouldDo },
+    examples,
   }));
 }

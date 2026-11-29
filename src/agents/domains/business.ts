@@ -8,6 +8,10 @@ export const business = defineDomain("business", [
     "What type of business is it?",
     "Opens a business checking account.",
     "Set up a checking account for your shop or freelance work.",
+    [
+      ["I do freelance design on my own.", "The agent would show what a sole owner could use to document the business on a checking application."],
+      ["Two of us own a repair shop.", "The agent would help identify the owners and signers to include on the shop's application."],
+    ],
   ],
   [
     "business_loan_apply",
@@ -16,6 +20,10 @@ export const business = defineDomain("business", [
     "How much, and what for?",
     "Starts a business loan application.",
     "Apply for a loan to run or expand your business.",
+    [
+      ["About $40,000 to expand our shop.", "The agent would help you list the expansion costs and use that budget to start a loan application."],
+      ["About $15,000 to cover wages during our quiet season.", "You could compare a one-time loan with a credit line you can draw on when payroll is due.", "business_line_of_credit"],
+    ],
   ],
   [
     "business_line_of_credit",
@@ -24,6 +32,10 @@ export const business = defineDomain("business", [
     "What is your yearly revenue?",
     "Quotes a revolving credit line.",
     "Get a quote for credit your business can draw on as needed.",
+    [
+      ["About $120,000, mostly during summer.", "The agent would use the annual revenue and seasonal gap to prepare a credit line quote."],
+      ["We opened recently and have no full year of sales.", "The agent would explain which sales records or estimates a new business could use for the quote."],
+    ],
   ],
   [
     "run_payroll",
@@ -32,6 +44,10 @@ export const business = defineDomain("business", [
     "Which pay period?",
     "Calculates and sends payroll.",
     "Calculate wages and pay your team for the current pay period.",
+    [
+      ["The week ending Friday, including overtime.", "The agent would separate regular hours from overtime so you could check the totals before payroll."],
+      ["This month's payroll includes a new hire.", "The agent would help add the employee and check their first pay period before calculating the monthly total.", "add_employee_payroll"],
+    ],
   ],
   [
     "add_employee_payroll",
@@ -40,6 +56,10 @@ export const business = defineDomain("business", [
     "What are their pay details?",
     "Adds the employee to payroll.",
     "Set up a new hire to receive their first paycheck.",
+    [
+      ["Hourly pay every Friday.", "The agent would set up a weekly pay schedule and show how recorded hours would affect the first paycheck."],
+      ["A monthly salary, starting midmonth.", "You could review the start date and how much of the monthly salary would go into the first payroll.", "run_payroll"],
+    ],
   ],
   [
     "merchant_services_setup",
@@ -48,6 +68,10 @@ export const business = defineDomain("business", [
     "In person, online, or both?",
     "Sets up a card reader or online checkout.",
     "Take card payments with a store reader or online checkout.",
+    [
+      ["In person at our store.", "The agent would show the card reader options and how a sale at the counter would reach your account."],
+      ["Online through our store's website.", "You could review how to connect the online checkout and test a card payment before taking orders."],
+    ],
   ],
   [
     "create_invoice",
@@ -56,6 +80,10 @@ export const business = defineDomain("business", [
     "Which customer, and how much?",
     "Creates and emails the invoice.",
     "Create an invoice and email it to your customer.",
+    [
+      ["A bakery owes us $450 for a repair.", "The agent would draft an invoice with the repair description and amount so you could review it before sending."],
+      ["An office owes $900 for two deliveries.", "You could list each delivery separately and check that the invoice lines add up to $900."],
+    ],
   ],
   [
     "invoice_payment_status",
@@ -64,6 +92,10 @@ export const business = defineDomain("business", [
     "Which customer or invoice?",
     "Lists invoice statuses and sends reminders.",
     "See who has paid and send reminders for overdue invoices.",
+    [
+      ["All the invoices for our cafe customer.", "The agent would group that customer's invoices by which ones still have a balance."],
+      ["The oldest overdue invoice.", "You could review the amount and due date before choosing whether to send a reminder."],
+    ],
   ],
   [
     "pay_supplier",
@@ -72,6 +104,10 @@ export const business = defineDomain("business", [
     "Which supplier, and how much?",
     "Schedules the supplier payment.",
     "Schedule a supplier payment from your business account.",
+    [
+      ["Our produce supplier, $300 due Friday.", "The agent would show the payment date and amount for review before scheduling it."],
+      ["A new printer, $180 for some menus.", "You could add the printer as a payee and then review the first payment.", "add_payee"],
+    ],
   ],
   [
     "bulk_payments",
@@ -80,6 +116,10 @@ export const business = defineDomain("business", [
     "Do you have the payment file?",
     "Validates the file and sends the batch.",
     "Use one file to pay several people or suppliers at once.",
+    [
+      ["Yes, the supplier payments are in one file.", "The agent would check the file for missing details and show the total before you approved the batch."],
+      ["No, I only need to pay one supplier.", "You could schedule that invoice as a single payment from the business account.", "pay_supplier"],
+    ],
   ],
   [
     "issue_employee_card",
@@ -88,6 +128,10 @@ export const business = defineDomain("business", [
     "Who, and what limit?",
     "Issues a company card.",
     "Give an employee a company card with its own spending limit.",
+    [
+      ["A delivery driver, up to $300 a month.", "The agent would prepare a card request with that monthly cap for you to review."],
+      ["Our buyer, but I'm unsure about the limit.", "You could review past purchasing costs to choose a limit before ordering the card.", "business_expense_report"],
+    ],
   ],
   [
     "manage_user_permissions",
@@ -96,6 +140,10 @@ export const business = defineDomain("business", [
     "Who, and what should they be able to do?",
     "Updates user roles and approvals.",
     "Set account roles and payment approvals for your team.",
+    [
+      ["Our accountant only needs to see transactions.", "The agent would show which role lets the accountant review records without approving payments."],
+      ["A manager needs to approve supplier payments.", "You could review what the manager would be allowed to approve before changing their role."],
+    ],
   ],
   [
     "business_tax_payment",
@@ -104,6 +152,10 @@ export const business = defineDomain("business", [
     "Which tax and period?",
     "Sends the tax payment.",
     "Pay sales tax, VAT or payroll tax for a specific period.",
+    [
+      ["Sales tax for last quarter.", "The agent would match the payment to the quarter and let you review the amount and tax authority."],
+      ["Payroll tax for the latest pay period.", "You could compare the payment with your payroll records before choosing the date to send it."],
+    ],
   ],
   [
     "accounting_software_connect",
@@ -112,6 +164,10 @@ export const business = defineDomain("business", [
     "Which software?",
     "Connects the feed.",
     "Send bank transactions to your bookkeeping software.",
+    [
+      ["QuickBooks for our business checking account.", "The agent would show how to connect checking to the matching account in QuickBooks."],
+      ["Xero, but we've switched business accounts.", "You could review the old bank feed before connecting its replacement in Xero to avoid duplicate entries."],
+    ],
   ],
   [
     "cash_flow_forecast",
@@ -120,6 +176,10 @@ export const business = defineDomain("business", [
     "How far ahead?",
     "Projects your cash position.",
     "Estimate how much cash your business will have in coming months.",
+    [
+      ["Through next month's payroll.", "The agent would compare expected deposits and bills with the wages due on payday."],
+      ["Six months, including our slow season.", "You could see which month has the lowest projected balance and which costs drive the change."],
+    ],
   ],
   [
     "merchant_chargeback_response",
@@ -128,6 +188,10 @@ export const business = defineDomain("business", [
     "Which chargeback?",
     "Submits your evidence to the card network.",
     "Send evidence when a customer disputes a card payment.",
+    [
+      ["The customer says a package never arrived.", "The agent would help attach tracking and delivery records to your response."],
+      ["The customer says we charged them twice.", "You could compare the receipts to see whether they show two separate sales before contesting the chargeback."],
+    ],
   ],
   [
     "merchant_payout_status",
@@ -136,6 +200,10 @@ export const business = defineDomain("business", [
     "Which day of sales?",
     "Shows the payout schedule.",
     "See when money from card sales will reach your account.",
+    [
+      ["Friday's sales from our store reader.", "The agent would look up which payout includes Friday's card sales and its expected deposit date."],
+      ["Weekend sales across both of our shops.", "You could match each shop's sales against the amounts and dates in the payout schedule."],
+    ],
   ],
   [
     "business_expense_report",
@@ -144,6 +212,10 @@ export const business = defineDomain("business", [
     "Which period?",
     "Builds an expense report.",
     "Group business costs by category or export an expense report.",
+    [
+      ["Last month, for a spending review.", "The agent would group the month's costs by category so you could see where the business spent the most."],
+      ["Last quarter, for our accountant.", "You could export a report with the quarter's dates and expense categories for your accountant."],
+    ],
   ],
   [
     "equipment_financing",
@@ -152,6 +224,10 @@ export const business = defineDomain("business", [
     "What equipment, and at what cost?",
     "Quotes equipment financing.",
     "Get a financing quote for a work vehicle or machine.",
+    [
+      ["A $24,000 delivery van.", "The agent would use the purchase price to show how the repayment term could affect the monthly quote."],
+      ["A $6,000 oven with a $1,000 deposit.", "You could review how the deposit changes the amount you would need to finance for the oven."],
+    ],
   ],
   [
     "business_details_update",
@@ -160,6 +236,10 @@ export const business = defineDomain("business", [
     "What has changed?",
     "Updates your business records.",
     "Update the name, address or owners on your business account.",
+    [
+      ["Our shop moved to a new address.", "The agent would help update the shop location and check whether business mail should move there too."],
+      ["A new partner now owns part of the company.", "The agent would explain what records could document the ownership change and how to review the partner's access.", "manage_user_permissions"],
+    ],
   ],
   [
     "cash_deposit_business",
@@ -168,5 +248,9 @@ export const business = defineDomain("business", [
     "Deposit, or change order?",
     "Arranges the deposit or change order.",
     "Arrange a cash deposit or order change for your shop.",
+    [
+      ["I want to deposit the weekend's cash.", "The agent would help you find a branch that accepts business cash deposits and explain how to prepare one.", "find_branch_atm"],
+      ["I need rolls of coins for the till.", "You could choose the coin amounts and review pickup details before placing a change order."],
+    ],
   ],
 ]);

@@ -128,7 +128,7 @@ The confidence gate is 0.6. The "needs a human" gate is 0.7.
 
 The banking domain is replaceable. The router knows nothing about banks.
 
-- **Swap the agents.** Each row in `src/agents/domains/` contains the ID, name, router description, two lines for the stub, and a short card description. Write the router description in the customer's words so the model can tell similar agents apart. The card description tells the reader what they can do. Keep the total under 254. One choice holds 255 options.
+- **Swap the agents.** Each row in `src/agents/domains/` contains the ID, name, router description, two lines for the stub, card description, and sample answers. Each sample pairs a reply with a possible next step and can link to another agent by ID. Write the router description in the customer's words so the model can tell similar agents apart. Keep the total under 254. One choice holds 255 options.
 - **Write your own test set.** `eval/queries.jsonl` is one JSON object per line. Have the queries written from the agent names alone, without sight of the descriptions. If the same pass writes both, the accuracy number is circular.
 - **Measure before you tune.** Run `npm run eval`, read the confused pairs it prints, and fix descriptions that are vague. Do not edit queries to raise the number.
 

@@ -1,8 +1,8 @@
 import Image from "next/image";
-import type { Agent } from "@/agents/types";
+import type { AgentCardInfo } from "@/agents/types";
 import "./agent-photo.css";
 
-export function AgentPhoto({ agent }: { agent: Agent }) {
+export function AgentPhoto({ agent }: { agent: AgentCardInfo }) {
   return (
     <Image
       src={`/images/agents/${agent.domain}/${agent.id}.webp`}

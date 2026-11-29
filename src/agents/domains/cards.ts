@@ -8,6 +8,10 @@ export const cards = defineDomain("cards", [
     "Which card, and when did you last have it?",
     "Cancels the card for good and sends a replacement.",
     "Cancel a lost or stolen card and order a replacement.",
+    [
+      ["My debit card was in the wallet that was stolen yesterday.", "The agent would cancel the stolen card and order a replacement. You could then check when the new card is due.", "card_delivery_status"],
+      ["My credit card was on my kitchen table this morning.", "You could pause purchases while you look for it at home. If you find it, you could turn purchases back on.", "freeze_card"],
+    ],
   ],
   [
     "freeze_card",
@@ -16,6 +20,10 @@ export const cards = defineDomain("cards", [
     "Which card should be paused?",
     "Blocks new purchases until you unfreeze it.",
     "Pause new purchases while you look for your card.",
+    [
+      ["My debit card. I may have left it at the café.", "The agent would pause new purchases while you call the café. You could unfreeze the card if you get it back.", "unfreeze_card"],
+      ["My credit card. Someone stole my bag.", "You could report the theft and cancel that card permanently. The lost card service would help you order a replacement.", "report_lost_card"],
+    ],
   ],
   [
     "unfreeze_card",
@@ -24,6 +32,10 @@ export const cards = defineDomain("cards", [
     "Which frozen card?",
     "Restores the card for purchases right away.",
     "Turn purchases back on once you find your card.",
+    [
+      ["My debit card. I found it in my coat.", "The agent would check which card you paused and turn purchases back on for that card."],
+      ["My credit card. I already reported it lost and ordered another.", "The agent would check whether the old card was cancelled. You could track the replacement already on order.", "card_delivery_status"],
+    ],
   ],
   [
     "replace_damaged_card",
@@ -32,6 +44,12 @@ export const cards = defineDomain("cards", [
     "What is wrong with the card?",
     "Orders a new card with the same number.",
     "Replace a worn or broken card and keep the same number.",
+    [
+      ["I still have the card, but the chip no longer works.", "The agent would order a replacement with the same card number. You could then track the new card in the mail.", "card_delivery_status"],
+      ["The plastic has cracked along the edge.", "The agent would confirm which card is damaged. You could review the replacement request before it goes ahead."],
+      ["The card looks fine, but my payment was declined.", "The declined-card agent would check why the payment failed before you decide whether to replace the card.", "card_declined_help"],
+      ["The card is gone. I think I left it on the train.", "The lost-card agent would cancel the missing card and order a replacement.", "report_lost_card"],
+    ],
   ],
   [
     "activate_card",
@@ -40,6 +58,10 @@ export const cards = defineDomain("cards", [
     "What are the last four digits?",
     "Activates the card and retires the old one.",
     "Get your new card ready for its first purchase.",
+    [
+      ["The new card ends in 4821.", "The agent would match those digits to your new card, activate it, and retire the old one."],
+      ["I can only see the old card. The new one hasn't arrived.", "You could check when the new card was sent and whether it is still on its way.", "card_delivery_status"],
+    ],
   ],
   [
     "change_card_pin",
@@ -48,6 +70,10 @@ export const cards = defineDomain("cards", [
     "Which card?",
     "Sets a new PIN after confirming your identity.",
     "Choose a new PIN when you still know your current one.",
+    [
+      ["My debit card. I know the current PIN.", "The agent would verify your identity so you could choose a new debit card PIN."],
+      ["My credit card. I can't remember its PIN.", "You could use the forgotten PIN service to verify your identity and choose a new PIN.", "reset_forgotten_pin"],
+    ],
   ],
   [
     "reset_forgotten_pin",
@@ -56,6 +82,10 @@ export const cards = defineDomain("cards", [
     "Which card is locked?",
     "Verifies you and lets you choose a new PIN.",
     "Set a new PIN if you forgot yours or ran out of tries.",
+    [
+      ["My debit card locked after too many tries.", "The agent would verify your identity and help you choose a new PIN for the locked debit card."],
+      ["My credit card is fine. I know its PIN and want to change it.", "You could go to the PIN change service and choose a different PIN for that credit card.", "change_card_pin"],
+    ],
   ],
   [
     "card_declined_help",
@@ -64,6 +94,10 @@ export const cards = defineDomain("cards", [
     "Where did it fail, and for how much?",
     "Finds the decline reason and clears it if possible.",
     "Find out why your card payment failed and what to try next.",
+    [
+      ["It was $38 at the grocery store this morning.", "The agent would look up that store purchase and explain the reason recorded for the decline."],
+      ["It was $60 online. I turned off online purchases last week.", "The agent would check whether that setting caused the decline. You could turn online purchases back on if you choose.", "online_purchase_controls"],
+    ],
   ],
   [
     "set_card_spending_limit",
@@ -72,6 +106,10 @@ export const cards = defineDomain("cards", [
     "What daily limit do you want?",
     "Updates the daily purchase and cash limits.",
     "Set daily limits for card purchases and cash withdrawals.",
+    [
+      ["I'd like to cap card purchases at $150 a day.", "The agent would set a daily purchase limit of $150 on the card you choose."],
+      ["I want a $60 daily limit for cash withdrawals.", "The agent would change the card's daily ATM limit to $60 and leave the purchase limit as it is."],
+    ],
   ],
   [
     "card_travel_notice",
@@ -80,6 +118,10 @@ export const cards = defineDomain("cards", [
     "Where are you going, and on what dates?",
     "Marks the trip so foreign purchases are not blocked.",
     "Tell the bank when and where you'll use your card abroad.",
+    [
+      ["I'll be in Mexico from May 3 to May 10.", "The agent would add Mexico and those dates to the travel notice for your card."],
+      ["Spain June 4 to 8, then France June 8 to 12.", "The agent would record each stop and its dates so the notice covers both parts of your trip."],
+    ],
   ],
   [
     "add_card_to_wallet",
@@ -88,6 +130,10 @@ export const cards = defineDomain("cards", [
     "Which device and wallet?",
     "Provisions the card to your mobile wallet.",
     "Add your card to a phone or watch so you can tap to pay.",
+    [
+      ["My iPhone, in Apple Wallet.", "The agent would walk you through adding the card to Apple Wallet on that phone."],
+      ["Google Wallet on my watch. It's already on my phone.", "The agent would help you add the card to Google Wallet on the watch you want to pay with."],
+    ],
   ],
   [
     "virtual_card_create",
@@ -96,6 +142,10 @@ export const cards = defineDomain("cards", [
     "One-time use or reusable?",
     "Issues a virtual card number instantly.",
     "Choose a single-use or reusable card number for online shopping.",
+    [
+      ["One-time use for a single online order.", "The agent would issue a virtual card number for that purchase."],
+      ["Reusable for my monthly music subscription.", "The agent would issue a reusable virtual number you could save with the music service."],
+    ],
   ],
   [
     "order_additional_card",
@@ -104,6 +154,10 @@ export const cards = defineDomain("cards", [
     "Who is the card for?",
     "Orders a card in their name on your account.",
     "Order a card in someone else's name on your account.",
+    [
+      ["My partner needs a card for my account.", "The agent would check your partner's name and order a card in that name on your account."],
+      ["My partner. We both want to own the account.", "You could ask about adding a joint owner so you can both manage the account.", "add_joint_owner"],
+    ],
   ],
   [
     "card_delivery_status",
@@ -112,6 +166,10 @@ export const cards = defineDomain("cards", [
     "When did you order it?",
     "Shows shipping status and reorders if it is lost in the mail.",
     "Track your card in the mail or reorder it if it goes missing.",
+    [
+      ["I ordered it last Friday.", "The agent would look up the order and show its latest shipping update."],
+      ["Three weeks ago. The delivery date has passed.", "The agent would trace the overdue card and could reorder it if it was lost in the mail."],
+    ],
   ],
   [
     "view_card_details",
@@ -120,6 +178,10 @@ export const cards = defineDomain("cards", [
     "Which card?",
     "Reveals the details after an identity check.",
     "Check your card number, expiration date, and security code.",
+    [
+      ["My debit card. I need its expiration date.", "After verifying your identity, the agent would show the expiration date for that card."],
+      ["The virtual card I use for subscriptions.", "The agent would verify your identity so you could view the details for that virtual card."],
+    ],
   ],
   [
     "contactless_settings",
@@ -128,6 +190,10 @@ export const cards = defineDomain("cards", [
     "Turn it on or off?",
     "Updates the contactless setting on the card.",
     "Choose whether you can tap your card to pay in stores.",
+    [
+      ["Turn it on for the debit card I use on the bus.", "The agent would enable tap payments on your debit card so you could use it at a contactless reader."],
+      ["Turn it off on my credit card.", "The agent would switch off tap payments for that credit card. You could still use its chip."],
+    ],
   ],
   [
     "online_purchase_controls",
@@ -136,6 +202,10 @@ export const cards = defineDomain("cards", [
     "Which kind of use should change?",
     "Switches that type of transaction on or off.",
     "Allow or block online purchases, overseas spending, and ATM use.",
+    [
+      ["Turn off online purchases for my debit card.", "The agent would block online purchases on that card and keep its in-store setting as it is."],
+      ["I need to use my card for purchases abroad.", "The agent would check whether overseas spending is blocked and switch it on at your request."],
+    ],
   ],
   [
     "card_rewards_balance",
@@ -144,6 +214,10 @@ export const cards = defineDomain("cards", [
     "Redeem as cash, travel, or gift cards?",
     "Shows your rewards and redeems them.",
     "Check your rewards balance and redeem points for cash or travel.",
+    [
+      ["I'd like to take my rewards as cash.", "The agent would show how much cash your points could cover and ask how much you want to redeem."],
+      ["I'd like a gift card. How many points do I have?", "The agent would show your points balance and which gift cards you could choose with it."],
+    ],
   ],
   [
     "upgrade_card_tier",
@@ -152,6 +226,10 @@ export const cards = defineDomain("cards", [
     "Which benefits matter most?",
     "Compares tiers and switches your card.",
     "Compare card benefits before switching to a different card.",
+    [
+      ["I travel often. Which benefits would I use abroad?", "The agent would compare the travel benefits of your current card with those on other tiers."],
+      ["I care most about rewards on everyday shopping.", "The agent would compare shopping rewards across tiers so you could decide whether to switch."],
+    ],
   ],
   [
     "close_credit_card",
@@ -160,6 +238,10 @@ export const cards = defineDomain("cards", [
     "Is there a balance left to pay?",
     "Closes the card once the balance is settled.",
     "Close your credit card account after you settle the balance.",
+    [
+      ["No. My last statement shows a zero balance.", "The agent would check the current balance and could close the card if the balance is still zero."],
+      ["Yes, I still owe $85.", "The agent would show what's left to pay. You could make the final payment before asking to close the card.", "loan_payment_make"],
+    ],
   ],
   [
     "card_cash_advance",
@@ -168,5 +250,9 @@ export const cards = defineDomain("cards", [
     "How much cash?",
     "Explains the fee and releases the advance.",
     "Check the fee before borrowing cash on your credit card.",
+    [
+      ["I want to borrow $100 on my credit card.", "The agent would show the fee for a $100 advance so you could decide whether to take the cash."],
+      ["I need $40 from checking. I left my debit card at home.", "You could request a one-time code to withdraw $40 from your own account at an ATM.", "cash_withdrawal_no_card"],
+    ],
   ],
 ]);
