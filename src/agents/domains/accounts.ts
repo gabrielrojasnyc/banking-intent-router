@@ -7,6 +7,7 @@ export const accounts = defineDomain("accounts", [
     "How much money do I have in my account right now?",
     "Which account?",
     "Shows the current and available balance.",
+    "See your current balance and how much is available to use.",
   ],
   [
     "transaction_history",
@@ -14,6 +15,7 @@ export const accounts = defineDomain("accounts", [
     "Show me my recent spending or find a particular purchase or payment.",
     "What are you looking for?",
     "Searches your transactions.",
+    "Find a purchase or payment in your account history.",
   ],
   [
     "download_statement",
@@ -21,6 +23,7 @@ export const accounts = defineDomain("accounts", [
     "I need a monthly statement as a PDF, for a past month or a date range.",
     "Which account and period?",
     "Generates the statement.",
+    "Choose an account and date range for your PDF statement.",
   ],
   [
     "open_checking_account",
@@ -28,6 +31,7 @@ export const accounts = defineDomain("accounts", [
     "Open a new everyday account for spending and bills.",
     "For you alone, or joint?",
     "Opens the account and issues a card.",
+    "Choose a joint or individual account for spending and bills.",
   ],
   [
     "open_savings_account",
@@ -35,6 +39,7 @@ export const accounts = defineDomain("accounts", [
     "Open an account to save money and earn interest.",
     "Easy access or fixed term?",
     "Opens the savings account.",
+    "Choose easy access or a fixed term for your savings.",
   ],
   [
     "close_account",
@@ -42,6 +47,7 @@ export const accounts = defineDomain("accounts", [
     "I want to shut down my checking or savings account.",
     "Where should the remaining balance go?",
     "Moves the balance and closes the account.",
+    "Choose where to send the money left in an account you close.",
   ],
   [
     "add_joint_owner",
@@ -49,6 +55,7 @@ export const accounts = defineDomain("accounts", [
     "Add my partner or another person as an owner of my account.",
     "Who are you adding?",
     "Starts joint ownership with their consent.",
+    "Invite someone to share ownership of your account.",
   ],
   [
     "remove_joint_owner",
@@ -56,6 +63,7 @@ export const accounts = defineDomain("accounts", [
     "Take someone off a joint account, or take myself off it.",
     "Who is being removed?",
     "Removes the owner once both agree.",
+    "Remove a joint owner with the consent of both account holders.",
   ],
   [
     "account_details_lookup",
@@ -63,6 +71,7 @@ export const accounts = defineDomain("accounts", [
     "What is my account number, routing number, or IBAN?",
     "Which account?",
     "Shows the details for receiving money.",
+    "Find the account details someone needs to send you money.",
   ],
   [
     "overdraft_setup",
@@ -70,6 +79,7 @@ export const accounts = defineDomain("accounts", [
     "Set up, change, or remove an overdraft on my account.",
     "What overdraft limit do you want?",
     "Applies or adjusts the overdraft.",
+    "Set up an overdraft, change its limit, or turn it off.",
   ],
   [
     "savings_goal_create",
@@ -77,6 +87,7 @@ export const accounts = defineDomain("accounts", [
     "Set aside money for something specific, such as a holiday or a deposit.",
     "What for, and how much?",
     "Creates a goal with automatic saving.",
+    "Pick a savings target and set aside money automatically.",
   ],
   [
     "round_up_savings",
@@ -84,6 +95,7 @@ export const accounts = defineDomain("accounts", [
     "Round up my purchases and save the spare change automatically.",
     "Round up to the nearest what?",
     "Switches round-ups on.",
+    "Round up each purchase and put the change into savings.",
   ],
   [
     "interest_rate_lookup",
@@ -91,6 +103,7 @@ export const accounts = defineDomain("accounts", [
     "What interest rate am I earning on my savings?",
     "Which savings account?",
     "Shows your rate and better options.",
+    "Check the rate your savings earn and compare other options.",
   ],
   [
     "certificate_of_deposit_open",
@@ -98,6 +111,7 @@ export const accounts = defineDomain("accounts", [
     "Lock money away for a fixed time for a higher rate, such as a CD or term deposit.",
     "How much, and for how long?",
     "Opens the fixed-term deposit.",
+    "Choose an amount and a term for a certificate of deposit.",
   ],
   [
     "proof_of_funds_letter",
@@ -105,6 +119,7 @@ export const accounts = defineDomain("accounts", [
     "I need an official bank letter confirming my balance for a visa, landlord, or purchase.",
     "Who is the letter for?",
     "Issues a signed balance letter.",
+    "Request a signed letter that confirms your account balance.",
   ],
   [
     "tax_documents",
@@ -112,6 +127,7 @@ export const accounts = defineDomain("accounts", [
     "Get the yearly tax form showing the interest I earned.",
     "Which tax year?",
     "Provides your tax documents.",
+    "Get the tax form for interest you earned on your account.",
   ],
   [
     "account_frozen_help",
@@ -119,6 +135,7 @@ export const accounts = defineDomain("accounts", [
     "My whole account is frozen, restricted, or blocked and I cannot use my money.",
     "What message do you see?",
     "Explains the restriction and what lifts it.",
+    "Find out why your account is locked and how to regain access.",
   ],
   [
     "rename_account",
@@ -126,6 +143,7 @@ export const accounts = defineDomain("accounts", [
     "Give my account a nickname so I can tell my accounts apart.",
     "What name?",
     "Updates the nickname.",
+    "Give each account a nickname you can recognize at a glance.",
   ],
   [
     "open_child_account",
@@ -133,6 +151,7 @@ export const accounts = defineDomain("accounts", [
     "Open an account for my child or teenager.",
     "How old is your child?",
     "Opens a youth account linked to yours.",
+    "Set up an account for your child and link it to yours.",
   ],
   [
     "spending_insights",
@@ -140,6 +159,7 @@ export const accounts = defineDomain("accounts", [
     "Show me where my money goes each month by category.",
     "Which month?",
     "Breaks down spending by category.",
+    "See how much you spent in each category for a month you choose.",
   ],
   [
     "budget_create",
@@ -147,6 +167,7 @@ export const accounts = defineDomain("accounts", [
     "Set a monthly budget and warn me before I overspend.",
     "Which category, and what amount?",
     "Creates the budget with alerts.",
+    "Set a monthly budget for a category and get spending alerts.",
   ],
   [
     "switch_bank_to_us",
@@ -154,6 +175,7 @@ export const accounts = defineDomain("accounts", [
     "Move my account, salary, and regular payments here from another bank.",
     "Which bank are you leaving?",
     "Runs the switch for you.",
+    "Move your salary and regular payments from your old bank.",
   ],
   [
     "deceased_account_holder",
@@ -161,5 +183,6 @@ export const accounts = defineDomain("accounts", [
     "Someone has died and I need to deal with their accounts.",
     "What was your relationship to them?",
     "Connects you to the bereavement team.",
+    "Get help with the accounts of someone who has died.",
   ],
 ]);

@@ -7,6 +7,7 @@ export const disputes = defineDomain("disputes", [
     "I made a purchase, but the charge is wrong or the seller will not fix a problem with it.",
     "Which charge, and what went wrong?",
     "Opens a dispute and credits you while it is reviewed.",
+    "Dispute a purchase when the seller cannot resolve the problem.",
   ],
   [
     "duplicate_charge",
@@ -14,6 +15,7 @@ export const disputes = defineDomain("disputes", [
     "I was charged two or more times for the same purchase.",
     "Which purchase was doubled?",
     "Reverses the duplicate charge.",
+    "Report an extra charge for a purchase you made only once.",
   ],
   [
     "item_not_received",
@@ -21,6 +23,7 @@ export const disputes = defineDomain("disputes", [
     "I paid for something online and it was never delivered.",
     "What did you order, and when?",
     "Claims the money back from the seller.",
+    "Request a refund for an order that never arrived.",
   ],
   [
     "item_not_as_described",
@@ -28,6 +31,7 @@ export const disputes = defineDomain("disputes", [
     "What I received is broken, fake, or different from what the seller described.",
     "What was wrong with it?",
     "Opens a claim for a refund.",
+    "Report an item that arrived broken or differed from its listing.",
   ],
   [
     "refund_not_received",
@@ -35,6 +39,7 @@ export const disputes = defineDomain("disputes", [
     "A shop said they refunded me but the money has not come back to my account.",
     "Which shop, and when did they refund?",
     "Traces the refund and chases the seller.",
+    "Trace a refund the seller says it sent but you never received.",
   ],
   [
     "subscription_still_charging",
@@ -42,6 +47,7 @@ export const disputes = defineDomain("disputes", [
     "I cancelled a subscription or membership but they keep charging me.",
     "Which subscription, and when did you cancel?",
     "Disputes the charges and blocks future ones.",
+    "Dispute new charges after you cancel a subscription.",
   ],
   [
     "wrong_amount_charged",
@@ -49,6 +55,7 @@ export const disputes = defineDomain("disputes", [
     "The amount taken is different from the price I agreed to or the receipt.",
     "What should the amount have been?",
     "Disputes the difference.",
+    "Dispute a charge that differs from the price on your receipt.",
   ],
   [
     "atm_cash_not_dispensed",
@@ -56,6 +63,7 @@ export const disputes = defineDomain("disputes", [
     "The cash machine took the money from my balance but gave me no cash or too little.",
     "Which machine, and when?",
     "Investigates and returns the missing cash.",
+    "Report an ATM withdrawal that gave you too little or no cash.",
   ],
   [
     "atm_deposit_missing",
@@ -63,6 +71,7 @@ export const disputes = defineDomain("disputes", [
     "I paid cash or a check into a machine and it is not in my account.",
     "Where and when did you deposit?",
     "Traces the deposit and credits it.",
+    "Trace an ATM deposit that never reached your account.",
   ],
   [
     "dispute_status",
@@ -70,6 +79,7 @@ export const disputes = defineDomain("disputes", [
     "I already opened a dispute and want an update on where it stands.",
     "Which dispute?",
     "Shows the current stage and next step.",
+    "Check the stage of your dispute and see what happens next.",
   ],
   [
     "dispute_add_evidence",
@@ -77,6 +87,7 @@ export const disputes = defineDomain("disputes", [
     "Send receipts, emails, or photos for a dispute I already opened.",
     "Which dispute is this for?",
     "Attaches your documents to the case.",
+    "Attach receipts, emails, or photos to an open dispute.",
   ],
   [
     "dispute_withdraw",
@@ -84,6 +95,7 @@ export const disputes = defineDomain("disputes", [
     "The seller fixed the problem, so I want to cancel the dispute I opened.",
     "Which dispute?",
     "Closes the case and reverses any temporary credit.",
+    "Close your dispute once the seller resolves the problem.",
   ],
   [
     "dispute_decision_appeal",
@@ -91,6 +103,7 @@ export const disputes = defineDomain("disputes", [
     "My dispute was rejected and I think the decision is wrong.",
     "Which decision, and why is it wrong?",
     "Reopens the case for a second review.",
+    "Ask for a second review and explain why you disagree.",
   ],
   [
     "fee_refund_request",
@@ -98,6 +111,7 @@ export const disputes = defineDomain("disputes", [
     "The bank charged me a fee, such as an overdraft or late fee, and I want it removed.",
     "Which fee?",
     "Reviews the fee and refunds it where allowed.",
+    "Ask the bank to review an overdraft or late fee for a refund.",
   ],
   [
     "interest_charge_query",
@@ -105,6 +119,7 @@ export const disputes = defineDomain("disputes", [
     "I do not understand the interest I was charged or I think it was worked out wrongly.",
     "On which account and statement?",
     "Explains the calculation and corrects errors.",
+    "Check how the bank calculated interest on your statement.",
   ],
   [
     "unrecognized_merchant_name",
@@ -112,6 +127,7 @@ export const disputes = defineDomain("disputes", [
     "There is a charge with a company name I do not recognise, and I want to know who it is.",
     "Which charge?",
     "Looks up the real merchant behind the name.",
+    "Identify the business behind an unfamiliar statement charge.",
   ],
   [
     "hotel_car_hold",
@@ -119,6 +135,7 @@ export const disputes = defineDomain("disputes", [
     "A hotel, petrol station, or car hire put a hold on my money and it has not been released.",
     "Which hold, and from when?",
     "Chases the release of the hold.",
+    "Follow up on a card hold after a hotel stay or car rental.",
   ],
   [
     "free_trial_charge",
@@ -126,6 +143,7 @@ export const disputes = defineDomain("disputes", [
     "I signed up for a free trial and was charged without expecting it.",
     "Which service?",
     "Disputes the charge and stops renewals.",
+    "Dispute an unexpected trial charge and stop the next renewal.",
   ],
   [
     "cancelled_service_refund",
@@ -133,6 +151,7 @@ export const disputes = defineDomain("disputes", [
     "A flight, concert, or event was cancelled and the company will not refund me.",
     "What was cancelled?",
     "Claims the refund from the company.",
+    "Claim a refund when a company cancels your flight or event.",
   ],
   [
     "file_complaint",
@@ -140,5 +159,6 @@ export const disputes = defineDomain("disputes", [
     "I am unhappy with how the bank treated me and want to make a formal complaint.",
     "What happened?",
     "Logs a formal complaint with a reference number.",
+    "File a formal complaint and get a reference number to track it.",
   ],
 ]);

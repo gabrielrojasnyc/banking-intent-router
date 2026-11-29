@@ -7,6 +7,7 @@ export const payments = defineDomain("payments", [
     "Send money to a friend, family member, or another person at a bank in this country.",
     "Who to, and how much?",
     "Sends the payment from your chosen account.",
+    "Send money to someone at a bank in your country.",
   ],
   [
     "transfer_between_own_accounts",
@@ -14,6 +15,7 @@ export const payments = defineDomain("payments", [
     "Move money from one of my own accounts to another, such as checking to savings.",
     "From which account to which?",
     "Moves the money instantly.",
+    "Transfer money between two accounts in your name.",
   ],
   [
     "international_wire",
@@ -21,6 +23,7 @@ export const payments = defineDomain("payments", [
     "Send money to someone in another country or in a foreign currency.",
     "Which country and currency?",
     "Quotes the rate and fee, then sends the wire.",
+    "Check the exchange rate and fee before sending money abroad.",
   ],
   [
     "domestic_wire",
@@ -28,6 +31,7 @@ export const payments = defineDomain("payments", [
     "Send a same-day wire for a large payment such as a house deposit or closing costs.",
     "Who is receiving it, and how much?",
     "Sends a same-day wire after extra verification.",
+    "Send a same-day wire for a large payment within the country.",
   ],
   [
     "pay_bill",
@@ -35,6 +39,7 @@ export const payments = defineDomain("payments", [
     "Pay a bill once: utilities, phone, rent, or another company I owe.",
     "Which company, and how much?",
     "Pays the biller and gives a confirmation number.",
+    "Make a one-time bill payment and get a confirmation number.",
   ],
   [
     "schedule_recurring_payment",
@@ -42,6 +47,7 @@ export const payments = defineDomain("payments", [
     "Set up a payment that repeats every week or month automatically.",
     "Who, how much, and how often?",
     "Creates the repeating payment.",
+    "Choose who to pay and how often the payment should repeat.",
   ],
   [
     "cancel_scheduled_payment",
@@ -49,6 +55,7 @@ export const payments = defineDomain("payments", [
     "Stop a payment or transfer that I set up myself and that has not gone out yet.",
     "Which upcoming payment?",
     "Cancels it before it is sent.",
+    "Cancel a payment you scheduled before the money goes out.",
   ],
   [
     "stop_direct_debit",
@@ -56,6 +63,7 @@ export const payments = defineDomain("payments", [
     "Stop a company or subscription from pulling money from my account each month.",
     "Which company?",
     "Blocks future debits from that company.",
+    "Block a company from taking future payments from your account.",
   ],
   [
     "add_payee",
@@ -63,6 +71,7 @@ export const payments = defineDomain("payments", [
     "Save a new person or company so I can pay them later.",
     "What are their account details?",
     "Saves and verifies the payee.",
+    "Save and verify account details for someone you plan to pay.",
   ],
   [
     "manage_payees",
@@ -70,6 +79,7 @@ export const payments = defineDomain("payments", [
     "Change the details of someone I already pay, or delete them from my list.",
     "Which saved payee?",
     "Updates or removes the payee.",
+    "Update a saved recipient's details or remove them from your list.",
   ],
   [
     "request_money",
@@ -77,6 +87,7 @@ export const payments = defineDomain("payments", [
     "Ask someone to pay me back or send them a request for money they owe me.",
     "Who from, and how much?",
     "Sends them a payment request.",
+    "Send a payment request to someone who owes you money.",
   ],
   [
     "split_bill",
@@ -84,6 +95,7 @@ export const payments = defineDomain("payments", [
     "Split a dinner, trip, or shared cost between several people.",
     "Which purchase, and with whom?",
     "Divides the cost and requests each share.",
+    "Split a shared cost and ask each person to pay their share.",
   ],
   [
     "payment_status",
@@ -91,6 +103,7 @@ export const payments = defineDomain("payments", [
     "I sent a payment and want to know if it arrived or why it is still pending.",
     "Which payment?",
     "Traces the payment and shows where it is.",
+    "Track a payment you sent and see whether it has arrived.",
   ],
   [
     "recall_payment",
@@ -98,6 +111,7 @@ export const payments = defineDomain("payments", [
     "I sent money to the wrong account or typed the wrong amount and want it back.",
     "Which payment was the mistake?",
     "Asks the receiving bank to return the money.",
+    "Ask the receiving bank to return a payment you sent by mistake.",
   ],
   [
     "raise_transfer_limit",
@@ -105,6 +119,7 @@ export const payments = defineDomain("payments", [
     "My transfer was blocked for being too large, or I need to send more than my limit allows.",
     "How much do you need to send?",
     "Raises the limit after a security check.",
+    "Request a higher limit when you need to send a larger amount.",
   ],
   [
     "deposit_check",
@@ -112,6 +127,7 @@ export const payments = defineDomain("payments", [
     "Pay in a paper check by taking a photo of it.",
     "Which account should it go into?",
     "Reads the check and deposits it.",
+    "Use a photo of your paper check to deposit it.",
   ],
   [
     "direct_deposit_setup",
@@ -119,6 +135,7 @@ export const payments = defineDomain("payments", [
     "Get my salary or benefits paid into this account. I need the details for my employer.",
     "Who is your employer?",
     "Produces a direct deposit form with your details.",
+    "Get a direct deposit form to give to your employer.",
   ],
   [
     "currency_exchange",
@@ -126,6 +143,7 @@ export const payments = defineDomain("payments", [
     "Convert my money into another currency or hold a foreign currency balance.",
     "Which currencies, and how much?",
     "Quotes the rate and converts the money.",
+    "Check the rate before converting money into another currency.",
   ],
   [
     "order_foreign_cash",
@@ -133,6 +151,7 @@ export const payments = defineDomain("payments", [
     "Get physical foreign banknotes for a trip.",
     "Which currency, and how much?",
     "Orders cash for pickup or delivery.",
+    "Order foreign banknotes for pickup or delivery before a trip.",
   ],
   [
     "tax_payment",
@@ -140,6 +159,7 @@ export const payments = defineDomain("payments", [
     "Pay my income tax, property tax, or another government tax bill.",
     "Which tax authority and period?",
     "Sends the tax payment with the right reference.",
+    "Pay a tax bill with the reference for the correct tax period.",
   ],
   [
     "cash_withdrawal_no_card",
@@ -147,5 +167,6 @@ export const payments = defineDomain("payments", [
     "Take cash out at a machine without my card, using a code on my phone.",
     "How much cash?",
     "Issues a one-time withdrawal code.",
+    "Get a one-time code on your phone to withdraw cash at an ATM.",
   ],
 ]);

@@ -34,6 +34,5 @@ export function centreCardInRow(card: HTMLElement): void {
       cardLeft: cardBox.left,
       cardWidth: cardBox.width,
     }),
-    behavior: "smooth",
   });
 }

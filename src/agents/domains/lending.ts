@@ -7,6 +7,7 @@ export const lending = defineDomain("lending", [
     "I want to borrow money for something personal, such as a wedding or repairs.",
     "How much, and over how long?",
     "Checks eligibility and starts an application.",
+    "Check if you qualify and apply for a personal loan.",
   ],
   [
     "mortgage_apply",
@@ -14,6 +15,7 @@ export const lending = defineDomain("lending", [
     "I am buying a home and need a mortgage.",
     "What is the price and your deposit?",
     "Starts a mortgage application.",
+    "Start a mortgage application with the home price and down payment.",
   ],
   [
     "mortgage_preapproval",
@@ -21,6 +23,7 @@ export const lending = defineDomain("lending", [
     "Find out how much I could borrow for a house before I start looking.",
     "What is your income and deposit?",
     "Gives a pre-approval amount.",
+    "Estimate how much you could borrow before you look for a home.",
   ],
   [
     "mortgage_refinance",
@@ -28,6 +31,7 @@ export const lending = defineDomain("lending", [
     "Get a lower rate or change the terms on the mortgage I already have.",
     "What is your current rate and balance?",
     "Compares refinance options.",
+    "Compare refinancing options for the mortgage you have now.",
   ],
   [
     "auto_loan_apply",
@@ -35,6 +39,7 @@ export const lending = defineDomain("lending", [
     "I need a loan to buy a car.",
     "New or used, and at what price?",
     "Quotes a car loan and starts the application.",
+    "Get a loan quote for a new or used car before you apply.",
   ],
   [
     "student_loan_apply",
@@ -42,6 +47,7 @@ export const lending = defineDomain("lending", [
     "Borrow money for tuition or other education costs.",
     "Which school and course?",
     "Starts a student loan application.",
+    "Apply for a loan to cover tuition and other school costs.",
   ],
   [
     "home_equity_line",
@@ -49,6 +55,7 @@ export const lending = defineDomain("lending", [
     "Borrow against the value of the home I own, with a home equity loan or line.",
     "What is the home worth and what do you owe?",
     "Estimates how much you can borrow.",
+    "Estimate how much you could borrow against your home equity.",
   ],
   [
     "credit_card_apply",
@@ -56,6 +63,7 @@ export const lending = defineDomain("lending", [
     "I want to get a new credit card.",
     "Rewards, low rate, or building credit?",
     "Recommends a card and starts the application.",
+    "Choose a card for rewards, a low rate, or building credit.",
   ],
   [
     "credit_limit_increase",
@@ -63,6 +71,7 @@ export const lending = defineDomain("lending", [
     "I want a higher limit on my credit card.",
     "What limit would you like?",
     "Reviews your account and decides instantly.",
+    "Request a higher credit limit on a card you already have.",
   ],
   [
     "loan_payment_make",
@@ -70,6 +79,7 @@ export const lending = defineDomain("lending", [
     "Pay this month's loan, mortgage, or credit card bill.",
     "Which loan, and how much?",
     "Makes the payment from your account.",
+    "Choose an amount to pay toward a loan, mortgage, or card.",
   ],
   [
     "loan_payoff_quote",
@@ -77,6 +87,7 @@ export const lending = defineDomain("lending", [
     "How much do I need to pay to clear my loan completely today?",
     "Which loan?",
     "Gives a payoff figure valid for ten days.",
+    "Request a ten-day quote to pay off your loan in full.",
   ],
   [
     "loan_payment_date_change",
@@ -84,6 +95,7 @@ export const lending = defineDomain("lending", [
     "Move the day of the month my loan or card payment is due.",
     "Which day works better?",
     "Moves your due date.",
+    "Choose a new day of the month for a loan or card payment.",
   ],
   [
     "payment_hardship",
@@ -91,6 +103,7 @@ export const lending = defineDomain("lending", [
     "I lost income or I am struggling and cannot afford my loan or card payments.",
     "What has changed for you?",
     "Arranges a payment plan or pause.",
+    "Ask about a payment plan or a pause if money is tight.",
   ],
   [
     "loan_application_status",
@@ -98,6 +111,7 @@ export const lending = defineDomain("lending", [
     "I applied for a loan or card and want to know if it was approved.",
     "Which application?",
     "Shows the status and anything still needed.",
+    "Track your application and see what you still need to send.",
   ],
   [
     "loan_balance_lookup",
@@ -105,6 +119,7 @@ export const lending = defineDomain("lending", [
     "How much do I still owe on my loan or mortgage?",
     "Which loan?",
     "Shows the balance and remaining term.",
+    "See how much you owe and how long you have left to pay.",
   ],
   [
     "balance_transfer",
@@ -112,6 +127,7 @@ export const lending = defineDomain("lending", [
     "Move credit card debt from another bank onto my card here at a lower rate.",
     "How much, and from which card?",
     "Sets up the balance transfer.",
+    "Move a credit card balance here from another bank.",
   ],
   [
     "debt_consolidation",
@@ -119,6 +135,7 @@ export const lending = defineDomain("lending", [
     "Roll several debts into one loan with a single monthly payment.",
     "Which debts do you have?",
     "Builds a consolidation loan offer.",
+    "See how to combine several debts into one monthly payment.",
   ],
   [
     "credit_score_check",
@@ -126,6 +143,7 @@ export const lending = defineDomain("lending", [
     "What is my credit score, and why did it change?",
     "Want tips to improve it?",
     "Shows your score and what moved it.",
+    "See your credit score and the factors that affected it.",
   ],
   [
     "mortgage_escrow_query",
@@ -133,6 +151,7 @@ export const lending = defineDomain("lending", [
     "Why did my mortgage payment change, or what is in my escrow for tax and insurance?",
     "Which mortgage?",
     "Explains the escrow breakdown.",
+    "See how taxes and insurance affect your mortgage payment.",
   ],
   [
     "loan_rate_lookup",
@@ -140,6 +159,7 @@ export const lending = defineDomain("lending", [
     "What interest rates do you offer on loans and mortgages right now?",
     "Which kind of loan?",
     "Shows today's rates.",
+    "Look up the current rate for a loan or mortgage.",
   ],
   [
     "buy_now_pay_later",
@@ -147,5 +167,6 @@ export const lending = defineDomain("lending", [
     "Split a purchase I already made into monthly instalments.",
     "Which purchase?",
     "Converts the purchase to a payment plan.",
+    "Split a purchase you already made into monthly payments.",
   ],
 ]);

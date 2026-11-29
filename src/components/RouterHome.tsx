@@ -12,6 +12,7 @@ import { normaliseQuery } from "@/router/query";
 import type { RouteResponse } from "@/router/route";
 import { AgentCard, agentCardId } from "./AgentCard";
 import { AgentRow } from "./AgentRow";
+import { observeCardEntrances } from "./cardEntrance";
 import { ComparePanel } from "./ComparePanel";
 import { DecisionPanel, FIRST_CANDIDATE_ID } from "./DecisionPanel";
 import { centreCardInRow } from "./rowScroll";
@@ -156,13 +157,13 @@ export function RouterHome() {
 
           {matchedAgent && (
             <div className="mt-5 flex justify-center text-left">
-              <AgentCard agent={matchedAgent} matched detached />
+              <AgentCard key={matchedAgent.id} agent={matchedAgent} matched detached />
             </div>
           )}
         </div>
       </section>
 
-      <div className="mt-10 space-y-12">
+      <div ref={observeCardEntrances} className="mt-10 space-y-12">
         {AGENTS_BY_DOMAIN.map(({ domain, agents }) => (
           <AgentRow
             key={domain}

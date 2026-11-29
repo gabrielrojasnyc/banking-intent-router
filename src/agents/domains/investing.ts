@@ -7,6 +7,7 @@ export const investing = defineDomain("investing", [
     "I want to start investing in stocks or funds and need an account for it.",
     "Have you invested before?",
     "Opens a brokerage account.",
+    "Set up a brokerage account to buy and sell stocks or funds.",
   ],
   [
     "open_retirement_account",
@@ -14,6 +15,7 @@ export const investing = defineDomain("investing", [
     "Open a retirement account such as an IRA or pension to save for later life.",
     "Traditional or Roth?",
     "Opens the retirement account.",
+    "Choose a traditional or Roth IRA for your retirement savings.",
   ],
   [
     "portfolio_summary",
@@ -21,6 +23,7 @@ export const investing = defineDomain("investing", [
     "How are my investments doing, and what is my portfolio worth today?",
     "Which investing account?",
     "Shows value, gains, and holdings.",
+    "Review your holdings, their value, and your gains or losses.",
   ],
   [
     "buy_investment",
@@ -28,6 +31,7 @@ export const investing = defineDomain("investing", [
     "Buy shares, an ETF, or a fund.",
     "What, and how much?",
     "Prepares the order for you to confirm.",
+    "Choose a stock or fund and review the order before you buy.",
   ],
   [
     "sell_investment",
@@ -35,6 +39,7 @@ export const investing = defineDomain("investing", [
     "Sell some or all of an investment I hold.",
     "Which holding, and how much?",
     "Prepares the sale for you to confirm.",
+    "Choose how much of a holding to sell and review the order.",
   ],
   [
     "recurring_investment",
@@ -42,6 +47,7 @@ export const investing = defineDomain("investing", [
     "Invest a fixed amount every month without having to think about it.",
     "How much per month, and into what?",
     "Sets up a recurring investment.",
+    "Choose where to invest a fixed amount each month.",
   ],
   [
     "investment_withdrawal",
@@ -49,6 +55,7 @@ export const investing = defineDomain("investing", [
     "Take cash out of my investing account into my bank account.",
     "How much?",
     "Moves settled cash to your account.",
+    "Transfer settled cash from your brokerage to your bank account.",
   ],
   [
     "retirement_rollover",
@@ -56,6 +63,7 @@ export const investing = defineDomain("investing", [
     "Move a pension or 401(k) from a previous employer into my account here.",
     "Who holds the old plan?",
     "Starts the rollover paperwork.",
+    "Start a rollover from a former employer's retirement plan.",
   ],
   [
     "retirement_contribution",
@@ -63,6 +71,7 @@ export const investing = defineDomain("investing", [
     "Put money into my retirement account, or check how much I can still add this year.",
     "How much, and for which tax year?",
     "Makes the contribution.",
+    "Choose a tax year and amount for your retirement contribution.",
   ],
   [
     "retirement_withdrawal",
@@ -70,6 +79,7 @@ export const investing = defineDomain("investing", [
     "Withdraw from my retirement account, including early withdrawals or required distributions.",
     "How much, and how old are you?",
     "Explains tax and penalties, then processes it.",
+    "Check for taxes and penalties on a retirement withdrawal.",
   ],
   [
     "robo_advisor_setup",
@@ -77,6 +87,7 @@ export const investing = defineDomain("investing", [
     "I do not want to pick investments myself. Invest and manage the money for me.",
     "What is the money for, and by when?",
     "Builds a managed portfolio.",
+    "Set up a managed portfolio around your goal and timeline.",
   ],
   [
     "financial_advisor_booking",
@@ -84,6 +95,7 @@ export const investing = defineDomain("investing", [
     "I want to speak with a human advisor about planning my finances.",
     "What would you like to discuss?",
     "Books a meeting with an advisor.",
+    "Book time with an advisor to discuss your financial plans.",
   ],
   [
     "risk_profile_update",
@@ -91,6 +103,7 @@ export const investing = defineDomain("investing", [
     "Make my managed investments safer or more aggressive.",
     "More cautious or more growth?",
     "Updates your risk profile and rebalances.",
+    "Choose how much risk to take with your managed investments.",
   ],
   [
     "dividend_settings",
@@ -98,6 +111,7 @@ export const investing = defineDomain("investing", [
     "Choose whether my dividends are reinvested or paid out as cash.",
     "Reinvest or pay out?",
     "Updates the dividend setting.",
+    "Decide whether to reinvest dividends or take them as cash.",
   ],
   [
     "investment_tax_forms",
@@ -105,6 +119,7 @@ export const investing = defineDomain("investing", [
     "I need the tax forms for my investment gains and dividends.",
     "Which tax year?",
     "Provides your investment tax documents.",
+    "Find tax forms for your investment gains and dividends.",
   ],
   [
     "transfer_investments_in",
@@ -112,6 +127,7 @@ export const investing = defineDomain("investing", [
     "Transfer my stocks or funds from another broker into my account here.",
     "Which broker are they with now?",
     "Starts the account transfer.",
+    "Transfer your stocks or funds here from another brokerage.",
   ],
   [
     "college_savings_plan",
@@ -119,6 +135,7 @@ export const investing = defineDomain("investing", [
     "Save and invest for a child's education, such as a 529 plan.",
     "Who is the plan for?",
     "Opens an education savings plan.",
+    "Start a plan to help pay for a child's future education.",
   ],
   [
     "stock_quote_lookup",
@@ -126,6 +143,7 @@ export const investing = defineDomain("investing", [
     "What is the current price of a stock or fund?",
     "Which symbol or company?",
     "Shows the latest quote.",
+    "Find the latest stock or fund price by name or symbol.",
   ],
   [
     "order_status_investing",
@@ -133,6 +151,7 @@ export const investing = defineDomain("investing", [
     "Did my buy or sell order go through, and at what price?",
     "Which order?",
     "Shows the order status and fill price.",
+    "Check whether your trade went through and at what price.",
   ],
   [
     "beneficiary_update",
@@ -140,6 +159,7 @@ export const investing = defineDomain("investing", [
     "Choose or change who inherits my accounts if I die.",
     "Which account?",
     "Records your beneficiaries.",
+    "Select who will inherit the investments in your account.",
   ],
   [
     "retirement_planning_estimate",
@@ -147,5 +167,6 @@ export const investing = defineDomain("investing", [
     "Am I on track for retirement, and how much should I be putting away?",
     "When do you hope to retire?",
     "Projects your retirement income.",
+    "See what income your savings could provide when you retire.",
   ],
 ]);

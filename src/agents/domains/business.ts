@@ -7,6 +7,7 @@ export const business = defineDomain("business", [
     "Open a bank account for my company, shop, or freelance work.",
     "What type of business is it?",
     "Opens a business checking account.",
+    "Set up a checking account for your shop or freelance work.",
   ],
   [
     "business_loan_apply",
@@ -14,6 +15,7 @@ export const business = defineDomain("business", [
     "Borrow money to grow or run my business.",
     "How much, and what for?",
     "Starts a business loan application.",
+    "Apply for a loan to run or expand your business.",
   ],
   [
     "business_line_of_credit",
@@ -21,6 +23,7 @@ export const business = defineDomain("business", [
     "I want flexible credit my business can draw on when cash is tight.",
     "What is your yearly revenue?",
     "Quotes a revolving credit line.",
+    "Get a quote for credit your business can draw on as needed.",
   ],
   [
     "run_payroll",
@@ -28,6 +31,7 @@ export const business = defineDomain("business", [
     "Pay my employees their wages this pay period.",
     "Which pay period?",
     "Calculates and sends payroll.",
+    "Calculate wages and pay your team for the current pay period.",
   ],
   [
     "add_employee_payroll",
@@ -35,6 +39,7 @@ export const business = defineDomain("business", [
     "I hired someone and need to set them up to be paid.",
     "What are their pay details?",
     "Adds the employee to payroll.",
+    "Set up a new hire to receive their first paycheck.",
   ],
   [
     "merchant_services_setup",
@@ -42,6 +47,7 @@ export const business = defineDomain("business", [
     "I want my business to take card payments in store or online.",
     "In person, online, or both?",
     "Sets up a card reader or online checkout.",
+    "Take card payments with a store reader or online checkout.",
   ],
   [
     "create_invoice",
@@ -49,6 +55,7 @@ export const business = defineDomain("business", [
     "Create and send an invoice to one of my customers.",
     "Which customer, and how much?",
     "Creates and emails the invoice.",
+    "Create an invoice and email it to your customer.",
   ],
   [
     "invoice_payment_status",
@@ -56,6 +63,7 @@ export const business = defineDomain("business", [
     "Check which of my invoices are paid, unpaid, or overdue.",
     "Which customer or invoice?",
     "Lists invoice statuses and sends reminders.",
+    "See who has paid and send reminders for overdue invoices.",
   ],
   [
     "pay_supplier",
@@ -63,6 +71,7 @@ export const business = defineDomain("business", [
     "Pay a vendor or supplier invoice from my business account.",
     "Which supplier, and how much?",
     "Schedules the supplier payment.",
+    "Schedule a supplier payment from your business account.",
   ],
   [
     "bulk_payments",
@@ -70,6 +79,7 @@ export const business = defineDomain("business", [
     "Pay many people or suppliers at once from a file.",
     "Do you have the payment file?",
     "Validates the file and sends the batch.",
+    "Use one file to pay several people or suppliers at once.",
   ],
   [
     "issue_employee_card",
@@ -77,6 +87,7 @@ export const business = defineDomain("business", [
     "Give a member of my team a company card with a spending limit.",
     "Who, and what limit?",
     "Issues a company card.",
+    "Give an employee a company card with its own spending limit.",
   ],
   [
     "manage_user_permissions",
@@ -84,6 +95,7 @@ export const business = defineDomain("business", [
     "Add my accountant or a staff member to the business banking, or change what they can do.",
     "Who, and what should they be able to do?",
     "Updates user roles and approvals.",
+    "Set account roles and payment approvals for your team.",
   ],
   [
     "business_tax_payment",
@@ -91,6 +103,7 @@ export const business = defineDomain("business", [
     "Pay sales tax, VAT, or payroll tax for my company.",
     "Which tax and period?",
     "Sends the tax payment.",
+    "Pay sales tax, VAT or payroll tax for a specific period.",
   ],
   [
     "accounting_software_connect",
@@ -98,6 +111,7 @@ export const business = defineDomain("business", [
     "Link my business account to QuickBooks, Xero, or other bookkeeping software.",
     "Which software?",
     "Connects the feed.",
+    "Send bank transactions to your bookkeeping software.",
   ],
   [
     "cash_flow_forecast",
@@ -105,6 +119,7 @@ export const business = defineDomain("business", [
     "Will my business have enough cash over the next few months?",
     "How far ahead?",
     "Projects your cash position.",
+    "Estimate how much cash your business will have in coming months.",
   ],
   [
     "merchant_chargeback_response",
@@ -112,6 +127,7 @@ export const business = defineDomain("business", [
     "A customer disputed a payment to my business and I want to contest it.",
     "Which chargeback?",
     "Submits your evidence to the card network.",
+    "Send evidence when a customer disputes a card payment.",
   ],
   [
     "merchant_payout_status",
@@ -119,6 +135,7 @@ export const business = defineDomain("business", [
     "When will the card payments my business took be paid into my account?",
     "Which day of sales?",
     "Shows the payout schedule.",
+    "See when money from card sales will reach your account.",
   ],
   [
     "business_expense_report",
@@ -126,6 +143,7 @@ export const business = defineDomain("business", [
     "See and categorise my company's spending, or export it for my accountant.",
     "Which period?",
     "Builds an expense report.",
+    "Group business costs by category or export an expense report.",
   ],
   [
     "equipment_financing",
@@ -133,6 +151,7 @@ export const business = defineDomain("business", [
     "Finance a vehicle, machine, or other equipment for my business.",
     "What equipment, and at what cost?",
     "Quotes equipment financing.",
+    "Get a financing quote for a work vehicle or machine.",
   ],
   [
     "business_details_update",
@@ -140,6 +159,7 @@ export const business = defineDomain("business", [
     "Change my company's name, address, owners, or legal structure on file.",
     "What has changed?",
     "Updates your business records.",
+    "Update the name, address or owners on your business account.",
   ],
   [
     "cash_deposit_business",
@@ -147,5 +167,6 @@ export const business = defineDomain("business", [
     "Pay in my shop's cash takings or order change and coin.",
     "Deposit, or change order?",
     "Arranges the deposit or change order.",
+    "Arrange a cash deposit or order change for your shop.",
   ],
 ]);

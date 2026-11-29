@@ -7,6 +7,7 @@ export const cards = defineDomain("cards", [
     "My card is gone: lost, left somewhere, or stolen, and I do not have it.",
     "Which card, and when did you last have it?",
     "Cancels the card for good and sends a replacement.",
+    "Cancel a lost or stolen card and order a replacement.",
   ],
   [
     "freeze_card",
@@ -14,6 +15,7 @@ export const cards = defineDomain("cards", [
     "Pause my card for now because I misplaced it or want it switched off, without cancelling it.",
     "Which card should be paused?",
     "Blocks new purchases until you unfreeze it.",
+    "Pause new purchases while you look for your card.",
   ],
   [
     "unfreeze_card",
@@ -21,6 +23,7 @@ export const cards = defineDomain("cards", [
     "Turn my paused or frozen card back on because I found it or want to use it again.",
     "Which frozen card?",
     "Restores the card for purchases right away.",
+    "Turn purchases back on once you find your card.",
   ],
   [
     "replace_damaged_card",
@@ -28,6 +31,7 @@ export const cards = defineDomain("cards", [
     "My card is cracked, worn out, or the chip or stripe stopped working, and I still have it.",
     "What is wrong with the card?",
     "Orders a new card with the same number.",
+    "Replace a worn or broken card and keep the same number.",
   ],
   [
     "activate_card",
@@ -35,6 +39,7 @@ export const cards = defineDomain("cards", [
     "I just received a new card in the mail and need to activate it before using it.",
     "What are the last four digits?",
     "Activates the card and retires the old one.",
+    "Get your new card ready for its first purchase.",
   ],
   [
     "change_card_pin",
@@ -42,6 +47,7 @@ export const cards = defineDomain("cards", [
     "I want to pick a new PIN for my card and I know my current one.",
     "Which card?",
     "Sets a new PIN after confirming your identity.",
+    "Choose a new PIN when you still know your current one.",
   ],
   [
     "reset_forgotten_pin",
@@ -49,6 +55,7 @@ export const cards = defineDomain("cards", [
     "I forgot my card PIN or got locked out after too many wrong tries at a machine.",
     "Which card is locked?",
     "Verifies you and lets you choose a new PIN.",
+    "Set a new PIN if you forgot yours or ran out of tries.",
   ],
   [
     "card_declined_help",
@@ -56,6 +63,7 @@ export const cards = defineDomain("cards", [
     "My card was declined or refused at a shop or online and I do not know why.",
     "Where did it fail, and for how much?",
     "Finds the decline reason and clears it if possible.",
+    "Find out why your card payment failed and what to try next.",
   ],
   [
     "set_card_spending_limit",
@@ -63,6 +71,7 @@ export const cards = defineDomain("cards", [
     "Raise or lower how much my debit card can spend or withdraw per day.",
     "What daily limit do you want?",
     "Updates the daily purchase and cash limits.",
+    "Set daily limits for card purchases and cash withdrawals.",
   ],
   [
     "card_travel_notice",
@@ -70,6 +79,7 @@ export const cards = defineDomain("cards", [
     "I am going abroad and want my card to keep working while I travel.",
     "Where are you going, and on what dates?",
     "Marks the trip so foreign purchases are not blocked.",
+    "Tell the bank when and where you'll use your card abroad.",
   ],
   [
     "add_card_to_wallet",
@@ -77,6 +87,7 @@ export const cards = defineDomain("cards", [
     "Put my card on my phone or watch so I can tap to pay with Apple Pay or Google Pay.",
     "Which device and wallet?",
     "Provisions the card to your mobile wallet.",
+    "Add your card to a phone or watch so you can tap to pay.",
   ],
   [
     "virtual_card_create",
@@ -84,6 +95,7 @@ export const cards = defineDomain("cards", [
     "Give me a card number for online shopping that is separate from my physical card.",
     "One-time use or reusable?",
     "Issues a virtual card number instantly.",
+    "Choose a single-use or reusable card number for online shopping.",
   ],
   [
     "order_additional_card",
@@ -91,6 +103,7 @@ export const cards = defineDomain("cards", [
     "Get a second card on my account for my partner, child, or another person.",
     "Who is the card for?",
     "Orders a card in their name on your account.",
+    "Order a card in someone else's name on your account.",
   ],
   [
     "card_delivery_status",
@@ -98,6 +111,7 @@ export const cards = defineDomain("cards", [
     "I ordered a card and it has not arrived yet. Where is it?",
     "When did you order it?",
     "Shows shipping status and reorders if it is lost in the mail.",
+    "Track your card in the mail or reorder it if it goes missing.",
   ],
   [
     "view_card_details",
@@ -105,6 +119,7 @@ export const cards = defineDomain("cards", [
     "Show me my full card number, expiry date, or security code.",
     "Which card?",
     "Reveals the details after an identity check.",
+    "Check your card number, expiration date, and security code.",
   ],
   [
     "contactless_settings",
@@ -112,6 +127,7 @@ export const cards = defineDomain("cards", [
     "Turn tap-to-pay on or off for my card, or change the contactless limit.",
     "Turn it on or off?",
     "Updates the contactless setting on the card.",
+    "Choose whether you can tap your card to pay in stores.",
   ],
   [
     "online_purchase_controls",
@@ -119,6 +135,7 @@ export const cards = defineDomain("cards", [
     "Block or allow online purchases, foreign purchases, or cash machine use on my card.",
     "Which kind of use should change?",
     "Switches that type of transaction on or off.",
+    "Allow or block online purchases, overseas spending, and ATM use.",
   ],
   [
     "card_rewards_balance",
@@ -126,6 +143,7 @@ export const cards = defineDomain("cards", [
     "How many points or how much cashback do I have, and how do I redeem it?",
     "Redeem as cash, travel, or gift cards?",
     "Shows your rewards and redeems them.",
+    "Check your rewards balance and redeem points for cash or travel.",
   ],
   [
     "upgrade_card_tier",
@@ -133,6 +151,7 @@ export const cards = defineDomain("cards", [
     "I want a better card with more perks, such as a premium or metal card.",
     "Which benefits matter most?",
     "Compares tiers and switches your card.",
+    "Compare card benefits before switching to a different card.",
   ],
   [
     "close_credit_card",
@@ -140,6 +159,7 @@ export const cards = defineDomain("cards", [
     "I want to cancel my credit card account for good, not because it was lost.",
     "Is there a balance left to pay?",
     "Closes the card once the balance is settled.",
+    "Close your credit card account after you settle the balance.",
   ],
   [
     "card_cash_advance",
@@ -147,5 +167,6 @@ export const cards = defineDomain("cards", [
     "Take cash out against my credit card limit.",
     "How much cash?",
     "Explains the fee and releases the advance.",
+    "Check the fee before borrowing cash on your credit card.",
   ],
 ]);

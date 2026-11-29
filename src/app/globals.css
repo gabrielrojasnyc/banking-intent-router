@@ -49,6 +49,12 @@ body {
   display: none;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  .row-scroller {
+    scroll-behavior: smooth;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   * {
     scroll-behavior: auto !important;

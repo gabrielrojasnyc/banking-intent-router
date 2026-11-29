@@ -7,6 +7,7 @@ export const settings = defineDomain("settings", [
     "I forgot my online banking password or cannot log in.",
     "What is your username or email?",
     "Verifies you and resets the password.",
+    "Reset a forgotten password using your username or email.",
   ],
   [
     "change_password",
@@ -14,6 +15,7 @@ export const settings = defineDomain("settings", [
     "I know my password and want to change it to a new one.",
     "Ready to verify the current one?",
     "Updates your password.",
+    "Enter your current password to choose a new one.",
   ],
   [
     "recover_username",
@@ -21,6 +23,7 @@ export const settings = defineDomain("settings", [
     "I do not remember my username or login ID.",
     "What email is on your account?",
     "Sends your username.",
+    "Use your account email to look up a forgotten username.",
   ],
   [
     "update_address",
@@ -28,6 +31,7 @@ export const settings = defineDomain("settings", [
     "I moved and need to update my home or mailing address.",
     "What is the new address?",
     "Updates your address everywhere.",
+    "Update your home address or where the bank sends your mail.",
   ],
   [
     "update_phone_number",
@@ -35,6 +39,7 @@ export const settings = defineDomain("settings", [
     "I have a new mobile number and want to update it.",
     "What is the new number?",
     "Verifies and saves the number.",
+    "Verify a new mobile number and save it to your profile.",
   ],
   [
     "update_email",
@@ -42,6 +47,7 @@ export const settings = defineDomain("settings", [
     "Change the email address the bank uses for me.",
     "What is the new email?",
     "Verifies and saves the email.",
+    "Verify a new email address for messages from the bank.",
   ],
   [
     "change_legal_name",
@@ -49,6 +55,7 @@ export const settings = defineDomain("settings", [
     "I got married, divorced, or legally changed my name.",
     "What is your new legal name?",
     "Updates your name with proof.",
+    "Update the name on your account with proof of the change.",
   ],
   [
     "notification_preferences",
@@ -56,6 +63,7 @@ export const settings = defineDomain("settings", [
     "Choose which alerts I get, such as low balance or large purchase alerts.",
     "Which alerts?",
     "Updates your notifications.",
+    "Choose which alerts you get for balances and purchases.",
   ],
   [
     "paperless_statements",
@@ -63,6 +71,7 @@ export const settings = defineDomain("settings", [
     "Stop paper mail and get my statements online, or switch back to paper.",
     "Paperless or paper?",
     "Updates your delivery preference.",
+    "Choose online statements or switch back to paper by mail.",
   ],
   [
     "two_factor_setup",
@@ -70,6 +79,7 @@ export const settings = defineDomain("settings", [
     "Set up or change the security code step when I log in.",
     "Text message or authenticator app?",
     "Configures two-step verification.",
+    "Set up sign-in codes by text or with an authenticator app.",
   ],
   [
     "biometric_login",
@@ -77,6 +87,7 @@ export const settings = defineDomain("settings", [
     "Log in with my face or fingerprint instead of typing a password.",
     "On which device?",
     "Enables biometric login.",
+    "Sign in to the app with your fingerprint or face.",
   ],
   [
     "language_preference",
@@ -84,6 +95,7 @@ export const settings = defineDomain("settings", [
     "Change the language the app and my letters use.",
     "Which language?",
     "Switches your language.",
+    "Choose the language for the app and your bank letters.",
   ],
   [
     "marketing_preferences",
@@ -91,6 +103,7 @@ export const settings = defineDomain("settings", [
     "Stop sending me offers, promotional emails, or sales calls.",
     "Which channels?",
     "Updates your marketing consent.",
+    "Opt out of promotional emails or sales calls from the bank.",
   ],
   [
     "privacy_data_request",
@@ -98,6 +111,7 @@ export const settings = defineDomain("settings", [
     "Get a copy of the personal data the bank holds on me, or ask for it to be deleted.",
     "A copy, or deletion?",
     "Opens a data request.",
+    "Request a copy of your personal data or ask the bank to delete it.",
   ],
   [
     "linked_external_accounts",
@@ -105,6 +119,7 @@ export const settings = defineDomain("settings", [
     "Connect or remove an account I hold at another bank.",
     "Which bank?",
     "Links or unlinks the account.",
+    "Connect an account you hold elsewhere or remove its link.",
   ],
   [
     "third_party_app_access",
@@ -112,6 +127,7 @@ export const settings = defineDomain("settings", [
     "See or revoke the budgeting apps and services that can read my account.",
     "Which app?",
     "Shows and revokes access.",
+    "See which apps can read your account and remove their access.",
   ],
   [
     "default_account_setting",
@@ -119,6 +135,7 @@ export const settings = defineDomain("settings", [
     "Choose which account is used first for payments and transfers.",
     "Which account?",
     "Sets your default.",
+    "Set the account to use first for payments and transfers.",
   ],
   [
     "dark_mode_appearance",
@@ -126,6 +143,7 @@ export const settings = defineDomain("settings", [
     "Switch the app to dark mode or change how it looks.",
     "Dark, light, or automatic?",
     "Changes the appearance.",
+    "Choose a light, dark or automatic theme for the app.",
   ],
   [
     "security_questions_update",
@@ -133,6 +151,7 @@ export const settings = defineDomain("settings", [
     "Change the security questions and answers on my profile.",
     "Which question?",
     "Updates your security questions.",
+    "Change the questions and answers used to verify your identity.",
   ],
   [
     "close_online_profile",
@@ -140,6 +159,7 @@ export const settings = defineDomain("settings", [
     "Remove my online and app access but keep my accounts open.",
     "Are you sure?",
     "Closes your online profile.",
+    "Remove online and app access while keeping your accounts open.",
   ],
   [
     "update_income_employment",
@@ -147,5 +167,6 @@ export const settings = defineDomain("settings", [
     "Tell the bank about a new job or a change in my income.",
     "What has changed?",
     "Updates your financial profile.",
+    "Update your job details or income on your banking profile.",
   ],
 ]);

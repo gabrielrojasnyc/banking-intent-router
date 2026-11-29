@@ -1,3 +1,4 @@
+import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { DOMAIN_META } from "@/agents/domainMeta";
 import type { Agent } from "@/agents/types";
@@ -20,8 +21,9 @@ export function AgentCard({ agent, matched, detached = false }: AgentCardProps) 
   return (
     <article
       id={detached ? undefined : agentCardId(agent.id)}
+      data-entered={detached ? "" : undefined}
       style={{ backgroundColor: color }}
-      className={`relative isolate flex h-[21rem] w-56 shrink-0 snap-start flex-col justify-between overflow-hidden rounded-[28px] text-white transition-shadow duration-200 ${
+      className={`agent-card relative isolate flex h-[21rem] w-56 shrink-0 snap-start flex-col justify-between overflow-hidden rounded-[28px] text-white transition-shadow duration-200 ${
         matched ? "shadow-[0_0_0_4px_var(--paper),0_0_0_8px_var(--signal)]" : ""
       }`}
     >
@@ -33,14 +35,16 @@ export function AgentCard({ agent, matched, detached = false }: AgentCardProps) 
 
       <div className="agent-photo-caption relative isolate px-4 pb-4">
         <h3 className="text-lg/6 font-medium tracking-tight">{agent.name}</h3>
-        <p className="mt-1.5 line-clamp-3 text-sm/5 text-white/90">
-          {agent.description}
+        <p className="mt-1.5 text-sm/5 text-white/90">
+          {agent.cardDescription}
         </p>
         <Link
           href={`/agents/${agent.id}`}
-          className="mt-4 block rounded-full bg-white py-2.5 text-center text-sm font-medium text-ink hover:bg-mist focus-visible:outline-white"
+          aria-label={`Open agent, ${agent.name}`}
+          className="agent-card-action mt-4 flex items-center justify-center gap-2 rounded-full bg-white py-2.5 text-sm font-medium text-ink hover:bg-mist focus-visible:outline-white"
         >
           Open agent
+          <ArrowRight aria-hidden="true" className="agent-card-arrow size-3.5" />
         </Link>
       </div>
     </article>

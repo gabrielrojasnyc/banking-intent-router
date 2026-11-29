@@ -7,6 +7,7 @@ export const support = defineDomain("support", [
     "Where is the nearest branch or cash machine?",
     "Near where?",
     "Shows the closest locations.",
+    "Look up branches and ATMs near an address.",
   ],
   [
     "book_branch_appointment",
@@ -14,6 +15,7 @@ export const support = defineDomain("support", [
     "I want to see someone in person at a branch.",
     "What is the visit for?",
     "Books an appointment.",
+    "Choose a time to meet with someone at a branch.",
   ],
   [
     "speak_to_human",
@@ -21,6 +23,7 @@ export const support = defineDomain("support", [
     "I want to talk to a real person, an agent, or a representative.",
     "What is it about?",
     "Connects you to a member of staff.",
+    "Reach a staff member who can help with your banking question.",
   ],
   [
     "branch_hours",
@@ -28,6 +31,7 @@ export const support = defineDomain("support", [
     "When is the branch or the phone line open?",
     "Which branch?",
     "Shows opening hours.",
+    "Check when a branch or the bank's phone line is open.",
   ],
   [
     "fees_and_charges_info",
@@ -35,6 +39,7 @@ export const support = defineDomain("support", [
     "What fees does the bank charge, for example for foreign use or account upkeep?",
     "Which fee are you asking about?",
     "Explains the fee schedule.",
+    "Look up fees for your account or for using your card abroad.",
   ],
   [
     "app_technical_problem",
@@ -42,6 +47,7 @@ export const support = defineDomain("support", [
     "The app or website is crashing, showing an error, or will not load.",
     "What happens when you try?",
     "Diagnoses the technical problem.",
+    "Describe an app or website error and get help finding the cause.",
   ],
   [
     "notary_service",
@@ -49,6 +55,7 @@ export const support = defineDomain("support", [
     "I need a document notarised or a certified copy.",
     "What kind of document?",
     "Books a notary at a branch.",
+    "Book a branch notary for a signature or a certified copy.",
   ],
   [
     "safe_deposit_box",
@@ -56,6 +63,7 @@ export const support = defineDomain("support", [
     "Rent a safe deposit box, or get into the one I have.",
     "Rent a new box, or visit yours?",
     "Arranges the box or the visit.",
+    "Rent a safe deposit box or arrange a visit to yours.",
   ],
   [
     "order_checkbook",
@@ -63,6 +71,7 @@ export const support = defineDomain("support", [
     "I need a new checkbook.",
     "Which account?",
     "Orders checks to your address.",
+    "Have a new book of checks sent to your mailing address.",
   ],
   [
     "stop_check_payment",
@@ -70,6 +79,7 @@ export const support = defineDomain("support", [
     "Stop a paper check I wrote before it gets cashed.",
     "What is the check number and amount?",
     "Places a stop on the check.",
+    "Stop payment on a paper check before anyone cashes it.",
   ],
   [
     "cashiers_check_order",
@@ -77,6 +87,7 @@ export const support = defineDomain("support", [
     "I need a bank-guaranteed check, such as a cashier's check or bank draft.",
     "Payable to whom, and for how much?",
     "Issues the check.",
+    "Request a bank-issued check for a specific person or business.",
   ],
   [
     "accessibility_support",
@@ -84,6 +95,7 @@ export const support = defineDomain("support", [
     "I need banking in large print, braille, sign language, or another accessible form.",
     "What would help you most?",
     "Sets up your accessibility needs.",
+    "Ask for large print, braille or a sign language interpreter.",
   ],
   [
     "language_support",
@@ -91,6 +103,7 @@ export const support = defineDomain("support", [
     "I need help in a language other than English.",
     "Which language?",
     "Connects an interpreter.",
+    "Ask an interpreter to join your conversation with the bank.",
   ],
   [
     "product_comparison",
@@ -98,6 +111,7 @@ export const support = defineDomain("support", [
     "Which account or card is right for me? Compare the options.",
     "What will you mainly use it for?",
     "Compares products side by side.",
+    "Compare accounts or cards based on how you plan to use them.",
   ],
   [
     "feedback_submit",
@@ -105,6 +119,7 @@ export const support = defineDomain("support", [
     "I have a suggestion or praise for the bank. It is not a complaint.",
     "What is your feedback?",
     "Sends your feedback to the right team.",
+    "Send a suggestion or tell a bank team what went well.",
   ],
   [
     "service_outage_status",
@@ -112,6 +127,7 @@ export const support = defineDomain("support", [
     "Is the bank having problems right now, with payments or the app down for everyone?",
     "What is not working?",
     "Shows current service status.",
+    "Check for a bank outage affecting payments or the app.",
   ],
   [
     "power_of_attorney_setup",
@@ -119,6 +135,7 @@ export const support = defineDomain("support", [
     "Set up someone to manage my banking for me, or register a power of attorney.",
     "Who will act for you?",
     "Registers the authority.",
+    "Register a power of attorney so someone can bank for you.",
   ],
   [
     "student_banking_info",
@@ -126,6 +143,7 @@ export const support = defineDomain("support", [
     "What do you offer students?",
     "Where do you study?",
     "Shows student accounts and perks.",
+    "See which accounts and benefits are available to students.",
   ],
   [
     "moving_abroad_guidance",
@@ -133,6 +151,7 @@ export const support = defineDomain("support", [
     "I am moving to another country. What happens to my accounts?",
     "Where to, and when?",
     "Explains your options as a non-resident.",
+    "Check your account options before you move to another country.",
   ],
   [
     "insurance_products_info",
@@ -140,6 +159,7 @@ export const support = defineDomain("support", [
     "Do you offer travel, home, or life insurance, and how do I claim?",
     "Which kind of insurance?",
     "Shows cover options or starts a claim.",
+    "Review travel, home or life insurance, or start a claim.",
   ],
   [
     "financial_education",
@@ -147,5 +167,6 @@ export const support = defineDomain("support", [
     "Explain a banking term to me, such as APR, overdraft, or compound interest.",
     "Which term?",
     "Explains it in plain language.",
+    "Get a plain explanation of terms like APR or compound interest.",
   ],
 ]);

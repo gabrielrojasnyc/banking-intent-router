@@ -32,7 +32,7 @@ export default async function AgentPage(props: PageProps<"/agents/[id]">) {
 
         <div
           style={{ backgroundColor: color }}
-          className="relative isolate mt-6 flex min-h-64 flex-col items-start justify-between overflow-hidden rounded-[28px] text-white"
+          className="agent-detail-cover relative isolate mt-6 flex min-h-64 flex-col items-start justify-between overflow-hidden rounded-[28px] text-white"
         >
           <AgentPhoto agent={agent} />
           <span className="agent-photo-label relative mx-8 mt-8 rounded-full px-3 py-1 text-xs font-medium">
@@ -41,7 +41,7 @@ export default async function AgentPage(props: PageProps<"/agents/[id]">) {
           <div className="agent-photo-caption relative isolate mt-16 w-full px-8 pb-8">
             <h1 className="text-4xl font-medium tracking-tight">{agent.name}</h1>
             <p className="mt-3 max-w-md text-base/7 text-white/90">
-              {agent.description}
+              {agent.cardDescription}
             </p>
           </div>
         </div>
